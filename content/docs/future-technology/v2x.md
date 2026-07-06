@@ -4,9 +4,9 @@ weight: 8
 ---
 
 # V2X
-**Vehicle-to-Everything — the communication framework for autonomous driving**
+**Vehicle-to-Everything — the Communication Framework for Autonomous Driving**
 
-## 1. Overview: V2X, a communication framework that connects vehicles, infrastructure, and pedestrians in real time
+## 1. Overview of V2X, a Communication Framework That Connects Vehicles, Infrastructure, and Pedestrians in Real Time
 
 ```mermaid
 flowchart LR
@@ -20,15 +20,15 @@ flowchart LR
 **Definition**: A next-generation communication framework in which a vehicle communicates in real time with **everything** around it — other vehicles (V2V), road infrastructure (V2I), pedestrians (V2P), the network (V2N), and the power grid (V2G) — sharing surrounding conditions and cooperating to improve autonomous-driving safety and optimize traffic flow.
 
 **Characteristics**:
- **(Compensates for sensor limits)** V2X communication overcomes non-line-of-sight blind spots that cameras, radar, and lidar alone cannot perceive.
- **(Ultra-low-latency communication)** Exchanges safety messages within milliseconds via DSRC (5.9 GHz) or C-V2X (LTE/5G).
- **(Smart infrastructure)** Core infrastructure for achieving SAE Level 3+ autonomous driving and for **smart cities/smart roads**.
+**(Compensates for sensor limits)** V2X communication overcomes non-line-of-sight blind spots that cameras, radar, and lidar alone cannot perceive.
+**(Ultra-low-latency communication)** Exchanges safety messages within milliseconds via DSRC (5.9 GHz) or C-V2X (LTE/5G).
+**(Smart infrastructure)** Core infrastructure for achieving SAE Level 3+ autonomous driving and for **smart cities and smart roads**.
 
 ---
 
-## 2. V2X's core structure
+## 2. Core Structure of V2X
 
-### A. V2X communication types and structure
+### A. V2X Communication Types and Structure
 
 ```mermaid
 flowchart TD
@@ -62,7 +62,7 @@ flowchart TD
     style R2 fill:none,stroke:none
 ```
 
-**Comparing V2X communication technologies**
+**Comparing V2X Communication Technologies**
 
 | Approach | Standard | Range | Latency | Characteristics |
 |---|---|---|---|---|
@@ -73,18 +73,18 @@ flowchart TD
 
 ---
 
-### B. Autonomous-driving safety and security framework
+### B. Autonomous-Driving Safety and Security Framework
 
 ```mermaid
 flowchart LR
-    subgraph SAFETY["Safety message system (BSM)"]
+    subgraph SAFETY["Safety Message System (BSM)"]
         direction TB
         S1["BSM<br/>Basic Safety Message —<br/>position, speed, heading —<br/>broadcast 10x/second"]
         S2["SPAT/MAP<br/>signal phase/timing,<br/>intersection map data,<br/>signal-coordinated driving"]
         S3["RSA<br/>Roadside Alert —<br/>construction, accidents, weather —<br/>hazard-zone notification"]
     end
 
-    subgraph SEC["Security framework (PKI/V2X Security)"]
+    subgraph SEC["Security Framework (PKI/V2X Security)"]
         direction TB
         P1["PKI authentication —<br/>pseudonym certificates,<br/>vehicle-identity verification,<br/>privacy protection"]
         P2["Message signing/verification —<br/>prevents tampering,<br/>blocks replay attacks,<br/>ensures integrity"]
@@ -96,9 +96,9 @@ flowchart LR
     style SEC    fill:#FFEBEE,stroke:#D32F2F,color:#B71C1C
 ```
 
-**V2X security threats and countermeasures**
+**V2X Security Threats and Countermeasures**
 
-| Threat type | Attack scenario | Countermeasure |
+| Threat Type | Attack Scenario | Countermeasure |
 |---|---|---|
 | **Message forgery** | A fake collision-warning message forces a vehicle to brake suddenly | PKI digital signatures, message-integrity verification |
 | **Location tracking** | Continuously tracking a specific vehicle via its V2X messages | Periodically rotate pseudonym certificates |
@@ -108,9 +108,9 @@ flowchart LR
 
 ---
 
-## 3. Expected benefits and practical application of V2X technology
+## 3. Expected Benefits and Application of V2X Technology
 
-| Category | Key expected benefit | Practical application |
+| Category | Key Expected Benefits | Application and Practical Approach |
 |---|---|---|
 | **Traffic safety** | Can prevent up to 80% of intersection collisions | Automate intersection safe-speed control via V2I signal coordination |
 | **Traffic efficiency** | Signal optimization and platooning save fuel and time | Build a smart signal-control system linked to a C-ITS platform |

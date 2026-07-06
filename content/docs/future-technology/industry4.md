@@ -4,9 +4,9 @@ weight: 2
 ---
 
 # Industry 4.0
-**The Fourth Industrial Revolution — a smart manufacturing paradigm built on cyber-physical systems**
+**The Fourth Industrial Revolution — a Smart Manufacturing Paradigm Built on Cyber-Physical Systems**
 
-## 1. Overview: Industry 4.0, the Fourth Industrial Revolution that realizes autonomous, intelligent manufacturing through the fusion of the digital and physical worlds
+## 1. Overview of Industry 4.0, the Fourth Industrial Revolution That Realizes Autonomous, Intelligent Manufacturing Through the Fusion of the Digital and Physical Worlds
 
 ```mermaid
 flowchart LR
@@ -17,16 +17,16 @@ flowchart LR
     style C fill:#E8F5E9,stroke:#388E3C,color:#000
 ```
 
-**Definition**: A manufacturing innovation strategy proposed by the German government in 2011. It connects physical production equipment with the digital world in real time via **Cyber-Physical Systems (CPS)**, integrating 9 core technologies — IoT, AI, big data, robotics, and more — to realize an autonomous, intelligent **Smart Factory**. It is a paradigm for the digital transformation of manufacturing.
+**Definition**: A manufacturing innovation strategy proposed by the German government in 2011. It connects physical production equipment with the digital world in real time via **Cyber-Physical Systems (CPS)**, integrating nine core technologies — IoT, AI, big data, robotics, and more — to realize an autonomous, intelligent **Smart Factory**. It is a paradigm for the digital transformation of manufacturing.
 
 **Characteristics**:
- **(Horizontal integration)** Digitally connects the entire value chain — from suppliers, through production, to customers.
- **(Vertical integration)** Real-time linkage across layers, from shop-floor equipment (OT) to management systems (IT).
- **(End-to-end integration)** Digitalization across the entire product lifecycle — design, manufacturing, and service.
+**(Horizontal integration)** Digitally connects the entire value chain, from suppliers through production to customers.
+**(Vertical integration)** Real-time linkage across layers, from shop-floor equipment (OT) to management systems (IT).
+**(End-to-end integration)** Digitalization across the entire product lifecycle — design, manufacturing, and service.
 
-**The 4 stages of industrial revolution**
+**The Four Stages of Industrial Revolution**
 
-| Revolution | Era | Core driver | Production method |
+| Revolution | Era | Core Driver | Production Method |
 |---|---|---|---|
 | **1st** | Late 18th century | Steam engine | Mechanized production |
 | **2nd** | Early 20th century | Electricity, mass production | Conveyor belts, division of labor |
@@ -35,9 +35,9 @@ flowchart LR
 
 ---
 
-## 2. Industry 4.0's core structure
+## 2. Core Structure of Industry 4.0
 
-### A. The 9 core technologies
+### A. The Nine Core Technologies
 
 ```mermaid
 flowchart TD
@@ -74,9 +74,9 @@ flowchart TD
     style R3 fill:none,stroke:none
 ```
 
-| Core technology | Manufacturing application | Expected benefit |
+| Core Technology | Manufacturing Application | Expected Benefit |
 |---|---|---|
-| **IoT/IIoT** | Networks equipment, sensors, and products to collect real-time status | Higher equipment utilization, early defect detection |
+| **IoT/IIoT** | Networks equipment, sensors, and products to collect real-time status | Higher equipment utilization, earlier defect detection |
 | **Big data/AI** | Analyzes production data for predictive maintenance and quality-anomaly detection | 50%↓ downtime, minimized defect rate |
 | **Digital twin** | Virtually replicates the physical factory for simulation and optimization | Shorter time-to-market, process optimization |
 | **Collaborative robots** | Flexible automation that works alongside humans without safety fencing | Flexibility for low-volume, high-mix production |
@@ -85,21 +85,21 @@ flowchart TD
 
 ---
 
-### B. Smart factory architecture
+### B. Smart Factory Architecture
 
 ```mermaid
 flowchart TD
-    subgraph L1["Shop-floor control level (OT)"]
+    subgraph L1["Shop-Floor Control Level (OT)"]
         direction LR
         F1["Sensors/actuators —<br/>equipment, robots, AGVs"]
         F2["PLC/DCS/CNC —<br/>real-time control"]
     end
-    subgraph L2["Operations management level (MES)"]
+    subgraph L2["Operations Management Level (MES)"]
         direction LR
         M1["MES —<br/>production execution management,<br/>work orders, quality, tracking"]
         M2["SCADA —<br/>process monitoring,<br/>data collection and visualization"]
     end
-    subgraph L3["Business management level (ERP/Cloud)"]
+    subgraph L3["Business Management Level (ERP/Cloud)"]
         direction LR
         E1["ERP/PLM —<br/>management, resource, and<br/>product lifecycle management"]
         E2["Big data/AI —<br/>predictive analytics,<br/>optimization and decision-making"]
@@ -114,7 +114,7 @@ flowchart TD
     style L3 fill:#1E3A5F,stroke:#1E3A5F,color:#fff
 ```
 
-| Level | Role | Core system | Communication protocol |
+| Level | Role | Core System | Communication Protocol |
 |---|---|---|---|
 | **Shop-floor control (L1)** | Direct equipment control, sensor data collection | PLC, DCS, CNC, Robot | OPC-UA, MQTT, Modbus |
 | **Operations management (L2)** | Production execution, process monitoring, quality tracking | MES, SCADA, WMS | OPC-UA, REST API |
@@ -122,11 +122,11 @@ flowchart TD
 
 ---
 
-## 3. Expected benefits and practical application of adopting Industry 4.0
+## 3. Expected Benefits and Application of Industry 4.0 Adoption
 
-| Category | Key expected benefit | Practical application |
+| Category | Key Expected Benefits | Application and Practical Approach |
 |---|---|---|
 | **Higher productivity** | Automation and optimization raise output and OEE (Overall Equipment Effectiveness) | Target 95%+ equipment utilization via AI predictive maintenance |
-| **Quality innovation** | AI vision inspection and real-time SPC minimize defect rate | Build a camera/deep-learning-based inline automatic inspection system |
+| **Quality innovation** | AI vision inspection and real-time SPC minimize defect rate | Build a camera- and deep-learning-based inline automatic inspection system |
 | **Flexible production** | Digital twins and cobots handle low-volume, high-mix demand | Simulate mixed-model production lines before applying them on the shop floor |
-| **Supply-chain integration** | Horizontal integration connects suppliers, production, and customers in real time | Build a supply-chain visibility platform (control tower) |
+| **Supply chain integration** | Horizontal integration connects suppliers, production, and customers in real time | Build a supply chain visibility platform (control tower) |

@@ -6,23 +6,23 @@ weight: 4
 # Quantum Computing
 **Quantum Computing & Information**
 
-## 1. Overview: Quantum computing, a fundamental innovation in the computing paradigm
+## 1. Overview of Quantum Computing, a Fundamental Innovation in the Computing Paradigm
 ```mermaid
 flowchart LR
-    A["Binary bit computation"] -- "Shift to qubits based on superposition and entanglement" --> B["Quantum Computing"]
+    A["Binary bit computation"] -- "Shift to qubits based on superposition and entanglement" --> B["Quantum computing"]
 ```
 **Definition**: A technology that exponentially increases computational speed by using qubits, which exploit the quantum-mechanical phenomena of **superposition** and **entanglement**, instead of classical bits (0 or 1).
 
 **Characteristics**:
- **(Quantum advantage)** Leverages superposition and entanglement to deliver computational power that overwhelms classical supercomputers on specific problems.
- **(Algorithmic advantage)** Achieves exponential speedups in Shor's algorithm (factoring) and Grover's algorithm (search).
- **(Security impact)** Threatens current RSA/ECC cryptosystems, accelerating the shift to Post-Quantum Cryptography (PQC).
+**(Quantum advantage)** Leverages superposition and entanglement to deliver computational power that overwhelms classical supercomputers on specific problems.
+**(Algorithmic advantage)** Achieves exponential speedups in Shor's algorithm (factoring) and Grover's algorithm (search).
+**(Security impact)** Threatens current RSA/ECC cryptosystems, accelerating the shift to Post-Quantum Cryptography (PQC).
 
 ---
 
-## 2. Quantum computing's core principles and architecture
+## 2. Core Principles and Architecture of Quantum Computing
 
-### A. Key physical properties of quantum systems
+### A. Key Physical Properties of Quantum Systems
 
 ```mermaid
 flowchart LR
@@ -40,7 +40,7 @@ flowchart LR
     style ENT fill:#F3E5F5,stroke:#7B1FA2
 ```
 
-| Core principle | Description | Business value |
+| Core Principle | Description | Business Value |
 |---|---|---|
 | **Superposition** | n qubits represent 2^n states simultaneously | Exponential parallel computation performance |
 | **Entanglement** | The state of one qubit instantly affects another | Simulating relationships between complex data |
@@ -48,7 +48,7 @@ flowchart LR
 
 ---
 
-### B. Quantum computing implementation approaches and technology stack
+### B. Quantum Computing Implementation Approaches and Technology Stack
 
 ```mermaid
 flowchart TD
@@ -71,7 +71,7 @@ flowchart TD
     style R2 fill:none,stroke:none
 ```
 
-| Category | Key content | Notes |
+| Category | Key Content | Notes |
 |---|---|---|
 | **NISQ** | Noisy Intermediate-Scale Quantum | Present-day, medium-scale quantum devices with errors |
 | **Error correction** | Quantum Error Correction (QEC) | Essential technology for practical quantum computers |
@@ -79,9 +79,9 @@ flowchart TD
 
 ---
 
-## 3. Quantum computing's ripple effects and industry outlook
+## 3. Ripple Effects and Industry Outlook for Quantum Computing
 
-| Category | Key impact / application area | Response strategy |
+| Category | Key Impact / Application Area | Response Strategy |
 |---|---|---|
 | **Security and cryptography** | Threatens public-key cryptosystems (RSA, etc.) | Adopt and prepare Post-Quantum Cryptography (PQC) |
 | **New materials/drugs** | Molecular-level simulation | Higher-efficiency batteries, shorter drug-candidate discovery timelines |

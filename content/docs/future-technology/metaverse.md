@@ -4,9 +4,9 @@ weight: 7
 ---
 
 # Metaverse
-**A persistent virtual space fusing the physical and digital worlds**
+**A Persistent Virtual Space Fusing the Physical and Digital Worlds**
 
-## 1. Overview: the Metaverse, a next-generation internet space where reality and virtuality merge into immersive interaction
+## 1. Overview of the Metaverse, a Next-Generation Internet Space Where Reality and Virtuality Merge into Immersive Interaction
 
 ```mermaid
 flowchart LR
@@ -20,13 +20,13 @@ flowchart LR
 **Definition**: A term originating from Neal Stephenson's novel "Snow Crash" (1992). It refers broadly to a **persistent, immersive, interactive 3D digital space** where **physical reality** and **virtual space** merge, letting users interact through avatars and carry out economic, social, and cultural activity.
 
 **Characteristics**:
- **(Persistence)** The world continues to exist and evolve whether or not users are connected.
- **(Presence)** XR (VR/AR/MR) technology provides a sense of immersion as if physically present.
- **(Economic activity)** Enables owning, trading, and monetizing digital assets via NFTs and blockchain.
+**(Persistence)** The world continues to exist and evolve whether or not users are connected.
+**(Presence)** XR (VR/AR/MR) technology provides a sense of immersion as if physically present.
+**(Economic activity)** Enables owning, trading, and monetizing digital assets via NFTs and blockchain.
 
-**Classifying types of metaverse**
+**Classifying Types of Metaverse**
 
-| Type | Characteristics | Representative examples |
+| Type | Characteristics | Representative Examples |
 |---|---|---|
 | **Augmented Reality (AR)** | Overlays digital information on reality | Pokémon GO, industrial AR guides |
 | **Lifelogging** | Digitally records and shares everyday activity | Instagram, Apple Health, wearables |
@@ -35,9 +35,9 @@ flowchart LR
 
 ---
 
-## 2. The metaverse's core structure
+## 2. Core Structure of the Metaverse
 
-### A. Metaverse components and technology layers
+### A. Metaverse Components and Technology Layers
 
 ```mermaid
 flowchart TD
@@ -64,9 +64,9 @@ flowchart TD
     style R2 fill:none,stroke:none
 ```
 
-**Metaverse maturity stages (based on the Gartner Hype Cycle)**
+**Metaverse Maturity Stages (Based on the Gartner Hype Cycle)**
 
-| Stage | Current level | Core technology |
+| Stage | Current Level | Core Technology |
 |---|---|---|
 | **Early metaverse** | Game/social-platform level | Roblox, Fortnite, VRChat |
 | **Industrial metaverse** | Expanding into manufacturing, healthcare, training | Digital twins, industrial AR |
@@ -75,11 +75,11 @@ flowchart TD
 
 ---
 
-### B. Industry applications and governance of the metaverse
+### B. Industry Applications and Governance of the Metaverse
 
 ```mermaid
 flowchart LR
-    subgraph IND["Metaverse applications by industry"]
+    subgraph IND["Metaverse Applications by Industry"]
         direction TB
         I1["Manufacturing/industry<br/>digital-twin factories,<br/>AR work guides,<br/>remote maintenance"]
         I2["Education/training<br/>immersive simulation,<br/>virtual practice environments,<br/>collaborative learning spaces"]
@@ -90,23 +90,23 @@ flowchart LR
     style IND fill:#E3F2FD,stroke:#1976D2,color:#1E3A5F
 ```
 
-**Key metaverse governance issues**
+**Key Metaverse Governance Issues**
 
-| Governance area | Key challenge | Direction of response |
+| Governance Area | Key Challenge | Direction of Response |
 |---|---|---|
 | **Personal data/privacy** | Large-scale collection of biometric, behavioral, and spatial data | On-device processing, data-minimization principles |
 | **Digital identity/authentication** | Avatar impersonation, identity forgery, deepfake avatars | A DID-based, verified digital-identity framework |
-| **Digital-asset protection** | NFT copyright, fraud, taxation, regulatory gaps | Establishing blockchain's legal status and tax rules |
+| **Digital asset protection** | NFT copyright, fraud, taxation, regulatory gaps | Establishing blockchain's legal status and tax rules |
 | **Addiction/health** | Over-immersion, escapism, social isolation | Usage-time limits, mental-health monitoring |
 | **Platform monopoly** | A few big-tech firms dominating the metaverse ecosystem | Spreading open standards (OpenXR, WebXR) |
 
 ---
 
-## 3. Expected benefits and practical application of metaverse technology
+## 3. Expected Benefits and Application of Metaverse Technology
 
-| Category | Key expected benefit | Practical application |
+| Category | Key Expected Benefits | Application and Practical Approach |
 |---|---|---|
 | **Education/training** | Provides realistic training environments without real-world risk or cost | Adopt simulation-based training for military, medical, and construction sites |
 | **Work innovation** | Improves remote-team collaboration immersion and creative collaboration spaces | Virtual offices, collaborative metaverse tools (Spatial, Microsoft Mesh) |
 | **Customer experience** | Virtual shopping, fitting, and spatial experiences improve conversion rates | Build virtual showrooms for fashion, furniture, and real estate |
-| **Digital-twin linkage** | Virtually replicates physical systems to optimize operations | Digital-twin platforms for smart factories and smart cities |
+| **Digital twin linkage** | Virtually replicates physical systems to optimize operations | Digital-twin platforms for smart factories and smart cities |

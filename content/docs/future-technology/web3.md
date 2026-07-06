@@ -4,9 +4,9 @@ weight: 6
 ---
 
 # Web 3.0
-**The decentralized internet paradigm**
+**The Decentralized Internet Paradigm**
 
-## 1. Overview: Web 3.0, the next-generation internet where users directly own and control their data and assets through decentralization
+## 1. Overview of Web 3.0, the Next-Generation Internet Where Users Directly Own and Control Their Data and Assets Through Decentralization
 
 ```mermaid
 flowchart LR
@@ -20,11 +20,11 @@ flowchart LR
 **Definition**: A **decentralized** internet paradigm built on blockchain technology that operates without centralized servers or platforms. Users directly own and control their own data, digital assets, and identity, and smart contracts enable trustless automatic transactions — a next-generation web structure.
 
 **Characteristics**:
- **(Decentralization)** Operates via P2P networks and blockchain rather than relying on any single company or server.
- **(Token economy)** Incentivizes participants through cryptocurrency, NFTs, and governance tokens.
- **(Self-Sovereign Identity, SSI)** Manages digital identity via DID (decentralized identifiers) without dependence on any platform.
+**(Decentralization)** Operates via P2P networks and blockchain rather than relying on any single company or server.
+**(Token economy)** Incentivizes participants through cryptocurrency, NFTs, and governance tokens.
+**(Self-Sovereign Identity, SSI)** Manages digital identity via DID (decentralized identifiers) without dependence on any platform.
 
-**Comparing the evolution of the Web**
+**Comparing the Evolution of the Web**
 
 | Category | Web 1.0 | Web 2.0 | Web 3.0 |
 |---|---|---|---|
@@ -36,9 +36,9 @@ flowchart LR
 
 ---
 
-## 2. Web 3.0's core structure
+## 2. Core Structure of Web 3.0
 
-### A. Web 3.0's core technologies
+### A. Core Technologies of Web 3.0
 
 ```mermaid
 flowchart TD
@@ -61,10 +61,10 @@ flowchart TD
     style R2 fill:none,stroke:none
 ```
 
-| Core technology | Role | Representative implementation |
+| Core Technology | Role | Representative Implementation |
 |---|---|---|
 | **Blockchain (Layer 1/2)** | Basis for decentralized transactions and immutable data recording | Ethereum, Solana, Polygon, Arbitrum |
-| **Smart contracts** | Intermediary-free automatic execution of contracts/logic | Solidity, OpenZeppelin, Hardhat |
+| **Smart contracts** | Intermediary-free automatic execution of contracts and logic | Solidity, OpenZeppelin, Hardhat |
 | **Wallet** | Manages digital assets and identity via a private key | MetaMask, WalletConnect, Phantom |
 | **DID/SSI** | Self-sovereign identity independent of any platform | W3C DID, DIF, Microsoft ION |
 | **Distributed storage** | Content-addressed decentralized file storage | IPFS, Arweave, Filecoin |
@@ -72,7 +72,7 @@ flowchart TD
 
 ---
 
-### B. Decentralized applications
+### B. Decentralized Applications
 
 ```mermaid
 flowchart LR
@@ -88,7 +88,7 @@ flowchart LR
         N2["DAO<br/>Decentralized autonomous<br/>organization — MakerDAO, Uniswap DAO"]
     end
 
-    subgraph DAPP["DApp infrastructure"]
+    subgraph DAPP["DApp Infrastructure"]
         direction TB
         A1["GameFi<br/>P2E game economy —<br/>Axie, StepN"]
         A2["SocialFi<br/>Decentralized social media —<br/>Lens Protocol"]
@@ -101,7 +101,7 @@ flowchart LR
     style DAPP    fill:#E8F5E9,stroke:#388E3C,color:#1B5E20
 ```
 
-| Application | Concept | Key characteristic |
+| Application | Concept | Key Characteristic |
 |---|---|---|
 | **DeFi** | Financial services (lending, trading, deposits) without a bank or broker | Smart-contract-based automation, TVL (Total Value Locked) metric |
 | **NFT** | Blockchain-based proof of unique ownership of a digital asset | Non-fungible ownership, copyright/content monetization |
@@ -111,9 +111,9 @@ flowchart LR
 
 ---
 
-## 3. Expected benefits and practical application of Web 3.0 technology
+## 3. Expected Benefits and Application of Web 3.0 Technology
 
-| Category | Key expected benefit | Practical application |
+| Category | Key Expected Benefits | Application and Practical Approach |
 |---|---|---|
 | **Data sovereignty** | Individuals directly own and control their own data | DID-based authentication provides identity portability across services |
 | **Financial inclusion** | Access to financial services without a bank account | DeFi protocols reduce the cost of overseas remittances and microloans |

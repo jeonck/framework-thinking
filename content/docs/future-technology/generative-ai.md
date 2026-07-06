@@ -6,23 +6,23 @@ weight: 1
 # Generative AI
 **Generative Artificial Intelligence & LLM**
 
-## 1. Overview: Generative AI, an artificial intelligence that creates and communicates
+## 1. Overview of Generative AI, an Artificial Intelligence That Creates and Communicates
 ```mermaid
 flowchart LR
     A["AI focused on classification/prediction"] -- "Shift to creative content generation and communication" --> B["Generative AI"]
 ```
-**Definition**: An artificial intelligence technology that goes beyond simply classifying or predicting from learned data, and instead generates new content — text, images, audio, code — on its own.
+**Definition**: An artificial intelligence technology that goes beyond simply classifying or predicting from learned data, and instead generates new content — text, images, audio, and code — on its own.
 
 **Characteristics**:
- **(LLM-centered)** Built on Large Language Models (LLMs) to generate a wide range of content — text, code, images, and more.
- **(Prompt engineering)** Output quality varies greatly with input style, making prompt engineering a core skill.
- **(Multimodal)** Multimodal capability that integrates text, image, voice, and video is rapidly expanding the range of applications.
+**(LLM-centered)** Built on large language models (LLMs) to generate a wide range of content, including text, code, and images.
+**(Prompt engineering)** Output quality varies greatly with input style, making prompt engineering a core skill.
+**(Multimodal)** Multimodal capability integrating text, image, voice, and video is rapidly expanding the range of applications.
 
 ---
 
-## 2. Generative AI's core technology and architecture
+## 2. Core Technology and Architecture of Generative AI
 
-### A. Evolution built on the Transformer architecture
+### A. Evolution Built on the Transformer Architecture
 
 ```mermaid
 flowchart TD
@@ -45,16 +45,16 @@ flowchart TD
     style FINE fill:#FFF3E0,stroke:#F57C00
 ```
 
-| Core technology | Description | Role |
+| Core Technology | Description | Role |
 |---|---|---|
-| **Self-Attention** | Captures relational meaning between words in a sentence | Understands context, resolves long-range dependencies |
+| **Self-Attention** | Captures the relational meaning between words in a sentence | Understands context, resolves long-range dependencies |
 | **RLHF** | Trains using human preference as a reward function | Aligns AI responses with human values |
 | **Prompt Engineering** | Optimizes the instructions given to the AI | Controls the quality and accuracy of generated output |
-| **RAG** | Generates answers by referencing an external knowledge base | Prevents hallucination and provides up-to-date information |
+| **RAG** | Generates answers by referencing an external knowledge base | Prevents hallucination, provides up-to-date information |
 
 ---
 
-### B. Major generative AI models and service types
+### B. Major Generative AI Models and Service Types
 
 ```mermaid
 flowchart TD
@@ -68,19 +68,19 @@ flowchart TD
   Multimodal --> Node6["Integrated understanding and generation across text, image, and audio"]
 ```
 
-| Category | Key technology model | Representative service |
+| Category | Key Technology Model | Representative Service |
 |---|---|---|
 | **Closed Source** | Undisclosed weights and architecture | ChatGPT, Claude, Gemini |
-| **Open Source** | Community-shared, can be deployed locally | Llama 3, Mistral, Gemma |
+| **Open Source** | Community-shared, deployable locally | Llama 3, Mistral, Gemma |
 | **SLM** | Small models specialized for a specific domain | On-device AI, proprietary enterprise models |
 
 ---
 
-## 3. Expected benefits and risk-response strategies for adopting Generative AI
+## 3. Expected Benefits and Risk-Response Strategies for Generative AI Adoption
 
-| Category | Key expected benefit | Risk and response strategy |
+| Category | Key Expected Benefits | Risk and Response Strategy |
 |---|---|---|
-| **Productivity innovation** | Automates repetitive tasks and content creation | Prevent copyright infringement and ensure transparency (labeling AI-generated content) |
-| **Personalized experience** | Delivers tailored education, healthcare, and service consultation | Prevent data-privacy and personal-data leaks (apply DLP) |
-| **Business innovation** | New service models and creative problem-solving | Verify hallucination and adopt RAG |
-| **Ethical use** | Expands and democratizes access to knowledge | Remove bias and establish AI ethics guidelines |
+| **Productivity innovation** | Automates repetitive tasks and content creation | Prevent copyright infringement, ensure transparency (labeling AI-generated content) |
+| **Personalized experience** | Delivers tailored education, healthcare, and service consultation | Prevent data privacy and personal-data leaks (apply DLP) |
+| **Business innovation** | Enables new service models and creative problem-solving | Verify hallucination, adopt RAG |
+| **Ethical use** | Expands and democratizes access to knowledge | Remove bias, establish AI ethics guidelines |
