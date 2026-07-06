@@ -14,8 +14,8 @@ flowchart LR
 **Core**: An international standard for software process improvement and capability determination — a framework for systematically assessing and improving an organization's process performance capability.
 
 **Characteristics**:  
- **(Capability dimension**) Assesses process maturity by defining six levels.  
- **(Process dimension**) Classifies and manages the scope of an organization's processes.  
+ **(Capability dimension)** Assesses process maturity by defining six levels.  
+ **(Process dimension)** Classifies and manages the scope of an organization's processes.  
 
 ---
 

@@ -14,9 +14,9 @@ flowchart LR
 **Definition**: An artificial intelligence technology that goes beyond simply classifying or predicting from learned data, and instead generates new content — text, images, audio, code — on its own.
 
 **Characteristics**:
- **(LLM-centered**) Built on Large Language Models (LLMs) to generate a wide range of content — text, code, images, and more.
- **(Prompt engineering**) Output quality varies greatly with input style, making prompt engineering a core skill.
- **(Multimodal**) Multimodal capability that integrates text, image, voice, and video is rapidly expanding the range of applications.
+ **(LLM-centered)** Built on Large Language Models (LLMs) to generate a wide range of content — text, code, images, and more.
+ **(Prompt engineering)** Output quality varies greatly with input style, making prompt engineering a core skill.
+ **(Multimodal)** Multimodal capability that integrates text, image, voice, and video is rapidly expanding the range of applications.
 
 ---
 

@@ -14,8 +14,8 @@ flowchart LR
 **Core**: An organizational diagnosis model developed by McKinsey that analyzes organizational effectiveness and creates synergy through seven interrelated elements.
 
 **Characteristics**:  
- **(Hard-Soft S harmony**) Emphasizes harmony between the Hard S elements (strategy, structure, systems) and the Soft S elements (shared values, style, staff, skills).  
- **(Change and strategy alignment**) Used as a core diagnostic tool for organizational change management and strategic alignment.  
+ **(Hard-Soft S harmony)** Emphasizes harmony between the Hard S elements (strategy, structure, systems) and the Soft S elements (shared values, style, staff, skills).  
+ **(Change and strategy alignment)** Used as a core diagnostic tool for organizational change management and strategic alignment.  
 
 ---
 

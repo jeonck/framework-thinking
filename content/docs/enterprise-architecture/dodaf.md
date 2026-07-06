@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: An enterprise architecture framework used by the US Department of Defense (DoD) to describe the architecture of complex defense systems, programs, and organizations through a **standardized system of views**, achieving interoperability, more efficient system acquisition, and decision support.
 
 **Characteristics**:
- **(4-view system**) Started as a 4-view system (AV, OV, SV, TV) in DoDAF 1.0, expanded to 8 view categories in DoDAF 2.0.
- **(Defense-domain specialization**) Unlike TOGAF or Zachman, it is specialized for the defense, military, and security domain — mission-centric architecture design.
- **(JCIDS linkage**) Linked to the US DoD's JCIDS (Joint Capabilities Integration and Development System) and to national defense informatization systems elsewhere.
+ **(4-view system)** Started as a 4-view system (AV, OV, SV, TV) in DoDAF 1.0, expanded to 8 view categories in DoDAF 2.0.
+ **(Defense-domain specialization)** Unlike TOGAF or Zachman, it is specialized for the defense, military, and security domain — mission-centric architecture design.
+ **(JCIDS linkage)** Linked to the US DoD's JCIDS (Joint Capabilities Integration and Development System) and to national defense informatization systems elsewhere.
 
 ---
 
@@ -53,19 +53,19 @@ flowchart TD
 
 | View | Key question | Key deliverables | Target stakeholders |
 |---|---|---|---|
-| **All View (AV**) | What is this architecture for? | AV-1 (Overview), AV-2 (Integrated Dictionary) | All stakeholders |
-| **Operational View (OV**) | How is the mission carried out? | OV-1 (High-level concept), OV-5 (Operational activities) | Operations planners |
-| **Systems View (SV**) | Which systems support operations? | SV-1 (System interfaces), SV-4 (Functional description) | System engineers |
-| **Technical View (TV**) | Which standards and technologies apply? | TV-1 (Technical standards profile) | Technical architects |
+| **All View (AV)** | What is this architecture for? | AV-1 (Overview), AV-2 (Integrated Dictionary) | All stakeholders |
+| **Operational View (OV)** | How is the mission carried out? | OV-1 (High-level concept), OV-5 (Operational activities) | Operations planners |
+| **Systems View (SV)** | Which systems support operations? | SV-1 (System interfaces), SV-4 (Functional description) | System engineers |
+| **Technical View (TV)** | Which standards and technologies apply? | TV-1 (Technical standards profile) | Technical architects |
 
 **DoDAF 2.0 expanded view system**
 
 | Additional view | Description |
 |---|---|
-| **Capability View (CV**) | Gap analysis between required and current capabilities |
-| **Project View (PV**) | Program/project schedule and investment planning |
-| **Services View (SvcV**) | Representation of SOA-based service architecture |
-| **Data & Information View (DIV**) | Data model and information structure |
+| **Capability View (CV)** | Gap analysis between required and current capabilities |
+| **Project View (PV)** | Program/project schedule and investment planning |
+| **Services View (SvcV)** | Representation of SOA-based service architecture |
+| **Data & Information View (DIV)** | Data model and information structure |
 
 ---
 

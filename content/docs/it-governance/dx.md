@@ -12,9 +12,9 @@ flowchart LR
 **Core**: The process of applying digital technology across society to fundamentally change traditional ways of operating and business models.
 
 **Characteristics**:  
- **(Technology**) Convergence of digital technologies such as cloud, AI, and IoT.  
- **(People**) Building digital capability and changing ways of working.  
- **(Process**) Shifting to a data-driven decision-making system.  
+ **(Technology)** Convergence of digital technologies such as cloud, AI, and IoT.  
+ **(People)** Building digital capability and changing ways of working.  
+ **(Process)** Shifting to a data-driven decision-making system.  
 
 ---
 

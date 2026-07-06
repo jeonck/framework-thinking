@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: A development methodology that extends TDD to the business perspective. It specifies the **behavior** a system must exhibit as **Given-When-Then natural-language scenarios** readable by business stakeholders, and links these to automated tests — a collaboration-centered methodology that builds shared understanding among developers, QA, and business experts.
 
 **Characteristics**:
-**(Ubiquitous Language**) Scenarios are written in a near-natural language such as Gherkin, so non-technical stakeholders can review them.
-**(Executable specification**) Scenarios connect directly to automated test code, so requirements, implementation, and tests always stay aligned.
-**(Collaborative discovery**) 3 Amigos (developer, QA, business) workshops resolve requirement ambiguity before development begins.
+**(Ubiquitous Language)** Scenarios are written in a near-natural language such as Gherkin, so non-technical stakeholders can review them.
+**(Executable specification)** Scenarios connect directly to automated test code, so requirements, implementation, and tests always stay aligned.
+**(Collaborative discovery)** 3 Amigos (developer, QA, business) workshops resolve requirement ambiguity before development begins.
 
 ---
 

@@ -14,9 +14,9 @@ flowchart LR
 **Definition**: An integrated management system that measures a service's performance and reliability with objective indicators (SLI), sets target values to be achieved (SLO), and defines the commitment made when those targets are missed (SLA).
 
 **Characteristics**:
-**(Aligned expectations**) The SLA-SLO-SLI hierarchy clearly aligns expectations between the service provider and its users.
-**(Error budget**) Quantifies the acceptable range of failure with an Error Budget, managing the balance between development velocity and stability with data.
-**(Measurement-based**) Objectively measures and manages service quality through quantitative indicators (SLIs) such as availability, latency, and throughput.
+**(Aligned expectations)** The SLA-SLO-SLI hierarchy clearly aligns expectations between the service provider and its users.
+**(Error budget)** Quantifies the acceptable range of failure with an Error Budget, managing the balance between development velocity and stability with data.
+**(Measurement-based)** Objectively measures and manages service quality through quantitative indicators (SLIs) such as availability, latency, and throughput.
 
 ---
 

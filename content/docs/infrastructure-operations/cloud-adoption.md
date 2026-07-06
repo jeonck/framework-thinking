@@ -16,9 +16,9 @@ flowchart LR
 **Definition**: A strategic framework for migrating an organization's IT assets from on-premises to a cloud environment, or for building new systems as cloud-native from the outset.
 
 **Characteristics**:
-**(Agility-focused**) Prioritizes agility and scalability as strategic goals ahead of cost reduction alone.
-**(Hybrid strategy**) Uses multi-cloud and hybrid-cloud strategies to avoid vendor lock-in and maximize flexibility.
-**(6R migration**) Selects a migration path suited to each workload's characteristics using the 6R strategies — Rehost, Replatform, Refactor, and others.
+**(Agility-focused)** Prioritizes agility and scalability as strategic goals ahead of cost reduction alone.
+**(Hybrid strategy)** Uses multi-cloud and hybrid-cloud strategies to avoid vendor lock-in and maximize flexibility.
+**(6R migration)** Selects a migration path suited to each workload's characteristics using the 6R strategies — Rehost, Replatform, Refactor, and others.
 
 ---
 

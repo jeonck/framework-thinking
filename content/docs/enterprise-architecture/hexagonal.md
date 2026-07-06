@@ -17,12 +17,12 @@ flowchart LR
     style C fill:#E8F5E9,stroke:#388E3C,color:#000
 ```
 
-**Definition**: An architectural pattern proposed by Alistair Cockburn that places an application's core **business logic (the domain core**) at the center of a hexagon, connecting to external systems (UI, DB, external APIs) through **ports (interfaces**) and **adapters (implementations**), so business logic never depends on external technology at all.
+**Definition**: An architectural pattern proposed by Alistair Cockburn that places an application's core **business logic (the domain core)** at the center of a hexagon, connecting to external systems (UI, DB, external APIs) through **ports (interfaces)** and **adapters (implementations)**, so business logic never depends on external technology at all.
 
 **Characteristics**:
- **(Driving Side, left**) The external world that drives the application (UI, tests, CLI) — inbound adapters.
- **(Driven Side, right**) The external world driven by the application (DB, messaging, external APIs) — outbound adapters.
- **(Dependency inversion**) A conceptual precursor to Clean Architecture, fully separating inside from outside via the Dependency Inversion Principle (DIP).
+ **(Driving Side, left)** The external world that drives the application (UI, tests, CLI) — inbound adapters.
+ **(Driven Side, right)** The external world driven by the application (DB, messaging, external APIs) — outbound adapters.
+ **(Dependency inversion)** A conceptual precursor to Clean Architecture, fully separating inside from outside via the Dependency Inversion Principle (DIP).
 
 ---
 

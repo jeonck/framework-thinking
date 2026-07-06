@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: A causal diagram developed by Kaoru Ishikawa, a pioneer of Japanese quality management, that represents the effect (problem or defect) as a fish's head and categories of potential causes as the bones, systematically identifying and analyzing the root causes of a problem through the **6M classification system**.
 
 **Characteristics**:
-**(Visual structuring**) Represents complex cause-and-effect relationships in an intuitive fishbone-shaped diagram.
-**(Team brainstorming**) Effective as a tool for exhaustively surfacing causes from diverse perspectives.
-**(Linked with other quality tools**) Combined with 5-Why analysis and Pareto charts, it serves as a core analysis tool for **quality circles and Six Sigma DMAIC**.
+**(Visual structuring)** Represents complex cause-and-effect relationships in an intuitive fishbone-shaped diagram.
+**(Team brainstorming)** Effective as a tool for exhaustively surfacing causes from diverse perspectives.
+**(Linked with other quality tools)** Combined with 5-Why analysis and Pareto charts, it serves as a core analysis tool for **quality circles and Six Sigma DMAIC**.
 
 ---
 

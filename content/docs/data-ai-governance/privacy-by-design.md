@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: A privacy approach proposed by Dr. Ann Cavoukian that **embeds privacy protection as the default from the design stage** of systems, services, and business processes, realizing a privacy model centered on proactive prevention rather than after-the-fact remediation.
 
 **Characteristics**:
- **(Legal basis for GDPR**) The concept underlying GDPR Article 25, "Data protection by design and by default."
- **(Compatible values**) Treats functionality and privacy not as a trade-off but as **compatible values**.
- **(Enterprise-wide framework**) An enterprise-wide framework integrating technical measures (encryption, anonymization) with organizational measures (policy, training).
+ **(Legal basis for GDPR)** The concept underlying GDPR Article 25, "Data protection by design and by default."
+ **(Compatible values)** Treats functionality and privacy not as a trade-off but as **compatible values**.
+ **(Enterprise-wide framework)** An enterprise-wide framework integrating technical measures (encryption, anonymization) with organizational measures (policy, training).
 
 ---
 

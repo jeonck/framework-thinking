@@ -15,9 +15,9 @@ flowchart LR
 **Definition**: A framework established by the U.S. National Institute of Standards and Technology (NIST) that gives organizations a common language and structure for understanding, managing, and communicating cybersecurity risk.
 
 **Characteristics**:
- **(Flexible structure**) A business-driven structure that lets organizations of any industry or size freely choose their level of adoption.
- **(3 components**) Organizes cybersecurity capability into three elements: Core (functions), Tiers (maturity), and Profiles (current/target).
- **(Stronger governance**) CSF 2.0 introduces a new Govern function, explicitly strengthening executive accountability and governance.
+ **(Flexible structure)** A business-driven structure that lets organizations of any industry or size freely choose their level of adoption.
+ **(3 components)** Organizes cybersecurity capability into three elements: Core (functions), Tiers (maturity), and Profiles (current/target).
+ **(Stronger governance)** CSF 2.0 introduces a new Govern function, explicitly strengthening executive accountability and governance.
 
 ---
 

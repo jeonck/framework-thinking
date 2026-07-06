@@ -17,12 +17,12 @@ flowchart LR
     style C fill:#E8F5E9,stroke:#388E3C,color:#000
 ```
 
-**Definition**: A public knowledge base built by the MITRE Corporation that systematically classifies attacker **Tactics, Techniques, and Procedures (TTPs**) based on real cyberattack cases. It is a global cybersecurity standard framework that defenders use to understand attacker behavior, map detection rules, identify defense gaps, and leverage threat intelligence.
+**Definition**: A public knowledge base built by the MITRE Corporation that systematically classifies attacker **Tactics, Techniques, and Procedures (TTPs)** based on real cyberattack cases. It is a global cybersecurity standard framework that defenders use to understand attacker behavior, map detection rules, identify defense gaps, and leverage threat intelligence.
 
 **Characteristics**:
- **(Evidence-based**) Contains roughly 130 tactics and techniques extracted from real APT group attack cases (Enterprise matrix).
- **(Matrix structure**) Visualizes the attack surface as a matrix of 14 tactics (columns) by many techniques (rows).
- **(Granular analysis**) Provides analysis at a **more granular tactic/technique level** than the Cyber Kill Chain — directly usable for writing detection rules.
+ **(Evidence-based)** Contains roughly 130 tactics and techniques extracted from real APT group attack cases (Enterprise matrix).
+ **(Matrix structure)** Visualizes the attack surface as a matrix of 14 tactics (columns) by many techniques (rows).
+ **(Granular analysis)** Provides analysis at a **more granular tactic/technique level** than the Cyber Kill Chain — directly usable for writing detection rules.
 
 ---
 

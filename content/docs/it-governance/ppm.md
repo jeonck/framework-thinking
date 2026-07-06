@@ -12,8 +12,8 @@ flowchart LR
 **Core**: A management framework that manages a company's entire set of projects as a single portfolio to maximize business value and minimize risk.
 
 **Characteristics**:  
- **(Prioritization and resource allocation**) Optimizes project prioritization and resource allocation.  
- **(Enterprise investment efficiency**) Manages IT investment efficiency from an enterprise-wide perspective, beyond individual projects.  
+ **(Prioritization and resource allocation)** Optimizes project prioritization and resource allocation.  
+ **(Enterprise investment efficiency)** Manages IT investment efficiency from an enterprise-wide perspective, beyond individual projects.  
 
 ---
 

@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: A data management system that centrally standardizes an enterprise's core shared data (master data) — such as customers, products, suppliers, and organizations — creates a **Golden Record**, and consistently distributes and manages it across enterprise systems.
 
 **Characteristics**:
- **(Core reference data**) Unlike transaction data, master data changes infrequently and is shared broadly across the enterprise — it is **core reference data**.
- **(Acts as SSOT**) Serves as the **Single Source of Truth (SSOT**) that resolves data inconsistency between distributed systems.
- **(Applied across domains**) Applied across diverse business domains such as a customer 360 view, product information management (PIM), and supply-chain data integration.
+ **(Core reference data)** Unlike transaction data, master data changes infrequently and is shared broadly across the enterprise — it is **core reference data**.
+ **(Acts as SSOT)** Serves as the **Single Source of Truth (SSOT)** that resolves data inconsistency between distributed systems.
+ **(Applied across domains)** Applied across diverse business domains such as a customer 360 view, product information management (PIM), and supply-chain data integration.
 
 ---
 

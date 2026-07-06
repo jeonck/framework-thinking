@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: A public investment decision-making method that monetizes the **total costs** of a public policy or project and the **total benefits** society as a whole receives from it, converts both to present value (PV), and calculates the B/C ratio and NPV to judge the economic feasibility of a public IT project.
 
 **Characteristics**:
- **(Social perspective**) Unlike private-sector ROI, it includes **benefits to society as a whole** (administrative efficiency, public benefit, externalities).
- **(Linked to preliminary feasibility studies**) In Korea, public informatization projects over KRW 50 billion are subject to a preliminary feasibility study (by the Ministry of Economy and Finance / KDI), requiring a B/C ratio of 1.0 or higher.
- **(Supplements intangible benefits**) Intangible benefits that are hard to quantify (democratic value, equity, improved service quality) are supplemented with a separate qualitative assessment.
+ **(Social perspective)** Unlike private-sector ROI, it includes **benefits to society as a whole** (administrative efficiency, public benefit, externalities).
+ **(Linked to preliminary feasibility studies)** In Korea, public informatization projects over KRW 50 billion are subject to a preliminary feasibility study (by the Ministry of Economy and Finance / KDI), requiring a B/C ratio of 1.0 or higher.
+ **(Supplements intangible benefits)** Intangible benefits that are hard to quantify (democratic value, equity, improved service quality) are supplemented with a separate qualitative assessment.
 
 ---
 
@@ -101,10 +101,10 @@ flowchart LR
 
 | Item | 3-Year Cumulative (Present Value) |
 |---|---|
-| **Total cost (C**) | KRW 12 billion |
+| **Total cost (C)** | KRW 12 billion |
 | — Build cost (HW/SW/development) | KRW 8 billion |
 | — Operating cost (3 years) | KRW 4 billion |
-| **Total benefit (B**) | KRW 19.8 billion |
+| **Total benefit (B)** | KRW 19.8 billion |
 | — Time saved processing petitions | KRW 9 billion |
 | — Paper/printing cost savings | KRW 1.8 billion |
 | — Citizens' travel cost savings (social benefit) | KRW 6 billion |

@@ -12,8 +12,8 @@ flowchart LR
 **Core**: A methodology that follows information strategy planning (ISP) as a subsequent stage, defining detailed requirements and establishing an execution plan for building a specific system.
 
 **Characteristics**:  
- **(Master plan development**) Develops a detailed master plan that concretizes the strategic direction set by the ISP.  
- **(Feasibility and requirements**) Reviews business feasibility and defines detailed requirements.  
+ **(Master plan development)** Develops a detailed master plan that concretizes the strategic direction set by the ISP.  
+ **(Feasibility and requirements)** Reviews business feasibility and defines detailed requirements.  
 
 ---
 

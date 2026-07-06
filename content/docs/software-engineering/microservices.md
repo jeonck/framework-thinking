@@ -14,9 +14,9 @@ flowchart LR
 **Definition**: A software architecture style that decomposes a single large application into small, independently deployable service units that interact with one another through APIs.
 
 **Characteristics**:
-**(Loose coupling**) Services can be deployed and scaled independently, enabling fault isolation and minimizing the impact of change.
-**(Polyglot**) Supports a polyglot architecture in which each service can freely choose its own optimal technology stack.
-**(Cloud-native**) Optimized for containerized, orchestrated environments, naturally aligning with cloud-native strategy.
+**(Loose coupling)** Services can be deployed and scaled independently, enabling fault isolation and minimizing the impact of change.
+**(Polyglot)** Supports a polyglot architecture in which each service can freely choose its own optimal technology stack.
+**(Cloud-native)** Optimized for containerized, orchestrated environments, naturally aligning with cloud-native strategy.
 
 ---
 

@@ -6,23 +6,23 @@ weight: 3
 # Edge Computing
 **Edge Computing & MEC**
 
-## 1. Overview: Edge Computing, pushing data processing to the front lines
+## 1. Overview of Edge Computing, Moving Data Processing to the Front Line
 ```mermaid
 flowchart LR
-    A["Centralized cloud"] -- "Shift to real-time distributed processing" --> B["Edge Computing"]
+    A["Centralized cloud"] -- "Shift to real-time distributed processing" --> B["Edge computing"]
 ```
-**Definition**: A distributed computing technology that processes data in real time at, or near, the physical location where it is generated (the edge), rather than sending it to a central cloud server.
+**Definition**: A distributed computing technology that processes data in real time at or near the physical location where it is generated (the edge), rather than sending it to a central cloud server.
 
 **Characteristics**:
- **(Low-latency processing**) Processes data near where it's generated, achieving real-time response without a round trip to the cloud.
- **(Reduced bandwidth**) Local processing reduces the volume of data sent to the cloud, cutting communication cost and network load.
- **(MEC evolution**) Combined with 5G/6G as MEC (Multi-access Edge Computing), evolving into core infrastructure for autonomous driving and smart factories.
+**(Low-latency processing)** Processes data near where it is generated, delivering real-time response without a round trip to the cloud.
+**(Reduced bandwidth)** Local processing reduces the volume of data sent to the cloud, cutting communication cost and network load.
+**(MEC evolution)** Combined with 5G/6G as MEC (Multi-access Edge Computing), evolving into core infrastructure for autonomous driving and smart factories.
 
 ---
 
-## 2. Edge computing's architecture and layered structure
+## 2. Edge Computing Architecture and Layered Structure
 
-### A. The Cloud-Edge-Device 3-layer model
+### A. The Cloud-Edge-Device Three-Layer Model
 
 ```mermaid
 flowchart TD
@@ -31,11 +31,11 @@ flowchart TD
     end
 
     subgraph EDGE["Edge Layer"]
-        E1["Edge gateway,<br/>MEC server,<br/>real-time data processing"]
+        E1["Edge gateway<br/>MEC server<br/>real-time data processing"]
     end
 
     subgraph DEVICE["Device Layer (IoT)"]
-        D1["Sensors, cameras, terminals —<br/>data collection and transmission"]
+        D1["Sensors, cameras, terminals<br/>data collection and transmission"]
     end
 
     DEVICE <-->|"Real-time control"| EDGE
@@ -45,7 +45,7 @@ flowchart TD
     style EDGE fill:#E3F2FD,stroke:#1976D2,stroke-width:2px
 ```
 
-| Layer | Role and key function | Response speed |
+| Layer | Role and Key Function | Response Speed |
 |---|---|---|
 | **Central cloud** | Global optimization, large-scale computation, backup | Hundreds of ms to seconds |
 | **Edge layer** | Local analysis, filtering, immediate control | A few ms to tens of ms |
@@ -53,11 +53,11 @@ flowchart TD
 
 ---
 
-### B. Edge computing's core technology elements
+### B. Core Technology Elements of Edge Computing
 
 ```mermaid
 flowchart TD
-  EdgeTech["Edge computing technology"] --> Virt["Virtualization & containers"]
+  EdgeTech["Edge computing technology"] --> Virt["Virtualization and containers"]
   Virt --> LightweightK8sK3s["Lightweight K8s (K3s)"]
   Virt --> Docker["Docker-based microservices"]
   EdgeTech --> Network["Networking"]
@@ -71,7 +71,7 @@ flowchart TD
   Sec --> FederatedLearning["Federated Learning"]
 ```
 
-| Technology element | Details | Notes |
+| Technology Element | Details | Notes |
 |---|---|---|
 | **MEC** | Provides compute capability at the edge of the mobile network | A core 5G technology |
 | **Micro-DC** | Small-scale regional data centers | Physical infrastructure |
@@ -79,9 +79,9 @@ flowchart TD
 
 ---
 
-## 3. Expected benefits and key use cases of edge computing
+## 3. Expected Benefits and Key Use Cases of Edge Computing
 
-| Category | Key expected benefit | Practical application / use case |
+| Category | Key Expected Benefits | Practical Application and Use Cases |
 |---|---|---|
 | **Performance optimization** | Dramatically reduces response latency | Autonomous vehicles (V2X), real-time process control in smart factories |
 | **Cost reduction** | Minimizes the volume of data sent to the cloud | Analyzing and filtering high-resolution CCTV footage in smart cities |

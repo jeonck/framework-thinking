@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: A principle discovered by the Italian economist Vilfredo Pareto stating that **80% of all effects arise from 20% of all causes** — an imbalanced distribution. In quality management, it is used to prioritize improvement based on the fact that a small number of key defect causes account for the majority of all defects.
 
 **Characteristics**:
-**(Vital Few vs. Useful Many**) Identifies and focuses on the small number of factors that matter most within the whole.
-**(Pareto chart**) Uses a Pareto chart (bar chart plus cumulative line chart) to **visually rank** the impact of each cause.
-**(Linked with other quality tools**) A core analysis tool in Six Sigma DMAIC, ISO 9001, and TQM — used together with the Fishbone Diagram and 5-Why.
+**(Vital Few vs. Useful Many)** Identifies and focuses on the small number of factors that matter most within the whole.
+**(Pareto chart)** Uses a Pareto chart (bar chart plus cumulative line chart) to **visually rank** the impact of each cause.
+**(Linked with other quality tools)** A core analysis tool in Six Sigma DMAIC, ISO 9001, and TQM — used together with the Fishbone Diagram and 5-Why.
 
 ---
 
@@ -87,9 +87,9 @@ flowchart LR
 
 | Component | Description | How to Interpret |
 |---|---|---|
-| **X-axis (cause categories**) | Defect types, causes, or items arranged in descending order of frequency | The leftmost items are the highest-frequency key causes |
-| **Left Y-axis (frequency**) | The count or ratio of occurrences for each cause | Bar height shows individual contribution |
-| **Right Y-axis (cumulative %**) | The cumulative ratio from left to right (0%→100%) | The steeper the line's slope, the more critical the item |
+| **X-axis (cause categories)** | Defect types, causes, or items arranged in descending order of frequency | The leftmost items are the highest-frequency key causes |
+| **Left Y-axis (frequency)** | The count or ratio of occurrences for each cause | Bar height shows individual contribution |
+| **Right Y-axis (cumulative %)** | The cumulative ratio from left to right (0%→100%) | The steeper the line's slope, the more critical the item |
 | **80% reference line** | A horizontal line at the 80% cumulative point | Everything to the left of the line = Vital Few (focus targets) |
 
 **Example Pareto Analysis of Software Defects**
@@ -101,7 +101,7 @@ flowchart LR
 | 3 | Missing exception handling | 18 | 14% | **72%** |
 | 4 | Concurrency handling error | 12 | 10% | 82% |
 | 5 | Other | 22 | 18% | 100% |
-| **→ Vital Few (ranks 1–3**) | **Top 3 defect types** | **91** | **72%** | **priority improvement target** |
+| **→ Vital Few (ranks 1–3)** | **Top 3 defect types** | **91** | **72%** | **priority improvement target** |
 
 ---
 

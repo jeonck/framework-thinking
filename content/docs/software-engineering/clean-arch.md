@@ -17,12 +17,12 @@ flowchart LR
     style C fill:#E8F5E9,stroke:#388E3C,color:#000
 ```
 
-**Definition**: An architecture proposed by Robert C. Martin whose core principle is the Dependency Rule — **"source code dependencies must point only inward, toward policy**" — a concentric-circle layered architecture that isolates business rules from external details such as frameworks, databases, and UI.
+**Definition**: An architecture proposed by Robert C. Martin whose core principle is the Dependency Rule — "**source code dependencies must point only inward, toward policy**" — a concentric-circle layered architecture that isolates business rules from external details such as frameworks, databases, and UI.
 
 **Characteristics**:
-**(Framework independence**) Not tied to any specific framework, so business logic is unchanged when swapping Spring for FastAPI.
-**(Testability**) Business rules can be tested in isolation without external dependencies.
-**(Independent of UI, DB, and external agencies**) The UI (Web→CLI) or DB (MySQL→MongoDB) can be swapped without changing business rules.
+**(Framework independence)** Not tied to any specific framework, so business logic is unchanged when swapping Spring for FastAPI.
+**(Testability)** Business rules can be tested in isolation without external dependencies.
+**(Independent of UI, DB, and external agencies)** The UI (Web→CLI) or DB (MySQL→MongoDB) can be swapped without changing business rules.
 
 ---
 
@@ -69,7 +69,7 @@ flowchart TD
 | Principle | Description | Violation Example |
 |---|---|---|
 | **Unidirectional dependency** | Outer layers may know inner layers, but inner layers must not know outer ones | Using Spring annotations inside an Entity |
-| **Dependency Inversion (DIP**) | Inner layers define only interfaces; outer layers provide the implementation | A Use Case depending directly on JpaRepository |
+| **Dependency Inversion (DIP)** | Inner layers define only interfaces; outer layers provide the implementation | A Use Case depending directly on JpaRepository |
 | **Boundary-crossing rule** | Use interfaces/DTOs when crossing layer boundaries | Returning an Entity directly from a Controller |
 | **Data transfer** | Use simple DTOs (Data Transfer Objects) to pass data between layers | Passing a DB Entity as-is to outer layers |
 

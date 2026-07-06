@@ -15,9 +15,9 @@ flowchart LR
 **Definition**: A framework that scales agile and Lean principles so that dozens or hundreds of people can collaborate to develop complex systems in a large enterprise environment.
 
 **Characteristics**:
- **(ART-centered**) The Agile Release Train (ART) lets multiple teams deliver value in sync on a shared cadence.
- **(Strategic alignment**) Vertically aligns strategy and execution across four levels: Portfolio → Large Solution → Program → Team.
- **(An elaborate structure**) Clearly defines roles, events, and artifacts so agile can be run systematically even in a large organization.
+ **(ART-centered)** The Agile Release Train (ART) lets multiple teams deliver value in sync on a shared cadence.
+ **(Strategic alignment)** Vertically aligns strategy and execution across four levels: Portfolio → Large Solution → Program → Team.
+ **(An elaborate structure)** Clearly defines roles, events, and artifacts so agile can be run systematically even in a large organization.
 
 ---
 

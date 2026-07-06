@@ -14,9 +14,9 @@ flowchart LR
 **Definition**: A staged set of guidelines and integrated process maturity model for evaluating and improving an organization's software development and service process capability.
 
 **Characteristics**:
-**(Quality & cost**) Systematic process improvement raises SW quality and reduces development cost and schedule variance.
-**(Quantified maturity**) Objectively measures and compares organizational process capability using maturity levels 1 through 5.
-**(Continuous improvement**) Embeds a culture of continuous improvement that standardizes and optimizes processes across the organization.
+**(Quality & cost)** Systematic process improvement raises SW quality and reduces development cost and schedule variance.
+**(Quantified maturity)** Objectively measures and compares organizational process capability using maturity levels 1 through 5.
+**(Continuous improvement)** Embeds a culture of continuous improvement that standardizes and optimizes processes across the organization.
 
 ---
 

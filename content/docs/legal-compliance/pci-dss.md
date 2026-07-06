@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: An international security standard established by the PCI SSC (Payment Card Industry Security Standards Council), jointly founded by card brands such as Visa, Mastercard, and AmEx. It defines a framework of **6 goals and 12 security requirements** that every organization handling, storing, or transmitting Cardholder Data (CHD) must comply with.
 
 **Characteristics**:
- **(Contractual obligation**) Not a statutory requirement but a **contractual obligation** — non-compliance can result in termination of the card-brand agreement and fines.
- **(Level 1–4 classification**) Classified into **Level 1–4** based on transaction volume, with different validation methods (QSA vs. SAQ).
- **(v4.0 strengthening**) PCI-DSS v4.0, published in 2022, emphasizes a goal-based approach, stronger multi-factor authentication, and a continuous security culture.
+ **(Contractual obligation)** Not a statutory requirement but a **contractual obligation** — non-compliance can result in termination of the card-brand agreement and fines.
+ **(Level 1–4 classification)** Classified into **Level 1–4** based on transaction volume, with different validation methods (QSA vs. SAQ).
+ **(v4.0 strengthening)** PCI-DSS v4.0, published in 2022, emphasizes a goal-based approach, stronger multi-factor authentication, and a continuous security culture.
 
 ---
 

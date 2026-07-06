@@ -16,9 +16,9 @@ flowchart LR
 **Definition**: A concept pioneered at Google that applies software engineering methodologies to system operations in order to maximize the reliability of large-scale services.
 
 **Characteristics**:
-**(A concrete implementation of DevOps**) SRE is Google's concrete engineering implementation of the DevOps philosophy.
-**(Error budgets**) Quantifies the amount of acceptable failure through an Error Budget, balancing development velocity with stability.
-**(Automation-focused**) Automates repetitive operational work (Toil) so engineers can focus on higher-value work.
+**(A concrete implementation of DevOps)** SRE is Google's concrete engineering implementation of the DevOps philosophy.
+**(Error budgets)** Quantifies the amount of acceptable failure through an Error Budget, balancing development velocity with stability.
+**(Automation-focused)** Automates repetitive operational work (Toil) so engineers can focus on higher-value work.
 
 ---
 

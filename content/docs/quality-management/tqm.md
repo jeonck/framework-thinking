@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: A management philosophy developed from the quality thinking of W. Edwards Deming, Joseph Juran, Kaoru Ishikawa, and others, in which **customer satisfaction** is the ultimate goal, every member of the organization participates in improving the quality of every process, product, and service, and the organization pursues data-driven Continuous Improvement across the enterprise.
 
 **Characteristics**:
-**(Total involvement**) Responsibility for and participation in quality spans from top management to frontline workers.
-**(Process-oriented**) Prevents defects proactively by **improving the process itself**, not just the outcome.
-**(A theoretical foundation for quality**) A **theoretical foundation for quality management** that works complementarily with ISO 9001, Six Sigma, and Lean.
+**(Total involvement)** Responsibility for and participation in quality spans from top management to frontline workers.
+**(Process-oriented)** Prevents defects proactively by **improving the process itself**, not just the outcome.
+**(A theoretical foundation for quality)** A **theoretical foundation for quality management** that works complementarily with ISO 9001, Six Sigma, and Lean.
 
 ---
 
@@ -103,7 +103,7 @@ flowchart LR
 | **Check sheet** | Systematically record defect type/frequency | Daily collection of bug frequency by type |
 | **Histogram** | Visualize data distribution and variation | Analyze response-time distribution, verify SLA compliance |
 | **Pareto chart** | Prioritize key causes (80/20) | Focus improvement on the top 20% of defect types |
-| **Cause-and-effect diagram (Fishbone**) | Hierarchical analysis of problem causes | Explore root causes of an incident using the 6M framework |
+| **Cause-and-effect diagram (Fishbone)** | Hierarchical analysis of problem causes | Explore root causes of an incident using the 6M framework |
 | **Scatter plot** | Identify correlation between two variables | Analyze correlation between code complexity and defect density |
 | **Control chart** | Monitor the statistical stability of a process | Set control limits for deployment frequency and defect rate |
 | **Stratification** | Analyze data broken down by group | Compare defect rates by team, sprint, or module |

@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: A quality management methodology devised by Walter Shewhart and popularized by W. Edwards Deming, in which the four stages **Plan → Do → Check → Act** are repeated in a cycle to continuously improve the quality of a process, product, or service — a universal improvement cycle.
 
 **Characteristics**:
-**(Iterative, spiral improvement**) After one cycle completes, it starts again at a higher level — continuous improvement (Kaizen).
-**(Small-scale pilot first**) In the Do stage, risk is minimized by experimenting and verifying at small scale before full rollout.
-**(A common foundation for standards**) The **common foundation of virtually every major quality/management standard**, including TQM, ISO 9001, ITIL, Lean, Six Sigma, and ISO 27001.
+**(Iterative, spiral improvement)** After one cycle completes, it starts again at a higher level — continuous improvement (Kaizen).
+**(Small-scale pilot first)** In the Do stage, risk is minimized by experimenting and verifying at small scale before full rollout.
+**(A common foundation for standards)** The **common foundation of virtually every major quality/management standard**, including TQM, ISO 9001, ITIL, Lean, Six Sigma, and ISO 27001.
 
 ---
 

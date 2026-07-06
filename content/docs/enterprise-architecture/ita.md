@@ -17,12 +17,12 @@ flowchart LR
     style C fill:#E8F5E9,stroke:#388E3C,color:#000
 ```
 
-**Definition**: A Korean public-sector EA framework established under the "Act on the Introduction and Operation of Information Technology Architecture" (the ITA Act), under which public institutions systematically build four architecture domains — **Business (BA), Application (AA), Data (DA), and Technology (TA**) — and secure informatization investment efficiency and interoperability through an As-Is → To-Be → Transition Plan process.
+**Definition**: A Korean public-sector EA framework established under the "Act on the Introduction and Operation of Information Technology Architecture" (the ITA Act), under which public institutions systematically build four architecture domains — **Business (BA), Application (AA), Data (DA), and Technology (TA)** — and secure informatization investment efficiency and interoperability through an As-Is → To-Be → Transition Plan process.
 
 **Characteristics**:
-**(Legal basis**) Overseen by the Ministry of the Interior and Safety, mandatory for public institutions — grounded in the Electronic Government Act and the ITA Act.
-**(Government-wide reference model**) Based on a government-wide EA reference model that adapts FEAF and TOGAF to Korea's public-sector environment.
-**(Core of public governance**) Linked to informatization project review, budget allocation, and audit — a core system of public informatization governance.
+**(Legal basis)** Overseen by the Ministry of the Interior and Safety, mandatory for public institutions — grounded in the Electronic Government Act and the ITA Act.
+**(Government-wide reference model)** Based on a government-wide EA reference model that adapts FEAF and TOGAF to Korea's public-sector environment.
+**(Core of public governance)** Linked to informatization project review, budget allocation, and audit — a core system of public informatization governance.
 
 ---
 
@@ -53,19 +53,19 @@ flowchart TD
 
 | Architecture Domain | Core Content | Key Deliverables |
 |---|---|---|
-| **Business Architecture (BA**) | Defines administrative function classification, business processes, and service flows | Function classification table, process flow diagrams, service catalog |
-| **Application Architecture (AA**) | Defines information system inventory, functions, and inter-system linkages | Application inventory, interface specifications |
-| **Data Architecture (DA**) | Defines data structure, standard codes, data flows, and shared use | Data model, standard terms/codes, data flow diagrams |
-| **Technology Architecture (TA**) | Defines hardware/software/network infrastructure and technology standards | Technical reference model, infrastructure diagrams, technology standards list |
+| **Business Architecture (BA)** | Defines administrative function classification, business processes, and service flows | Function classification table, process flow diagrams, service catalog |
+| **Application Architecture (AA)** | Defines information system inventory, functions, and inter-system linkages | Application inventory, interface specifications |
+| **Data Architecture (DA)** | Defines data structure, standard codes, data flows, and shared use | Data model, standard terms/codes, data flow diagrams |
+| **Technology Architecture (TA)** | Defines hardware/software/network infrastructure and technology standards | Technical reference model, infrastructure diagrams, technology standards list |
 
 **ITA Reference Model System**
 
 | Reference Model | Role | Linked Domain |
 |---|---|---|
-| **Business Reference Model (BRM**) | Standardizes classification of administrative functions | Basis for establishing BA |
-| **Service Component Reference Model (SRM**) | Catalog of shared IT service components | Reuse basis for AA |
-| **Data Reference Model (DRM**) | Standard structure and shared-use basis for administrative data | Standardization basis for DA |
-| **Technical Reference Model (TRM**) | Standard technology stack, platforms, and interface specifications | Standardization basis for TA |
+| **Business Reference Model (BRM)** | Standardizes classification of administrative functions | Basis for establishing BA |
+| **Service Component Reference Model (SRM)** | Catalog of shared IT service components | Reuse basis for AA |
+| **Data Reference Model (DRM)** | Standard structure and shared-use basis for administrative data | Standardization basis for DA |
+| **Technical Reference Model (TRM)** | Standard technology stack, platforms, and interface specifications | Standardization basis for TA |
 
 ---
 

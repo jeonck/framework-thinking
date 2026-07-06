@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: A software architecture pattern that splits an application into three roles — **Model** (data and business logic), **View** (user interface), and **Controller** (request handling and flow control) — so each component can be developed, changed, and tested independently.
 
 **Characteristics**:
-**(General-purpose UI pattern**) Originated in Smalltalk in the 1970s and is applied broadly across web, mobile, and desktop applications as a **general-purpose UI pattern**.
-**(Adopted by major frameworks**) The foundational design pattern behind major web frameworks such as Spring MVC, Django, Rails, and ASP.NET.
-**(Observer pattern**) View and Model can communicate directly, with the **View observing Model changes** (Observer pattern).
+**(General-purpose UI pattern)** Originated in Smalltalk in the 1970s and is applied broadly across web, mobile, and desktop applications as a **general-purpose UI pattern**.
+**(Adopted by major frameworks)** The foundational design pattern behind major web frameworks such as Spring MVC, Django, Rails, and ASP.NET.
+**(Observer pattern)** View and Model can communicate directly, with the **View observing Model changes** (Observer pattern).
 
 ---
 
@@ -59,7 +59,7 @@ flowchart TD
 | **View** | Visually presents data to the user | HTML Template, JSP, Thymeleaf, React | Changes in UI design or screen layout |
 | **Controller** | Receives requests, validates parameters, calls Model, selects View | `@Controller`, `@RestController` | Changes in request flow or routing |
 
-**MVC Request Processing Flow (Spring MVC Example**)
+**MVC Request Processing Flow (Spring MVC Example)**
 
 | Step | Handler | Description |
 |---|---|---|

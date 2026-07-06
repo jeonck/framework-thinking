@@ -21,9 +21,9 @@ flowchart LR
 - Applicable across any domain, including IT investment direction, new business planning, and public policy
 
 **Characteristics**:  
- **(Integrated internal/external diagnosis**) Simultaneously analyzes internal organizational capability and the external market environment within the same frame  
- **(Cross-strategy generation**) Concretizes offensive, diversification, turnaround, and defensive strategies through four combinations: SO, ST, WO, WT  
- **(Broad applicability**) A simple yet powerful tool usable across any domain, from corporate strategy to IT portfolios  
+ **(Integrated internal/external diagnosis)** Simultaneously analyzes internal organizational capability and the external market environment within the same frame  
+ **(Cross-strategy generation)** Concretizes offensive, diversification, turnaround, and defensive strategies through four combinations: SO, ST, WO, WT  
+ **(Broad applicability)** A simple yet powerful tool usable across any domain, from corporate strategy to IT portfolios  
 
 ---
 

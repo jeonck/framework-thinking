@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: A standard process for data mining and analytics projects, applicable across industries, that iterates through **six stages** — from business understanding to deployment — to create business value from data.
 
 **Characteristics**:
- **(Industry neutrality**) A **cross-industry** standard process that is not tied to any specific tool or technology.
- **(Iterative improvement**) Progressive quality improvement through **feedback and iteration between stages**, rather than a strictly one-directional flow.
- **(Common language**) A **common language** between data analysts and business stakeholders that improves collaboration efficiency.
+ **(Industry neutrality)** A **cross-industry** standard process that is not tied to any specific tool or technology.
+ **(Iterative improvement)** Progressive quality improvement through **feedback and iteration between stages**, rather than a strictly one-directional flow.
+ **(Common language)** A **common language** between data analysts and business stakeholders that improves collaboration efficiency.
 
 ---
 

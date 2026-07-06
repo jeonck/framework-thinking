@@ -17,12 +17,12 @@ flowchart LR
     style C fill:#E8F5E9,stroke:#388E3C,color:#000
 ```
 
-**Definition**: A structured-thinking principle systematized by McKinsey & Company. When classifying a set of problems or items, it structures the classification so that **ME (Mutually Exclusive**) — items do not overlap — and **CE (Collectively Exhaustive**) — every possibility is included without omission.
+**Definition**: A structured-thinking principle systematized by McKinsey & Company. When classifying a set of problems or items, it structures the classification so that **ME (Mutually Exclusive)** — items do not overlap — and **CE (Collectively Exhaustive)** — every possibility is included without omission.
 
 **Characteristics**:  
- **(ME: Mutually Exclusive**) Items do not overlap with one another, so there is no double-counting or confusion.  
- **(CE: Collectively Exhaustive**) All possible cases are included, leaving no analytical blind spot.  
- **(Broad applicability**) Applies to any field requiring structured thinking — consulting, reporting, IT architecture, requirements analysis, risk classification, and more.  
+ **(ME: Mutually Exclusive)** Items do not overlap with one another, so there is no double-counting or confusion.  
+ **(CE: Collectively Exhaustive)** All possible cases are included, leaving no analytical blind spot.  
+ **(Broad applicability)** Applies to any field requiring structured thinking — consulting, reporting, IT architecture, requirements analysis, risk classification, and more.  
 
 ---
 

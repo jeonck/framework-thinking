@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: A **list of the top 10 web application security risks**, published every 3-4 years by OWASP (the Open Web Application Security Project) based on analysis of vulnerability data worldwide. It is a global standard used by developers, security teams, and auditors as a common language for web security.
 
 **Characteristics**:
- **(Risk-based prioritization**) Priority is determined based on frequency of occurrence, exploitability, and business impact combined.
- **(Emphasis on secure design**) The 2021 edition added **Insecure Design (A04**) as a new category, emphasizing the importance of security at the design stage.
- **(Linked to security standards**) Widely used as a basis for security-check criteria in PCI-DSS, ISO 27001, and Korea's ISMS-P.
+ **(Risk-based prioritization)** Priority is determined based on frequency of occurrence, exploitability, and business impact combined.
+ **(Emphasis on secure design)** The 2021 edition added **Insecure Design (A04)** as a new category, emphasizing the importance of security at the design stage.
+ **(Linked to security standards)** Widely used as a basis for security-check criteria in PCI-DSS, ISO 27001, and Korea's ISMS-P.
 
 ---
 

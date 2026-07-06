@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: **The world's first comprehensive AI regulation**, enacted by the European Union in 2024, which systematically classifies the risk that AI systems can pose and imposes tiered obligations based on risk level to ensure safe and transparent AI adoption.
 
 **Characteristics**:
- **(Risk-based approach**) Classifies AI into four tiers — unacceptable, high, limited, and minimal risk — and applies proportional regulation.
- **(Extraterritoriality**) The **Brussels effect** — it applies to any company worldwide that provides AI services to EU citizens.
- **(Global standardization**) Following GDPR, it acts as a reference point for global regulatory standardization in the AI field as well.
+ **(Risk-based approach)** Classifies AI into four tiers — unacceptable, high, limited, and minimal risk — and applies proportional regulation.
+ **(Extraterritoriality)** The **Brussels effect** — it applies to any company worldwide that provides AI services to EU citizens.
+ **(Global standardization)** Following GDPR, it acts as a reference point for global regulatory standardization in the AI field as well.
 
 ---
 

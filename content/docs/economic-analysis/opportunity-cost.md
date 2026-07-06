@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: The **maximum value the next-best alternative would have provided**, had a different choice been made — a concept that measures the true economic cost of a decision. In IT investment, it is used to judge resource-allocation efficiency by clarifying the value of the other investment opportunities given up when a particular project or technology is chosen.
 
 **Characteristics**:
- **(Implicit cost**) A hidden cost that does not appear on the books but must be factored into economic decision-making.
- **(Calculating implicit cost**) Opportunity cost = the value of the chosen alternative minus **the value of the best forgone alternative** (always measured against the best alternative given up).
- **(Optimizing resource allocation**) A core concept for judging the **optimal allocation** of scarce IT budget, staff, and time.
+ **(Implicit cost)** A hidden cost that does not appear on the books but must be factored into economic decision-making.
+ **(Calculating implicit cost)** Opportunity cost = the value of the chosen alternative minus **the value of the best forgone alternative** (always measured against the best alternative given up).
+ **(Optimizing resource allocation)** A core concept for judging the **optimal allocation** of scarce IT budget, staff, and time.
 
 ---
 

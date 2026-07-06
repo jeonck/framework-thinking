@@ -17,12 +17,12 @@ flowchart LR
     style C fill:#E8F5E9,stroke:#388E3C,color:#000
 ```
 
-**Definition**: A test-specific maturity model developed by the TMMi Foundation based on CMMI, which structures the software testing process into **5 maturity levels** and, at each level, a set of **Process Areas (PAs**), providing a framework for diagnosing an organization's current testing capability and presenting a staged improvement roadmap.
+**Definition**: A test-specific maturity model developed by the TMMi Foundation based on CMMI, which structures the software testing process into **5 maturity levels** and, at each level, a set of **Process Areas (PAs)**, providing a framework for diagnosing an organization's current testing capability and presenting a staged improvement roadmap.
 
 **Characteristics**:
-**(Staged maturity**) Adopts CMMI's staged representation — sequential maturity growth from Level 1 to Level 5.
-**(Comprehensive coverage**) Structurally covers the entire scope of test policy, strategy, planning, design, execution, measurement, and optimization.
-**(Linked to standards**) Complementary to ISO 29119 (the software testing standard) and ISTQB.
+**(Staged maturity)** Adopts CMMI's staged representation — sequential maturity growth from Level 1 to Level 5.
+**(Comprehensive coverage)** Structurally covers the entire scope of test policy, strategy, planning, design, execution, measurement, and optimization.
+**(Linked to standards)** Complementary to ISO 29119 (the software testing standard) and ISTQB.
 
 ---
 
@@ -82,7 +82,7 @@ flowchart TD
     style R2 fill:none,stroke:none
 ```
 
-**Core TMMi Level 2 Test Processes (a Practical Starting Point**)
+**Core TMMi Level 2 Test Processes (a Practical Starting Point)**
 
 | Process Area | Key Activities | Output |
 |---|---|---|

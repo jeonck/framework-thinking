@@ -17,12 +17,12 @@ flowchart LR
     style C fill:#E8F5E9,stroke:#388E3C,color:#000
 ```
 
-**Definition**: Five core principles of object-oriented design established by Robert C. Martin — **Single Responsibility (SRP), Open/Closed (OCP), Liskov Substitution (LSP), Interface Segregation (ISP), and Dependency Inversion (DIP**) — that guide the design of software that is easy to maintain and extend by lowering coupling and increasing cohesion.
+**Definition**: Five core principles of object-oriented design established by Robert C. Martin — **Single Responsibility (SRP), Open/Closed (OCP), Liskov Substitution (LSP), Interface Segregation (ISP), and Dependency Inversion (DIP)** — that guide the design of software that is easy to maintain and extend by lowering coupling and increasing cohesion.
 
 **Characteristics**:
-**(Mutually reinforcing principles**) Each principle is independent yet mutually reinforcing, forming the foundation of **clean architecture, DDD, and design patterns**.
-**(Indicator of code smell**) Violations of these principles manifest as code smells and lead to technical debt.
-**(Cost-benefit judgment**) Excessive application can increase complexity, so a **cost-benefit judgment** is required.
+**(Mutually reinforcing principles)** Each principle is independent yet mutually reinforcing, forming the foundation of **clean architecture, DDD, and design patterns**.
+**(Indicator of code smell)** Violations of these principles manifest as code smells and lead to technical debt.
+**(Cost-benefit judgment)** Excessive application can increase complexity, so a **cost-benefit judgment** is required.
 
 ---
 

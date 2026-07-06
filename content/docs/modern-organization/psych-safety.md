@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: A concept introduced by Professor Amy Edmondson (Harvard Business School): the shared belief among team members that they can ask questions, propose ideas, raise concerns, and admit mistakes **without interpersonal risk**. Google's Project Aristotle research identified it as the single most important factor in high-performing teams.
 
 **Characteristics**:
- **(A high-standard, safe environment**) Psychological safety is not comfort — the goal is a safe environment within high standards, not low standards or low accountability.
- **(Leadership impact**) Leadership behavior has the greatest influence on a team's level of psychological safety.
- **(Project Aristotle**) In Google's Project Aristotle, psychological safety ranked **#1 among the 5 factors** that determine team effectiveness (followed by dependability, structure & clarity, meaning, and impact).
+ **(A high-standard, safe environment)** Psychological safety is not comfort — the goal is a safe environment within high standards, not low standards or low accountability.
+ **(Leadership impact)** Leadership behavior has the greatest influence on a team's level of psychological safety.
+ **(Project Aristotle)** In Google's Project Aristotle, psychological safety ranked **#1 among the 5 factors** that determine team effectiveness (followed by dependability, structure & clarity, meaning, and impact).
 
 ---
 
@@ -87,7 +87,7 @@ flowchart TD
 | **Handling failure** | Stigmatizing failure, blocking promotion | Share what was learned from failure, encourage experimentation |
 | **Sharing information** | Hoarding information, withholding what's needed | Transparently share context/background, honor the right to know |
 
-**Psychological Safety Assessment Survey (Summary of Edmondson's 7 Items**)
+**Psychological Safety Assessment Survey (Summary of Edmondson's 7 Items)**
 
 | Item | Low → High Scale (1-7) |
 |---|---|

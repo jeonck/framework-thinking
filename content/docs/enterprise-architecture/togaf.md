@@ -15,9 +15,9 @@ flowchart LR
 **Definition**: A standard framework and detailed methodology developed by The Open Group for designing Enterprise Architecture (EA).
 
 **Characteristics**:
-**(ADM cycle**) Develops and manages EA in stages through a cyclical process called the Architecture Development Method (ADM).
-**(Content framework**) Provides a content framework that systematically classifies architecture deliverables and artifacts.
-**(Reference models**) Improves architecture standardization and reusability through reference models such as the TRM and III-RM.
+**(ADM cycle)** Develops and manages EA in stages through a cyclical process called the Architecture Development Method (ADM).
+**(Content framework)** Provides a content framework that systematically classifies architecture deliverables and artifacts.
+**(Reference models)** Improves architecture standardization and reusability through reference models such as the TRM and III-RM.
 
 ---
 

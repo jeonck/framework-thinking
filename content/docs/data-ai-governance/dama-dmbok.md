@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: A data management body of knowledge published by DAMA International that provides **11 Knowledge Areas** and practical guidelines for organizations to effectively manage data assets — a global standard framework.
 
 **Characteristics**:
- **(The DAMA Wheel**) Presents a **DAMA Wheel** structure in which data governance is the central hub, organically connected to 10 management areas.
- **(A business-asset perspective**) Supports a shift in perspective that treats data not as an IT asset but as an **enterprise-wide business asset**.
- **(A maturity benchmark**) Provides a benchmark for diagnosing data management maturity and building an organizational capability improvement roadmap.
+ **(The DAMA Wheel)** Presents a **DAMA Wheel** structure in which data governance is the central hub, organically connected to 10 management areas.
+ **(A business-asset perspective)** Supports a shift in perspective that treats data not as an IT asset but as an **enterprise-wide business asset**.
+ **(A maturity benchmark)** Provides a benchmark for diagnosing data management maturity and building an organizational capability improvement roadmap.
 
 ---
 

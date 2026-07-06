@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: A software architecture representation framework proposed by Philippe Kruchten that separates a complex system into four views — **Logical, Process, Physical, and Development** — plus a **Scenarios** view (the "+1") that validates them, systematically communicating stakeholder-specific concerns.
 
 **Characteristics**:
- **(Multi-perspective separation**) Splits a single architecture into **multiple views**, so each stakeholder can focus on just the perspective they need.
- **(Use case view as glue**) The Scenario (Use Case) view acts as the **glue** that connects and validates the other four views.
- **(UML alignment**) Naturally maps to UML diagrams, making it a practical standard for software design documentation.
+ **(Multi-perspective separation)** Splits a single architecture into **multiple views**, so each stakeholder can focus on just the perspective they need.
+ **(Use case view as glue)** The Scenario (Use Case) view acts as the **glue** that connects and validates the other four views.
+ **(UML alignment)** Naturally maps to UML diagrams, making it a practical standard for software design documentation.
 
 ---
 

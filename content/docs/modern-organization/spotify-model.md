@@ -16,9 +16,9 @@ flowchart LR
 **Definition**: An organizational structure developed at the music-streaming service Spotify — a purpose-oriented matrix organization model that maximizes small-team autonomy while maintaining company-wide alignment.
 
 **Characteristics**:
- **(Four organizational units**) Achieves both autonomy and alignment through the distinctive units of Squad, Tribe, Chapter, and Guild.
- **(A "fail fast" culture**) Accelerates innovation through a "fail fast, learn fast" culture of rapid experimentation and learning from failure.
- **(Managing technical debt**) Explicitly manages technical debt to sustain long-term development speed and code quality.
+ **(Four organizational units)** Achieves both autonomy and alignment through the distinctive units of Squad, Tribe, Chapter, and Guild.
+ **(A "fail fast" culture)** Accelerates innovation through a "fail fast, learn fast" culture of rapid experimentation and learning from failure.
+ **(Managing technical debt)** Explicitly manages technical debt to sustain long-term development speed and code quality.
 
 ---
 

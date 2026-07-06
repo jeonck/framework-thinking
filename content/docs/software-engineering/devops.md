@@ -14,9 +14,9 @@ flowchart LR
 **Definition**: An organizational culture and methodology that emphasizes communication, collaboration, and integration between software Development and Operations, enabling faster, higher-quality releases.
 
 **Characteristics**:
-**(CI/CD automation**) Automating continuous integration/deployment pipelines shortens release cycles and secures quality.
-**(CAMS values**) Realizes DevOps culture through the four core values of Culture, Automation, Measurement, and Sharing.
-**(Collaborative culture**) Breaks down the boundary between development and operations to achieve shared ownership and fast feedback loops.
+**(CI/CD automation)** Automating continuous integration/deployment pipelines shortens release cycles and secures quality.
+**(CAMS values)** Realizes DevOps culture through the four core values of Culture, Automation, Measurement, and Sharing.
+**(Collaborative culture)** Breaks down the boundary between development and operations to achieve shared ownership and fast feedback loops.
 
 ---
 
@@ -36,9 +36,9 @@ flowchart LR
 
 | Stage | Key Activities | Core Tools (Examples) |
 |---|---|---|
-| **CI (Continuous Integration**) | Automate code integration, build, and unit testing | Jenkins, GitLab CI, GitHub Actions |
-| **CD (Continuous Deployment**) | Automate production deployment, apply release strategies | ArgoCD, Spinnaker, Terraform |
-| **IaC (Infrastructure as Code**) | Provision and manage infrastructure through code | Terraform, Ansible, CloudFormation |
+| **CI (Continuous Integration)** | Automate code integration, build, and unit testing | Jenkins, GitLab CI, GitHub Actions |
+| **CD (Continuous Deployment)** | Automate production deployment, apply release strategies | ArgoCD, Spinnaker, Terraform |
+| **IaC (Infrastructure as Code)** | Provision and manage infrastructure through code | Terraform, Ansible, CloudFormation |
 | **Monitoring / Logging** | Track service availability and performance in real time | Prometheus, Grafana, ELK Stack |
 
 ---

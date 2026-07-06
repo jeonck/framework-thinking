@@ -17,12 +17,12 @@ flowchart LR
     style C fill:#E8F5E9,stroke:#388E3C,color:#000
 ```
 
-**Definition**: A manufacturing innovation strategy proposed by the German government in 2011. It connects physical production equipment with the digital world in real time via **Cyber-Physical Systems (CPS**), integrating 9 core technologies — IoT, AI, big data, robotics, and more — to realize an autonomous, intelligent **Smart Factory**. It is a paradigm for the digital transformation of manufacturing.
+**Definition**: A manufacturing innovation strategy proposed by the German government in 2011. It connects physical production equipment with the digital world in real time via **Cyber-Physical Systems (CPS)**, integrating 9 core technologies — IoT, AI, big data, robotics, and more — to realize an autonomous, intelligent **Smart Factory**. It is a paradigm for the digital transformation of manufacturing.
 
 **Characteristics**:
- **(Horizontal integration**) Digitally connects the entire value chain — from suppliers, through production, to customers.
- **(Vertical integration**) Real-time linkage across layers, from shop-floor equipment (OT) to management systems (IT).
- **(End-to-end integration**) Digitalization across the entire product lifecycle — design, manufacturing, and service.
+ **(Horizontal integration)** Digitally connects the entire value chain — from suppliers, through production, to customers.
+ **(Vertical integration)** Real-time linkage across layers, from shop-floor equipment (OT) to management systems (IT).
+ **(End-to-end integration)** Digitalization across the entire product lifecycle — design, manufacturing, and service.
 
 **The 4 stages of industrial revolution**
 
@@ -116,9 +116,9 @@ flowchart TD
 
 | Level | Role | Core system | Communication protocol |
 |---|---|---|---|
-| **Shop-floor control (L1**) | Direct equipment control, sensor data collection | PLC, DCS, CNC, Robot | OPC-UA, MQTT, Modbus |
-| **Operations management (L2**) | Production execution, process monitoring, quality tracking | MES, SCADA, WMS | OPC-UA, REST API |
-| **Business management (L3**) | Resources, planning, analytics, optimization decisions | ERP, PLM, BI, AI platforms | REST API, cloud |
+| **Shop-floor control (L1)** | Direct equipment control, sensor data collection | PLC, DCS, CNC, Robot | OPC-UA, MQTT, Modbus |
+| **Operations management (L2)** | Production execution, process monitoring, quality tracking | MES, SCADA, WMS | OPC-UA, REST API |
+| **Business management (L3)** | Resources, planning, analytics, optimization decisions | ERP, PLM, BI, AI platforms | REST API, cloud |
 
 ---
 

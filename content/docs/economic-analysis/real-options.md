@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: A framework that applies financial option theory to real-asset investment decisions. In highly uncertain environments, it quantifies as option value the **managerial flexibility** — to expand, contract, defer, or abandon — that management holds, supplementing the strategic value of investment opportunities that traditional NPV/DCF tends to undervalue.
 
 **Characteristics**:
- **(Real option value = base NPV + flexibility option value**) — the greater the uncertainty, the greater the option value.
- **(Supplements NPV**) Even when traditional NPV is negative, including option value can establish investment feasibility.
- **(Applied to IT investment**) Especially useful for **highly uncertain IT investment** decisions such as cloud migration, AI adoption, and digital transformation.
+ **(Real option value = base NPV + flexibility option value)** — the greater the uncertainty, the greater the option value.
+ **(Supplements NPV)** Even when traditional NPV is negative, including option value can establish investment feasibility.
+ **(Applied to IT investment)** Especially useful for **highly uncertain IT investment** decisions such as cloud migration, AI adoption, and digital transformation.
 
 ---
 
@@ -55,15 +55,15 @@ flowchart TD
     style R2 fill:none,stroke:none
 ```
 
-**Determinants of Real Option Value (by analogy to Black-Scholes**)
+**Determinants of Real Option Value (by analogy to Black-Scholes)**
 
 | Financial Option Variable | Real-Option Equivalent | Relationship to Option Value |
 |---|---|---|
-| **Underlying asset price (S**) | Present value of the investment asset's cash flows | Higher → greater option value |
-| **Strike price (K**) | The cost required to execute the investment | Lower → greater option value |
-| **Time to maturity (T**) | The period over which the decision can be deferred | Longer → greater option value |
-| **Volatility (σ**) | Uncertainty/volatility of future cash flows | Higher → greater option value |
-| **Risk-free rate (r**) | The market interest rate | Higher → greater call-option value |
+| **Underlying asset price (S)** | Present value of the investment asset's cash flows | Higher → greater option value |
+| **Strike price (K)** | The cost required to execute the investment | Lower → greater option value |
+| **Time to maturity (T)** | The period over which the decision can be deferred | Longer → greater option value |
+| **Volatility (σ)** | Uncertainty/volatility of future cash flows | Higher → greater option value |
+| **Risk-free rate (r)** | The market interest rate | Higher → greater call-option value |
 
 ---
 

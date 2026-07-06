@@ -4,25 +4,25 @@ weight: 5
 ---
 
 # Blockchain
-**Distributed Ledger Technology (DLT**)
+**Distributed Ledger Technology (DLT)**
 
-## 1. Overview: Blockchain, the technology of trust
+## 1. Overview of Blockchain, the Technology of Trust
 ```mermaid
 flowchart LR
-    A["Centralized trust"] -- "Shift to decentralization and a distributed ledger" --> B["Blockchain technology"]
+    A["Centralized trust"] -- "Shift to decentralization and distributed ledgers" --> B["Blockchain technology"]
 ```
-**Definition**: **Distributed Ledger Technology (DLT**) in which transaction information is jointly recorded and managed by network participants rather than a central server.
+**Definition**: A **distributed ledger technology (DLT)** in which transaction information is jointly recorded and managed by network participants rather than a central server.
 
 **Characteristics**:
- **(Decentralization**) A P2P network manages data through distributed consensus with no central authority, eliminating a single point of failure.
- **(Immutability**) Once recorded, data cannot be altered or deleted, guaranteeing transparency and data integrity.
- **(Smart contracts**) Smart Contracts that execute automatically once conditions are met enable business automation without intermediaries.
+**(Decentralization)** A P2P network manages data through distributed consensus with no central authority, eliminating any single point of failure.
+**(Immutability)** Once recorded, data cannot be altered or deleted, guaranteeing transparency and data integrity.
+**(Smart contracts)** Smart Contracts that execute automatically once conditions are met enable business automation without intermediaries.
 
 ---
 
-## 2. Blockchain's architecture and core mechanisms
+## 2. Blockchain Architecture and Core Mechanisms
 
-### A. Block and chain structure
+### A. Block and Chain Structure
 
 ```mermaid
 flowchart LR
@@ -51,13 +51,13 @@ flowchart LR
 
 | Component | Description | Notes |
 |---|---|---|
-| **Hash** | A block's unique identifier and means of integrity verification | Includes the previous block's hash, forming the chain |
+| **Hash** | The block's unique identifier and means of integrity verification | Includes the previous block's hash, forming the chain |
 | **Transactions** | The set of transactions that occurred | Stored in a Merkle Tree structure |
 | **Consensus algorithm** | Determines whether network participants' data agrees | PoW, PoS, PBFT, etc. |
 
 ---
 
-### B. Consensus algorithms and network types
+### B. Consensus Algorithms and Network Types
 
 ```mermaid
 flowchart TD
@@ -80,19 +80,19 @@ flowchart TD
     style R2 fill:none,stroke:none
 ```
 
-| Type | Participation restriction | Speed | Key examples |
+| Type | Participation Restriction | Speed | Key Examples |
 |---|---|---|---|
 | **Public** | None (permissionless) | Slow | Bitcoin, Ethereum |
 | **Private** | Permission required | Fast | Hyperledger Fabric, R3 Corda |
-| **Consortium** | A predefined group | Medium | Banking consortium networks, logistics tracking networks |
+| **Consortium** | Predefined group | Medium | Banking consortium networks, logistics tracking networks |
 
 ---
 
-## 3. Expected benefits and industry applications of adopting blockchain
+## 3. Expected Benefits and Industry Applications of Blockchain Adoption
 
-| Category | Key expected benefit | Application area / strategy |
+| Category | Key Expected Benefits | Application Areas and Strategy |
 |---|---|---|
 | **Reduced intermediary cost** | No need for a trusted third party (TTP) | Overseas remittances, P2P transactions, distribution-history tracking |
 | **Data integrity** | Tamper-proof history management | Voting systems, copyright management, food traceability |
-| **Business automation** | Automatic settlement once conditions are met | Smart-contract-based automatic insurance payouts, supply-chain management |
-| **Identity security** | Self-sovereign identity | Mobile IDs using DID (Decentralized Identifier) |
+| **Business automation** | Automatic settlement once conditions are met | Smart-contract-based automatic insurance payouts, supply chain management |
+| **Identity security** | Self-sovereign identity proof | Mobile IDs using DID (Decentralized Identifier) |

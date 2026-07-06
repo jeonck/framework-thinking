@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: A threat modeling technique developed by Microsoft that classifies possible security threats to a software system into six categories — **Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, and Elevation of Privilege** — and systematically identifies and mitigates them from the design stage onward.
 
 **Characteristics**:
- **(Shift-left security**) Identifying threats at the design stage is more cost-effective than fixing vulnerabilities after development.
- **(DFD-based analysis**) Combined with a Data Flow Diagram (DFD), it uses system boundaries, components, and data flows as the basis for analysis.
- **(Complementary use**) Can be used alongside other threat modeling methodologies such as DREAD, PASTA, and TRIKE.
+ **(Shift-left security)** Identifying threats at the design stage is more cost-effective than fixing vulnerabilities after development.
+ **(DFD-based analysis)** Combined with a Data Flow Diagram (DFD), it uses system boundaries, components, and data flows as the basis for analysis.
+ **(Complementary use)** Can be used alongside other threat modeling methodologies such as DREAD, PASTA, and TRIKE.
 
 ---
 

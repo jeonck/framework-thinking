@@ -15,9 +15,9 @@ flowchart LR
 **Definition**: A performance-management framework that defines an organization's Objectives and the measurable Key Results that indicate whether those objectives have been achieved.
 
 **Characteristics**:
- **(Ambitious goals**) Encourages breakthrough performance by setting stretch Objectives targeted around 70% achievement.
- **(Quarterly cadence**) Short quarterly execution/review cycles allow rapid response to changing conditions and course correction.
- **(Transparent sharing**) Publishing OKRs across the whole organization voluntarily promotes collaboration and strategic alignment.
+ **(Ambitious goals)** Encourages breakthrough performance by setting stretch Objectives targeted around 70% achievement.
+ **(Quarterly cadence)** Short quarterly execution/review cycles allow rapid response to changing conditions and course correction.
+ **(Transparent sharing)** Publishing OKRs across the whole organization voluntarily promotes collaboration and strategic alignment.
 
 ---
 

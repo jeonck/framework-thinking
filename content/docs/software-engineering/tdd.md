@@ -18,13 +18,13 @@ flowchart LR
 ```
 
 **Definition**:
-- **TDD (Test-Driven Development**): A development methodology in which a **failing unit test is written first**, before the implementation code, followed by writing the minimal code to pass the test, and then refactoring — repeating this Red-Green-Refactor cycle.
-- **BDD (Behavior-Driven Development**): An extension of TDD that specifies a system's **behavior from a business perspective**, using the Given-When-Then scenario language to build shared understanding among developers, QA, and the business.
+- **TDD (Test-Driven Development)**: A development methodology in which a **failing unit test is written first**, before the implementation code, followed by writing the minimal code to pass the test, and then refactoring — repeating this Red-Green-Refactor cycle.
+- **BDD (Behavior-Driven Development)**: An extension of TDD that specifies a system's **behavior from a business perspective**, using the Given-When-Then scenario language to build shared understanding among developers, QA, and the business.
 
 **Characteristics**:
-**(Design specification role**) Tests double as design specifications, ensuring alignment between requirements and implementation.
-**(Early defect detection**) A short feedback loop (within minutes) enables **early detection and correction** of defects, curbing technical debt.
-**(Refactoring safety net**) Test code acts as a safety net for refactoring — guaranteeing existing behavior when improving structure.
+**(Design specification role)** Tests double as design specifications, ensuring alignment between requirements and implementation.
+**(Early defect detection)** A short feedback loop (within minutes) enables **early detection and correction** of defects, curbing technical debt.
+**(Refactoring safety net)** Test code acts as a safety net for refactoring — guaranteeing existing behavior when improving structure.
 
 ---
 
@@ -49,11 +49,11 @@ flowchart TD
 
 | Phase | Purpose | Core Principle |
 |---|---|---|
-| **RED (Fail**) | Specify requirements as a test before implementation | New feature work must start with a failing test |
-| **GREEN (Pass**) | Implement the minimum needed to pass the test | The goal is simply to pass, even if not perfect |
-| **REFACTOR (Improve**) | Remove duplication, improve naming, clean up structure | Improve code quality while keeping tests passing |
+| **RED (Fail)** | Specify requirements as a test before implementation | New feature work must start with a failing test |
+| **GREEN (Pass)** | Implement the minimum needed to pass the test | The goal is simply to pass, even if not perfect |
+| **REFACTOR (Improve)** | Remove duplication, improve naming, clean up structure | Improve code quality while keeping tests passing |
 
-**The Three Rules of TDD (Uncle Bob**)
+**The Three Rules of TDD (Uncle Bob)**
 
 | Rule | Content |
 |---|---|

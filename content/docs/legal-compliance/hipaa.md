@@ -15,9 +15,9 @@ flowchart LR
 **Definition**: A US federal law enacted to protect patients' health information, establishing nationwide standards for the privacy and security of Protected Health Information (PHI).
 
 **Characteristics**:
- **(Broad applicability**) Imposes PHI-protection obligations on healthcare providers, insurers, and Business Associates (BAs) alike.
- **(Secure transmission standards**) Sets technical and administrative standards for the secure transmission, sharing, and storage of PHI.
- **(Violation penalties**) Depending on severity, violations can incur up to $1.5M in annual civil penalties as well as criminal prosecution.
+ **(Broad applicability)** Imposes PHI-protection obligations on healthcare providers, insurers, and Business Associates (BAs) alike.
+ **(Secure transmission standards)** Sets technical and administrative standards for the secure transmission, sharing, and storage of PHI.
+ **(Violation penalties)** Depending on severity, violations can incur up to $1.5M in annual civil penalties as well as criminal prosecution.
 
 ---
 

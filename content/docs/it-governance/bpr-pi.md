@@ -12,8 +12,8 @@ flowchart LR
 **Core**: A management innovation technique that fundamentally redesigns a company's business processes based on core metrics such as cost, quality, and service to achieve dramatic performance gains.
 
 **Characteristics**:  
- **(Fundamental change**) A fundamental redesign of business processes rather than incremental improvement.  
- **(Performance-metric based**) Achieves core performance goals such as cost, quality, and service speed.  
+ **(Fundamental change)** A fundamental redesign of business processes rather than incremental improvement.  
+ **(Performance-metric based)** Achieves core performance goals such as cost, quality, and service speed.  
 
 ---
 

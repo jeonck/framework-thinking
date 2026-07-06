@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: An Agile-based software development methodology proposed by Jeff De Luca that systematically manages large-scale projects through a **five-phase process** — developing an overall model, building a feature list, planning, designing, and building — centered on a list of **Features** that customers value.
 
 **Characteristics**:
-**(Feature**) A small unit of functionality expressed in the form "verb + result + object" (e.g., "Look up a customer's account balance").
-**(Progress visibility**) Iterative development in small Feature units completable within two weeks maximizes **progress visibility**.
-**(Role structure**) A collaborative structure between the Chief Programmer and the Domain Expert.
+**(Feature)** A small unit of functionality expressed in the form "verb + result + object" (e.g., "Look up a customer's account balance").
+**(Progress visibility)** Iterative development in small Feature units completable within two weeks maximizes **progress visibility**.
+**(Role structure)** A collaborative structure between the Chief Programmer and the Domain Expert.
 
 ---
 

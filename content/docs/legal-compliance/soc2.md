@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: An audit standard developed by the AICPA (American Institute of Certified Public Accountants) in which an independent auditor verifies and reports how well a service organization (SaaS, cloud, or data-processing company) complies with the 5 Trust Services Criteria (TSC) — **Security, Availability, Processing Integrity, Confidentiality, and Privacy** — when handling customer data.
 
 **Characteristics**:
- **(Voluntary certification**) Not a legal requirement, but has become a de facto necessity as a **customer requirement** for B2B SaaS and cloud companies.
- **(Security is mandatory**) Of the 5 TSCs, Security (the Common Criteria) is mandatory; the other 4 are optional additions.
- **(Comparing SOC types**) Unlike SOC 1 (financial internal controls) and SOC 3 (public summary report), SOC 2 covers operational and security controls broadly.
+ **(Voluntary certification)** Not a legal requirement, but has become a de facto necessity as a **customer requirement** for B2B SaaS and cloud companies.
+ **(Security is mandatory)** Of the 5 TSCs, Security (the Common Criteria) is mandatory; the other 4 are optional additions.
+ **(Comparing SOC types)** Unlike SOC 1 (financial internal controls) and SOC 3 (public summary report), SOC 2 covers operational and security controls broadly.
 
 ---
 

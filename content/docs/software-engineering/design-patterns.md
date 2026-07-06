@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: A body of design knowledge consisting of **23 software design patterns** cataloged by Erich Gamma and three co-authors (the "Gang of Four"), classifying proven solutions to recurring object-oriented design problems into Creational, Structural, and Behavioral patterns.
 
 **Characteristics**:
-**(Design reusability**) A **reusable solution at the design level**, independent of any specific language or technology.
-**(A shared design language**) Improves communication efficiency among developers through a common design vocabulary (pattern names).
-**(Complementary use**) Used complementarily with SOLID principles and Clean Architecture.
+**(Design reusability)** A **reusable solution at the design level**, independent of any specific language or technology.
+**(A shared design language)** Improves communication efficiency among developers through a common design vocabulary (pattern names).
+**(Complementary use)** Used complementarily with SOLID principles and Clean Architecture.
 
 ---
 
@@ -45,7 +45,7 @@ flowchart TD
     style R1 fill:none,stroke:none
 ```
 
-**Creational Patterns (5**)
+**Creational Patterns (5)**
 
 | Pattern | Purpose | Key Characteristics |
 |---|---|---|
@@ -55,7 +55,7 @@ flowchart TD
 | **Builder** | Construct a complex object step by step | Produces varied results via the same process |
 | **Prototype** | Create a new object by cloning an existing one | Copying objects that are expensive to initialize |
 
-**Structural Patterns (7**)
+**Structural Patterns (7)**
 
 | Pattern | Purpose | Key Characteristics |
 |---|---|---|
@@ -67,7 +67,7 @@ flowchart TD
 | **Bridge** | Vary abstraction and implementation independently | Separates different implementations per platform |
 | **Flyweight** | Efficiently share large numbers of similar objects | Game particles, character font caching |
 
-**Behavioral Patterns (11**)
+**Behavioral Patterns (11)**
 
 | Pattern | Purpose | Key Characteristics |
 |---|---|---|

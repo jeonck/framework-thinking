@@ -21,9 +21,9 @@ flowchart LR
 **Definition**: A framework in which Lockheed Martin applied the military kill-chain concept to cybersecurity. It defines the **7-stage attack procedure** an APT (Advanced Persistent Threat) actor goes through to achieve its objective, and is a defense strategy model that detects and blocks the attack at each stage to sever the attack chain early.
 
 **Characteristics**:
- **(Chain concept**) The attacker must complete every stage in sequence to reach the objective — blocking at any single stage causes the attack to fail.
- **(Active defense**) Forms the basis for building an **Active Cyber Defense** strategy from the defender's perspective.
- **(Complements ATT&CK**) Used complementarily with the MITRE ATT&CK framework — ATT&CK provides more granular tactics and techniques.
+ **(Chain concept)** The attacker must complete every stage in sequence to reach the objective — blocking at any single stage causes the attack to fail.
+ **(Active defense)** Forms the basis for building an **Active Cyber Defense** strategy from the defender's perspective.
+ **(Complements ATT&CK)** Used complementarily with the MITRE ATT&CK framework — ATT&CK provides more granular tactics and techniques.
 
 ---
 
@@ -87,7 +87,7 @@ flowchart TD
     style R2 fill:none,stroke:none
 ```
 
-**Stage-by-Stage Defensive Measures (Courses of Action Matrix**)
+**Stage-by-Stage Defensive Measures (Courses of Action Matrix)**
 
 | Stage | Detection Method | Blocking/Mitigation Measures |
 |---|---|---|

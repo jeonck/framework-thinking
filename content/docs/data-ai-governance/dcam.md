@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: A data management capability assessment framework developed by the EDM Council (Enterprise Data Management Council) that structures an organization's data management program into **8 Capability Domains** and 37 capability components, measuring and benchmarking current maturity and presenting a roadmap to reach target maturity — a data governance standard model.
 
 **Characteristics**:
- **(Industry benchmarking**) Enables comparison of data management maturity across major industries — finance, insurance, energy — on a common scale.
- **(Specialized for maturity measurement**) Where DAMA-DMBOK is a body of knowledge for **what** to manage, DCAM specializes in measuring **how well** it is being managed.
- **(Tied to financial regulation**) Widely used as an assessment standard for meeting the data quality/governance requirements of financial regulations such as Basel III and BCBS 239.
+ **(Industry benchmarking)** Enables comparison of data management maturity across major industries — finance, insurance, energy — on a common scale.
+ **(Specialized for maturity measurement)** Where DAMA-DMBOK is a body of knowledge for **what** to manage, DCAM specializes in measuring **how well** it is being managed.
+ **(Tied to financial regulation)** Widely used as an assessment standard for meeting the data quality/governance requirements of financial regulations such as Basel III and BCBS 239.
 
 ---
 

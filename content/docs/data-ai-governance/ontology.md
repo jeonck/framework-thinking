@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: A **formal, explicit system of knowledge representation** that defines the concepts (classes) of a specific domain and the relationships between them (properties, constraints) in a formal language, so that people and systems can share and reuse that knowledge.
 
 **Characteristics**:
- **(Formalizing meaning**) Formalizes the semantics of data so machines can understand it and perform automated reasoning.
- **(Linked to the semantic web**) Built on W3C standard languages such as RDF and OWL, integrating with the **Semantic Web** ecosystem.
- **(Foundation for AI reasoning**) Serves as the core underlying structure for knowledge graphs, NLP, and AI reasoning engines.
+ **(Formalizing meaning)** Formalizes the semantics of data so machines can understand it and perform automated reasoning.
+ **(Linked to the semantic web)** Built on W3C standard languages such as RDF and OWL, integrating with the **Semantic Web** ecosystem.
+ **(Foundation for AI reasoning)** Serves as the core underlying structure for knowledge graphs, NLP, and AI reasoning engines.
 
 ---
 

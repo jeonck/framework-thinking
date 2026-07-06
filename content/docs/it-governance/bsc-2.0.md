@@ -14,8 +14,8 @@ flowchart LR
 **Core**: A next-generation performance management framework that upgrades the traditional BSC to meet the demands of the digital transformation (DX) era, strengthening alignment among strategy, performance, and execution.
 
 **Characteristics**:  
- **(Strategy-centered**) Clarifies the causal relationship between enterprise strategy and performance metrics.  
- **(DX alignment**) Integrates digital maturity and agility metrics into the framework.  
+ **(Strategy-centered)** Clarifies the causal relationship between enterprise strategy and performance metrics.  
+ **(DX alignment)** Integrates digital maturity and agility metrics into the framework.  
 
 ---
 

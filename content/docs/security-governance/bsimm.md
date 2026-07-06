@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: A data-driven maturity model built by Synopsys (formerly Cigital) by **observing and measuring the actual software security activities** of hundreds of organizations across finance, fintech, healthcare, and technology. It classifies an organization's software security program into **4 domains, 12 practices, and 122 activities**, and is a descriptive framework that compares an organization against the industry average to show its current level and improvement direction.
 
 **Characteristics**:
- **(Observational**) Measures and compares activities actually being performed in the industry, not idealized goals.
- **(Descriptive benchmarking**) While OWASP SAMM offers a prescriptive roadmap, BSIMM specializes in descriptive benchmarking.
- **(Reflects latest trends**) Participant data is updated annually or biennially, automatically reflecting the latest industry trends.
+ **(Observational)** Measures and compares activities actually being performed in the industry, not idealized goals.
+ **(Descriptive benchmarking)** While OWASP SAMM offers a prescriptive roadmap, BSIMM specializes in descriptive benchmarking.
+ **(Reflects latest trends)** Participant data is updated annually or biennially, automatically reflecting the latest industry trends.
 
 ---
 

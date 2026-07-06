@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: A strategic IT management approach in which a company delegates all or part of its IT functions — infrastructure, applications, operations — to an external specialized service provider, guarantees service quality through a Service Level Agreement (SLA), and focuses on its core business.
 
 **Characteristics**:  
- **(Cost, expertise, and flexibility**) Moves IT functions externally to reduce cost, gain expertise, and flexibly scale resources.  
- **(Quantitative SLA management**) Uses the SLA as the core contractual tool, enabling quantitative management of service levels.  
- **(Various outsourcing models**) Multiple models exist, including total outsourcing, selective outsourcing, and co-sourcing.  
+ **(Cost, expertise, and flexibility)** Moves IT functions externally to reduce cost, gain expertise, and flexibly scale resources.  
+ **(Quantitative SLA management)** Uses the SLA as the core contractual tool, enabling quantitative management of service levels.  
+ **(Various outsourcing models)** Multiple models exist, including total outsourcing, selective outsourcing, and co-sourcing.  
 
 ---
 
@@ -54,7 +54,7 @@ flowchart TD
 | Component | Key Content | Example |
 |---|---|---|
 | **Service Scope** | Clarifies the outsourced IT service and the boundary of responsibility between provider and customer | Infrastructure operations, help desk, application maintenance |
-| **Performance Metrics (KPI**) | Sets core metrics that quantitatively measure service quality | 99.9% availability, response time under 3 seconds, incident recovery within 4 hours |
+| **Performance Metrics (KPI)** | Sets core metrics that quantitatively measure service quality | 99.9% availability, response time under 3 seconds, incident recovery within 4 hours |
 | **Reporting** | Periodic reporting and review procedures for measurement results | Monthly performance report, quarterly SLA review meeting |
 | **Penalty Provisions** | Grants a service credit or contract termination right when the SLA is not met | 10% monthly fee refund if availability falls below 99% |
 

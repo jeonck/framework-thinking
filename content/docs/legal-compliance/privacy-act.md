@@ -4,7 +4,7 @@ weight: 1
 ---
 
 # Personal Information Protection Act
-**Personal Information Protection Act (PIPA**)
+**Personal Information Protection Act (PIPA)**
 
 ## 1. Overview: The Personal Information Protection Act, South Korea's general law on personal data protection
 
@@ -15,9 +15,9 @@ flowchart LR
 **Definition**: A general law enacted to protect citizens' rights and interests from the collection, leakage, and misuse of personal information.
 
 **Characteristics**:
-**(Unified application**) A single legal framework applies to the processing of personal information across all domains, online and offline alike.
-**(Independent governance**) Establishes the Personal Information Protection Commission as an independent central administrative agency, strengthening enforcement.
-**(Use of pseudonymized information**) Introduces the concept of pseudonymized information, supporting both privacy protection and the data economy at the same time.
+**(Unified application)** A single legal framework applies to the processing of personal information across all domains, online and offline alike.
+**(Independent governance)** Establishes the Personal Information Protection Commission as an independent central administrative agency, strengthening enforcement.
+**(Use of pseudonymized information)** Introduces the concept of pseudonymized information, supporting both privacy protection and the data economy at the same time.
 
 ---
 

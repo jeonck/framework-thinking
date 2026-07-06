@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: A development philosophy created by Mary and Tom Poppendieck by applying the Lean philosophy of the Toyota Production System (TPS) to software development — based on 7 principles that deliver value to customers quickly through the **elimination of waste** and **optimization of the value stream**.
 
 **Characteristics**:
-**(Applying the "3M" concept**) Applies Lean manufacturing's three types of waste — Muda (waste), Mura (unevenness), and Muri (overburden) — to software development.
-**(A higher-order philosophy**) Serves as the theoretical foundation underlying Agile, Kanban, and DevOps.
-**(Optimizing the whole flow**) Aims to optimize the **entire end-to-end value stream** rather than individual stages.
+**(Applying the "3M" concept)** Applies Lean manufacturing's three types of waste — Muda (waste), Mura (unevenness), and Muri (overburden) — to software development.
+**(A higher-order philosophy)** Serves as the theoretical foundation underlying Agile, Kanban, and DevOps.
+**(Optimizing the whole flow)** Aims to optimize the **entire end-to-end value stream** rather than individual stages.
 
 ---
 
@@ -95,7 +95,7 @@ flowchart LR
     style WASTE fill:#FFEBEE,stroke:#D32F2F,color:#B71C1C
 ```
 
-**7 Types of Software Waste (Poppendieck**)
+**7 Types of Software Waste (Poppendieck)**
 
 | Type of Waste | Example in SW Development | How to Eliminate |
 |---|---|---|

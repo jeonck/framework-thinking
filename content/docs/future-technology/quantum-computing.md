@@ -14,9 +14,9 @@ flowchart LR
 **Definition**: A technology that exponentially increases computational speed by using qubits, which exploit the quantum-mechanical phenomena of **superposition** and **entanglement**, instead of classical bits (0 or 1).
 
 **Characteristics**:
- **(Quantum advantage**) Leverages superposition and entanglement to deliver computational power that overwhelms classical supercomputers on specific problems.
- **(Algorithmic advantage**) Achieves exponential speedups in Shor's algorithm (factoring) and Grover's algorithm (search).
- **(Security impact**) Threatens current RSA/ECC cryptosystems, accelerating the shift to Post-Quantum Cryptography (PQC).
+ **(Quantum advantage)** Leverages superposition and entanglement to deliver computational power that overwhelms classical supercomputers on specific problems.
+ **(Algorithmic advantage)** Achieves exponential speedups in Shor's algorithm (factoring) and Grover's algorithm (search).
+ **(Security impact)** Threatens current RSA/ECC cryptosystems, accelerating the shift to Post-Quantum Cryptography (PQC).
 
 ---
 

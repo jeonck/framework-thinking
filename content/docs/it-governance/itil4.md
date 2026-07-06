@@ -14,9 +14,9 @@ flowchart LR
 **Definition**: An IT Service Management (ITSM) framework designed to support the co-creation of value in a modern business environment.
 
 **Characteristics**:  
- **(Shift to SVS**) A paradigm shift from ITIL v3's process-centered approach to a Service Value System (SVS).  
- **(Four Dimensions Model**) Designs and operates services holistically across four dimensions: organizations, information, partners, and technology.  
- **(Agile integration**) Integrates with Agile, DevOps, and Lean methodologies to pursue both rapid value delivery and stability.  
+ **(Shift to SVS)** A paradigm shift from ITIL v3's process-centered approach to a Service Value System (SVS).  
+ **(Four Dimensions Model)** Designs and operates services holistically across four dimensions: organizations, information, partners, and technology.  
+ **(Agile integration)** Integrates with Agile, DevOps, and Lean methodologies to pursue both rapid value delivery and stability.  
 
 ---
 

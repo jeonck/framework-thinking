@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: A **decentralized** internet paradigm built on blockchain technology that operates without centralized servers or platforms. Users directly own and control their own data, digital assets, and identity, and smart contracts enable trustless automatic transactions — a next-generation web structure.
 
 **Characteristics**:
- **(Decentralization**) Operates via P2P networks and blockchain rather than relying on any single company or server.
- **(Token economy**) Incentivizes participants through cryptocurrency, NFTs, and governance tokens.
- **(Self-Sovereign Identity, SSI**) Manages digital identity via DID (decentralized identifiers) without dependence on any platform.
+ **(Decentralization)** Operates via P2P networks and blockchain rather than relying on any single company or server.
+ **(Token economy)** Incentivizes participants through cryptocurrency, NFTs, and governance tokens.
+ **(Self-Sovereign Identity, SSI)** Manages digital identity via DID (decentralized identifiers) without dependence on any platform.
 
 **Comparing the evolution of the Web**
 
@@ -63,7 +63,7 @@ flowchart TD
 
 | Core technology | Role | Representative implementation |
 |---|---|---|
-| **Blockchain (Layer 1/2**) | Basis for decentralized transactions and immutable data recording | Ethereum, Solana, Polygon, Arbitrum |
+| **Blockchain (Layer 1/2)** | Basis for decentralized transactions and immutable data recording | Ethereum, Solana, Polygon, Arbitrum |
 | **Smart contracts** | Intermediary-free automatic execution of contracts/logic | Solidity, OpenZeppelin, Hardhat |
 | **Wallet** | Manages digital assets and identity via a private key | MetaMask, WalletConnect, Phantom |
 | **DID/SSI** | Self-sovereign identity independent of any platform | W3C DID, DIF, Microsoft ION |

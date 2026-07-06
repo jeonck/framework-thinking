@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: An architectural pattern in which system components interact by producing, publishing, subscribing to, and processing **events**. Instead of calling each other directly, services communicate through an event broker with **asynchronous, loose coupling**, achieving scalability and resilience.
 
 **Characteristics**:
- **(Service independence**) Event producers don't need to know their consumers, maximizing independence between services.
- **(Elastic processing**) Asynchronous processing enables elastic handling of traffic spikes through event buffering.
- **(Standard MSA pattern**) A standard pattern for inter-service communication in microservice environments, often combined with Saga, CQRS, and Event Sourcing.
+ **(Service independence)** Event producers don't need to know their consumers, maximizing independence between services.
+ **(Elastic processing)** Asynchronous processing enables elastic handling of traffic spikes through event buffering.
+ **(Standard MSA pattern)** A standard pattern for inter-service communication in microservice environments, often combined with Saga, CQRS, and Event Sourcing.
 
 ---
 

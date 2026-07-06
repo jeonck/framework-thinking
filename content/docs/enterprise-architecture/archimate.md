@@ -14,9 +14,9 @@ flowchart LR
 **Definition**: An open modeling language for visually representing the relationships among business processes, organizational structure, information flows, IT systems, and infrastructure within an Enterprise Architecture (EA).
 
 **Characteristics**:
- **(TOGAF compatible**) High compatibility with the TOGAF EA framework provides consistent enterprise architecture representation.
- **(Layer correlation**) Visualizes vertical correlations between the business, application, and technology layers using formal notation.
- **(Horizontal relationships**) Structurally expresses horizontal relationships between aspects, communicating complex architecture clearly.
+ **(TOGAF compatible)** High compatibility with the TOGAF EA framework provides consistent enterprise architecture representation.
+ **(Layer correlation)** Visualizes vertical correlations between the business, application, and technology layers using formal notation.
+ **(Horizontal relationships)** Structurally expresses horizontal relationships between aspects, communicating complex architecture clearly.
 
 ---
 

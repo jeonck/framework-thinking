@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: A quality management analysis model that systematically classifies and quantifies all costs incurred to ensure product/service quality (control costs) alongside the losses caused by quality failures (failure costs), with the goal of minimizing total cost of quality.
 
 **Characteristics**:
-**(Dual classification**) Divides cost of quality into control costs (prevention and appraisal) and failure costs (internal and external).
-**(Trade-off relationship**) As prevention investment increases, failure costs decrease — a trade-off relationship.
-**(Optimal point derivation**) Provides the basis for deriving the Optimal Quality Point at which total cost of quality is minimized.
+**(Dual classification)** Divides cost of quality into control costs (prevention and appraisal) and failure costs (internal and external).
+**(Trade-off relationship)** As prevention investment increases, failure costs decrease — a trade-off relationship.
+**(Optimal point derivation)** Provides the basis for deriving the Optimal Quality Point at which total cost of quality is minimized.
 
 ---
 

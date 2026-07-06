@@ -14,9 +14,9 @@ flowchart LR
 **Definition**: A unified regulation enacted to strengthen the protection of EU citizens' personal data and to control the transfer of personal data into and out of the EU.
 
 **Characteristics**:
- **(Extraterritorial application**) GDPR applies in full even to non-EU companies if they offer services targeting EU citizens.
- **(Strong sanctions**) Violations can incur fines of up to 4% of global annual revenue or €20 million, whichever is higher.
- **(Broad rights**) Legally guarantees data subjects comprehensive rights, including access, rectification, erasure, and portability.
+ **(Extraterritorial application)** GDPR applies in full even to non-EU companies if they offer services targeting EU citizens.
+ **(Strong sanctions)** Violations can incur fines of up to 4% of global annual revenue or €20 million, whichever is higher.
+ **(Broad rights)** Legally guarantees data subjects comprehensive rights, including access, rectification, erasure, and portability.
 
 ---
 

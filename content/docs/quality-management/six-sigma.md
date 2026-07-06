@@ -14,9 +14,9 @@ flowchart LR
 **Definition**: A data-driven quality improvement methodology that aims to minimize variation in every process to achieve a defect rate of 3.4 or fewer per million opportunities (3.4 DPMO).
 
 **Characteristics**:
-**(Statistical analysis**) Scientifically analyzes quality problems and precisely identifies causes using data and statistical tools (DMAIC).
-**(CTQ-centered**) Sets the direction of improvement by defining Critical To Quality (CTQ) requirements from the customer's perspective.
-**(Belt system**) Systematically builds execution capability across the organization by developing Six Sigma experts through the GB/BB/MBB belt system.
+**(Statistical analysis)** Scientifically analyzes quality problems and precisely identifies causes using data and statistical tools (DMAIC).
+**(CTQ-centered)** Sets the direction of improvement by defining Critical To Quality (CTQ) requirements from the customer's perspective.
+**(Belt system)** Systematically builds execution capability across the organization by developing Six Sigma experts through the GB/BB/MBB belt system.
 
 ---
 

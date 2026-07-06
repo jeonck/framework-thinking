@@ -16,9 +16,9 @@ flowchart LR
 **Definition**: A methodology and system that integrates machine-learning development (ML) and operations (Ops), automating the entire process of model training, deployment, and monitoring while ensuring reliability.
 
 **Characteristics**:
- **(Continuous training**) Automates model retraining on new data through Continuous Training (CT).
- **(Version control**) Version-controls data, features, models, and code together to ensure reproducibility and governance.
- **(Drift detection**) Monitors model-performance drift in real time and triggers automatic retraining when quality degrades.
+ **(Continuous training)** Automates model retraining on new data through Continuous Training (CT).
+ **(Version control)** Version-controls data, features, models, and code together to ensure reproducibility and governance.
+ **(Drift detection)** Monitors model-performance drift in real time and triggers automatic retraining when quality degrades.
 
 ---
 
@@ -77,7 +77,7 @@ flowchart LR
 | **Core asset** | Code | Code + data + model |
 | **Version control** | Source-code versions | Code + hyperparameter + dataset versions |
 | **Deployment success criteria** | Successful build and passing tests | Passing metrics such as precision and recall |
-| **Continuous elements** | CI / CD | CI / CD / **CT (Continuous Training**) |
+| **Continuous elements** | CI / CD | CI / CD / **CT (Continuous Training)** |
 
 ---
 

@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: A security framework that manages an organization's digital identities and controls access by users, systems, and applications to resources under the 3A principles — **Authentication, Authorization, and Auditing** — ensuring "the right person accesses the right resource for the right reason."
 
 **Characteristics**:
- **(Principle of Least Privilege, PoLP**) Grants only the minimum privileges needed to perform a job, preventing insider threats and privilege abuse.
- **(Single Identity**) SSO and directory integration let a user access many systems with one identity.
- **(Linked to Zero Trust**) A core component of Zero Trust architecture — "Identity is the new perimeter."
+ **(Principle of Least Privilege, PoLP)** Grants only the minimum privileges needed to perform a job, preventing insider threats and privilege abuse.
+ **(Single Identity)** SSO and directory integration let a user access many systems with one identity.
+ **(Linked to Zero Trust)** A core component of Zero Trust architecture — "Identity is the new perimeter."
 
 ---
 
@@ -52,7 +52,7 @@ flowchart TD
     style AUTHZ fill:#E8F5E9,stroke:#388E3C,color:#1B5E20
 ```
 
-**Strengthening Authentication — MFA (Multi-Factor Authentication**)
+**Strengthening Authentication — MFA (Multi-Factor Authentication)**
 
 | Authentication Factor | Method | Examples |
 |---|---|---|

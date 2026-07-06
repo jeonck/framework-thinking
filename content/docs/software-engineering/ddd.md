@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: A methodology for solving complex business problems by placing the model and logic of the **business domain** — rather than the technical implementation — at the center of design, developing software based on a common language (Ubiquitous Language) shared between domain experts and developers.
 
 **Characteristics**:
-**(Ubiquitous Language**) Domain experts and developers use the same terminology consistently in code, documentation, and conversation.
-**(Strategic design**) Bounded Contexts and Context Maps separate a complex domain into independent boundaries.
-**(Tactical design**) Aggregates, Entities, Value Objects, and Domain Events precisely implement the domain model.
+**(Ubiquitous Language)** Domain experts and developers use the same terminology consistently in code, documentation, and conversation.
+**(Strategic design)** Bounded Contexts and Context Maps separate a complex domain into independent boundaries.
+**(Tactical design)** Aggregates, Entities, Value Objects, and Domain Events precisely implement the domain model.
 
 ---
 

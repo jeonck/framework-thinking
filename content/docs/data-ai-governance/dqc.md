@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: A data management system that measures and diagnoses the quality of an organization's structured and unstructured data against criteria such as completeness, accuracy, consistency, and validity, and that systematically remediates and monitors any quality issues found.
 
 **Characteristics**:
- **(Six quality dimensions**) Defines and measures data quality across six dimensions: completeness, accuracy, consistency, validity, timeliness, and uniqueness.
- **(Integrated quality management**) Covers not only structured data (databases, data warehouses) but also unstructured data (text, images, logs) in an integrated quality-management approach.
- **(Shift to prevention**) Shifts the center of gravity from post-hoc cleansing toward **prevention** and **continuous monitoring**.
+ **(Six quality dimensions)** Defines and measures data quality across six dimensions: completeness, accuracy, consistency, validity, timeliness, and uniqueness.
+ **(Integrated quality management)** Covers not only structured data (databases, data warehouses) but also unstructured data (text, images, logs) in an integrated quality-management approach.
+ **(Shift to prevention)** Shifts the center of gravity from post-hoc cleansing toward **prevention** and **continuous monitoring**.
 
 ---
 

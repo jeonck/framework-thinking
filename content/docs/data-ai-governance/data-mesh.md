@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: A decentralized data architecture in which, instead of a single central team managing data, each business domain team directly owns and manages its own data, serving it as a **data product**, and operates enterprise-wide data on top of a self-service platform and federated governance.
 
 **Characteristics**:
- **(Domain-Driven Design applied to data**) Applies DDD principles to data management, reflecting business reality in the data structure.
- **(Autonomous production/consumption**) Domain teams produce and consume data autonomously, without a central data team as a bottleneck.
- **(Four core principles**) Implemented on four principles: domain ownership, data as a product, self-service, and federated governance.
+ **(Domain-Driven Design applied to data)** Applies DDD principles to data management, reflecting business reality in the data structure.
+ **(Autonomous production/consumption)** Domain teams produce and consume data autonomously, without a central data team as a bottleneck.
+ **(Four core principles)** Implemented on four principles: domain ownership, data as a product, self-service, and federated governance.
 
 ---
 

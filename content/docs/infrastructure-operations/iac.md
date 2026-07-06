@@ -17,12 +17,12 @@ flowchart LR
     style C fill:#E8F5E9,stroke:#388E3C,color:#000
 ```
 
-**Definition**: An operational approach in which infrastructure configuration — servers, networking, storage, and more — is specified as **machine-readable code (definition files**) instead of manual work, and infrastructure is provisioned, changed, and decommissioned through version control and automation tools.
+**Definition**: An operational approach in which infrastructure configuration — servers, networking, storage, and more — is specified as **machine-readable code (definition files)** instead of manual work, and infrastructure is provisioned, changed, and decommissioned through version control and automation tools.
 
 **Characteristics**:
-**(Declarative or imperative**) Infrastructure state is defined using either a declarative or an imperative approach.
-**(Environment consistency**) The same code reproduces development, staging, and production environments, **eliminating drift** and ensuring environment consistency.
-**(Change history management**) Integration with Git-based version control enables tracking of infrastructure changes, code review, and rollback.
+**(Declarative or imperative)** Infrastructure state is defined using either a declarative or an imperative approach.
+**(Environment consistency)** The same code reproduces development, staging, and production environments, **eliminating drift** and ensuring environment consistency.
+**(Change history management)** Integration with Git-based version control enables tracking of infrastructure changes, code review, and rollback.
 
 ---
 

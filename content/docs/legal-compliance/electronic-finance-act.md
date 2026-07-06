@@ -15,9 +15,9 @@ flowchart LR
 **Definition**: A law enacted to clarify the legal relationships of electronic financial transactions and to promote the development of the financial industry by ensuring safety and trustworthiness.
 
 **Characteristics**:
-**(Market-entry regulation**) Establishes safe market-participation criteria by defining registration and licensing requirements for electronic financial business operators.
-**(User protection**) Clearly defines obligations for accident liability, dispute resolution, and damage compensation to protect users.
-**(Financial security baseline**) Serves as the parent law of the Electronic Financial Supervisory Regulations, providing the legal basis for technical and administrative security standards.
+**(Market-entry regulation)** Establishes safe market-participation criteria by defining registration and licensing requirements for electronic financial business operators.
+**(User protection)** Clearly defines obligations for accident liability, dispute resolution, and damage compensation to protect users.
+**(Financial security baseline)** Serves as the parent law of the Electronic Financial Supervisory Regulations, providing the legal basis for technical and administrative security standards.
 
 ---
 

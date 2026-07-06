@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: An IT investment value-measurement framework developed by Forrester Research that includes **Flexibility** and **Risk** factors — which traditional ROI analysis tends to miss — and comprehensively measures the total economic impact and feasibility of an IT investment across four dimensions: **Benefits, Costs, Flexibility, and Risk**.
 
 **Characteristics**:
- **(Interview-based empirical analysis**) Quantifies qualitative benefits through in-depth interviews with customers, users, and administrators.
- **(Risk-adjusted value**) Realistically calibrates benefits and costs by weighting uncertainty with probability.
- **(Independent third-party evaluation**) Used in the form of an **independent third-party evaluation report** that Forrester produces on commission from a specific vendor.
+ **(Interview-based empirical analysis)** Quantifies qualitative benefits through in-depth interviews with customers, users, and administrators.
+ **(Risk-adjusted value)** Realistically calibrates benefits and costs by weighting uncertainty with probability.
+ **(Independent third-party evaluation)** Used in the form of an **independent third-party evaluation report** that Forrester produces on commission from a specific vendor.
 
 ---
 
@@ -81,7 +81,7 @@ flowchart LR
     style S5 fill:#E8F5E9,stroke:#388E3C,color:#000
 ```
 
-**Example TEI Calculation — Adopting a Cloud Security Solution (3-Year Basis**)
+**Example TEI Calculation — Adopting a Cloud Security Solution (3-Year Basis)**
 
 | Category | Item | Before Risk Adjustment | After Risk Adjustment |
 |---|---|---|---|
@@ -91,7 +91,7 @@ flowchart LR
 | **Total benefits** | | **KRW 1.6B** | **KRW 1.28B** |
 | **Costs** | Licensing, implementation, operations (3 years) | -KRW 800M | -KRW 880M (110% of estimated cost incurred) |
 | **Flexibility** | Value of the option to add modules later | — | +KRW 150M |
-| **Net Present Value (NPV**) | | — | **KRW 550M** |
+| **Net Present Value (NPV)** | | — | **KRW 550M** |
 | **ROI** | | — | **69%** |
 | **Payback period** | | — | **~17 months** |
 

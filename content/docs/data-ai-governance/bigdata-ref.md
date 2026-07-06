@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: A framework that defines big data through **five attributes** — Volume, Velocity, Variety, Veracity, and Value — and designs collection, storage, processing, and analysis architectures suited to each attribute in order to create business value from data.
 
 **Characteristics**:
- **(The 5V extended model**) An extension of the original 3V (Volume, Velocity, Variety) that adds **Veracity** and **Value**.
- **(Integrated quantitative/qualitative management**) Manages both quantitative traits (volume, velocity, variety) and qualitative traits (veracity, value) together.
- **(Architecture selection criterion**) Used as a criterion for selecting big-data processing architectures such as the Lambda Architecture and Kappa Architecture.
+ **(The 5V extended model)** An extension of the original 3V (Volume, Velocity, Variety) that adds **Veracity** and **Value**.
+ **(Integrated quantitative/qualitative management)** Manages both quantitative traits (volume, velocity, variety) and qualitative traits (veracity, value) together.
+ **(Architecture selection criterion)** Used as a criterion for selecting big-data processing architectures such as the Lambda Architecture and Kappa Architecture.
 
 ---
 

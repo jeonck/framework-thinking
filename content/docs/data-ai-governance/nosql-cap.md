@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: NoSQL is a general term for non-relational databases that overcome the schema constraints and vertical-scaling limits of relational databases (RDBMS), while the **CAP theorem** proves that a distributed system cannot simultaneously guarantee all three of Consistency (C), Availability (A), and Partition tolerance (P).
 
 **Characteristics**:
- **(Choosing CP or AP**) Per the CAP theorem, a distributed NoSQL system must choose either **CP (consistency + partition tolerance**) or **AP (availability + partition tolerance**).
- **(Flexibility and scalability**) Supports a flexible, schema-less design, horizontal scale-out, and high-performance reads/writes.
- **(Diverse data models**) Offers a choice of models — key-value, document, column-family, graph — to match the nature of the data.
+ **(Choosing CP or AP)** Per the CAP theorem, a distributed NoSQL system must choose either **CP (consistency + partition tolerance)** or **AP (availability + partition tolerance)**.
+ **(Flexibility and scalability)** Supports a flexible, schema-less design, horizontal scale-out, and high-performance reads/writes.
+ **(Diverse data models)** Offers a choice of models — key-value, document, column-family, graph — to match the nature of the data.
 
 ---
 

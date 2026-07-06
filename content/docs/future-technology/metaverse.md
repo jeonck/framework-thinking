@@ -20,15 +20,15 @@ flowchart LR
 **Definition**: A term originating from Neal Stephenson's novel "Snow Crash" (1992). It refers broadly to a **persistent, immersive, interactive 3D digital space** where **physical reality** and **virtual space** merge, letting users interact through avatars and carry out economic, social, and cultural activity.
 
 **Characteristics**:
- **(Persistence**) The world continues to exist and evolve whether or not users are connected.
- **(Presence**) XR (VR/AR/MR) technology provides a sense of immersion as if physically present.
- **(Economic activity**) Enables owning, trading, and monetizing digital assets via NFTs and blockchain.
+ **(Persistence)** The world continues to exist and evolve whether or not users are connected.
+ **(Presence)** XR (VR/AR/MR) technology provides a sense of immersion as if physically present.
+ **(Economic activity)** Enables owning, trading, and monetizing digital assets via NFTs and blockchain.
 
 **Classifying types of metaverse**
 
 | Type | Characteristics | Representative examples |
 |---|---|---|
-| **Augmented Reality (AR**) | Overlays digital information on reality | Pokémon GO, industrial AR guides |
+| **Augmented Reality (AR)** | Overlays digital information on reality | Pokémon GO, industrial AR guides |
 | **Lifelogging** | Digitally records and shares everyday activity | Instagram, Apple Health, wearables |
 | **Mirror world** | Digitally replicates the real world as-is | Digital twins, Google Earth |
 | **Virtual world** | A fully digital alternative-reality space | Roblox, Fortnite, Horizon Worlds |
@@ -64,7 +64,7 @@ flowchart TD
     style R2 fill:none,stroke:none
 ```
 
-**Metaverse maturity stages (based on the Gartner Hype Cycle**)
+**Metaverse maturity stages (based on the Gartner Hype Cycle)**
 
 | Stage | Current level | Core technology |
 |---|---|---|

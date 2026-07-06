@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: A next-generation communication framework in which a vehicle communicates in real time with **everything** around it — other vehicles (V2V), road infrastructure (V2I), pedestrians (V2P), the network (V2N), and the power grid (V2G) — sharing surrounding conditions and cooperating to improve autonomous-driving safety and optimize traffic flow.
 
 **Characteristics**:
- **(Compensates for sensor limits**) V2X communication overcomes non-line-of-sight blind spots that cameras, radar, and lidar alone cannot perceive.
- **(Ultra-low-latency communication**) Exchanges safety messages within milliseconds via DSRC (5.9 GHz) or C-V2X (LTE/5G).
- **(Smart infrastructure**) Core infrastructure for achieving SAE Level 3+ autonomous driving and for **smart cities/smart roads**.
+ **(Compensates for sensor limits)** V2X communication overcomes non-line-of-sight blind spots that cameras, radar, and lidar alone cannot perceive.
+ **(Ultra-low-latency communication)** Exchanges safety messages within milliseconds via DSRC (5.9 GHz) or C-V2X (LTE/5G).
+ **(Smart infrastructure)** Core infrastructure for achieving SAE Level 3+ autonomous driving and for **smart cities/smart roads**.
 
 ---
 
@@ -67,8 +67,8 @@ flowchart TD
 | Approach | Standard | Range | Latency | Characteristics |
 |---|---|---|---|---|
 | **DSRC** | IEEE 802.11p | ~1km | ~2ms | Infrastructure-independent, immediate response; high deployment cost |
-| **C-V2X (LTE**) | 3GPP Release 14 | ~a few km | ~20ms | Leverages existing LTE infrastructure, wide coverage |
-| **C-V2X (5G NR**) | 3GPP Release 16+ | ~a few km | Under 1ms | Ultra-low latency, high reliability; supports Level 4+ autonomy |
+| **C-V2X (LTE)** | 3GPP Release 14 | ~a few km | ~20ms | Leverages existing LTE infrastructure, wide coverage |
+| **C-V2X (5G NR)** | 3GPP Release 16+ | ~a few km | Under 1ms | Ultra-low latency, high reliability; supports Level 4+ autonomy |
 | **Hybrid** | DSRC + C-V2X | Combined | Situational | Combines direct and network-based communication |
 
 ---

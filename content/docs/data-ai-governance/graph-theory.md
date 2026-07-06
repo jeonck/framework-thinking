@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: A theoretical framework that represents entities as **nodes** and the relationships between them as **edges**, mathematically analyzing complex connection structures. It underpins a wide range of data-analysis domains, including knowledge graphs, social networks, recommendation systems, and route optimization.
 
 **Characteristics**:
- **(Representing many-to-many relationships**) Intuitively models the **complex many-to-many relationships** that are difficult to express in a relational database.
- **(Diverse graph types**) Represents real-world problems using various graph types — directed/undirected, weighted/unweighted.
- **(Graph algorithms**) Enables analysis of shortest paths, centrality, and clusters through **graph algorithms** such as BFS, DFS, and Dijkstra.
+ **(Representing many-to-many relationships)** Intuitively models the **complex many-to-many relationships** that are difficult to express in a relational database.
+ **(Diverse graph types)** Represents real-world problems using various graph types — directed/undirected, weighted/unweighted.
+ **(Graph algorithms)** Enables analysis of shortest paths, centrality, and clusters through **graph algorithms** such as BFS, DFS, and Dijkstra.
 
 ---
 
@@ -59,8 +59,8 @@ flowchart TD
 
 | Term | Definition | Meaning for Data Analysis |
 |---|---|---|
-| **Node (Vertex**) | An entity in the graph (a person, product, document, etc.) | The entity being analyzed |
-| **Edge (Arc**) | A relationship between nodes (connection/interaction) | Represents the relationship between entities |
+| **Node (Vertex)** | An entity in the graph (a person, product, document, etc.) | The entity being analyzed |
+| **Edge (Arc)** | A relationship between nodes (connection/interaction) | Represents the relationship between entities |
 | **Degree** | The number of edges connected to a node | An indicator of influence/connectivity |
 | **Path** | A sequence of edges connecting nodes in order | Used for shortest-path/reachability analysis |
 | **Centrality** | A measure of a node's importance in the graph | Detecting key hubs/influential nodes |
@@ -96,11 +96,11 @@ flowchart LR
 
 | Algorithm | Purpose | Time Complexity | Typical Use |
 |---|---|---|---|
-| **BFS (breadth-first search**) | Finds the shortest-hop path from a starting node | O(V+E) | Social-network friend suggestions, connectivity exploration |
-| **DFS (depth-first search**) | Traverses the whole graph and detects cycles | O(V+E) | Topological sorting, connected-component analysis |
+| **BFS (breadth-first search)** | Finds the shortest-hop path from a starting node | O(V+E) | Social-network friend suggestions, connectivity exploration |
+| **DFS (depth-first search)** | Traverses the whole graph and detects cycles | O(V+E) | Topological sorting, connected-component analysis |
 | **Dijkstra** | Finds the minimum-cost shortest path in a weighted graph | O((V+E) log V) | Navigation, logistics route optimization |
 | **PageRank** | Ranks node importance (influence) based on edges | O(V+E) × iterations | Search-engine ranking, key-node detection |
-| **GNN (Graph Neural Network**) | A deep-learning model that learns graph structure | Depends on model size | Molecular structure prediction, recommendation/fraud detection |
+| **GNN (Graph Neural Network)** | A deep-learning model that learns graph structure | Depends on model size | Molecular structure prediction, recommendation/fraud detection |
 
 ---
 

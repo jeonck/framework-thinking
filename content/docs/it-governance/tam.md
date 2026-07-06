@@ -12,8 +12,8 @@ flowchart LR
 **Core**: A model that predicts actual use by analyzing a user's technology acceptance process centered on "perceived usefulness" and "perceived ease of use."
 
 **Characteristics**:  
- **(Key factor analysis**) Analyzes the two key variables influencing technology acceptance: perceived usefulness and perceived ease of use.  
- **(Predicting attitude and behavior**) Predicts a causal path from external variables → usefulness/ease of use → attitude → behavioral intention → actual use.  
+ **(Key factor analysis)** Analyzes the two key variables influencing technology acceptance: perceived usefulness and perceived ease of use.  
+ **(Predicting attitude and behavior)** Predicts a causal path from external variables → usefulness/ease of use → attitude → behavioral intention → actual use.  
 
 ---
 

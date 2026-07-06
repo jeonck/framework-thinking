@@ -17,12 +17,12 @@ flowchart LR
     style C fill:#E8F5E9,stroke:#388E3C,color:#000
 ```
 
-**Definition**: A methodology developed by David J. Anderson that applies Toyota's kanban system to knowledge work — a flow-based work management system that detects bottlenecks and shortens lead time to achieve continuous, predictable value delivery through **visualization of the work flow** and **limiting work in progress (WIP Limit**).
+**Definition**: A methodology developed by David J. Anderson that applies Toyota's kanban system to knowledge work — a flow-based work management system that detects bottlenecks and shortens lead time to achieve continuous, predictable value delivery through **visualization of the work flow** and **limiting work in progress (WIP Limit)**.
 
 **Characteristics**:
-**(Incremental improvement**) Can begin **incremental improvement of the current process** without sprint cycles or fixed roles (minimal prescriptive change).
-**(Pull-based flow**) Based on a pull system — teams pull in work as capacity becomes available, preventing overload.
-**(Continuous flow**) Unlike Agile/Scrum, maintains **continuous flow without iteration cycles (Sprints**).
+**(Incremental improvement)** Can begin **incremental improvement of the current process** without sprint cycles or fixed roles (minimal prescriptive change).
+**(Pull-based flow)** Based on a pull system — teams pull in work as capacity becomes available, preventing overload.
+**(Continuous flow)** Unlike Agile/Scrum, maintains **continuous flow without iteration cycles (Sprints)**.
 
 ---
 

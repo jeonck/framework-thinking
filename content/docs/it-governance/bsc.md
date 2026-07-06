@@ -14,9 +14,9 @@ flowchart LR
 **Definition**: A strategic management system that moves beyond finance-centered performance measurement to manage an organization's strategy in a balanced way, incorporating non-financial perspectives such as customer, internal process, and learning and growth.
 
 **Characteristics**:  
- **(Visualizing causality**) Clarifies strategic logic by visualizing the causal relationships between goals using a Strategy Map.  
- **(KPI linkage**) Derives key performance indicators (KPIs) for each of the four perspectives, establishing a foundation for quantitative performance measurement.  
- **(Strategy execution**) Strengthens organization-wide strategic alignment by breaking down the vision and strategy into actionable units at the field level.  
+ **(Visualizing causality)** Clarifies strategic logic by visualizing the causal relationships between goals using a Strategy Map.  
+ **(KPI linkage)** Derives key performance indicators (KPIs) for each of the four perspectives, establishing a foundation for quantitative performance measurement.  
+ **(Strategy execution)** Strengthens organization-wide strategic alignment by breaking down the vision and strategy into actionable units at the field level.  
 
 ---
 

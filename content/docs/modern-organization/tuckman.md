@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: A team-development model proposed by Bruce Tuckman (1965), later extended with an Adjourning stage together with Mary Ann Jensen. It describes how a newly formed team passes through four stages — **Forming → Storming → Norming → Performing** — to reach high performance, ending with an **Adjourning** stage when the project concludes.
 
 **Characteristics**:
- **(A fixed stage order**) Every team must pass through these stages in order — none can be skipped, though regression is possible (member changes or shifting goals can trigger a return to Storming).
- **(Leadership style**) Leaders must adopt a **different leadership style** at each stage — directive early on, delegating later.
- **(The awareness effect**) Simply recognizing which stage a team is in raises both members' and leaders' **tolerance for anxiety and conflict**.
+ **(A fixed stage order)** Every team must pass through these stages in order — none can be skipped, though regression is possible (member changes or shifting goals can trigger a return to Storming).
+ **(Leadership style)** Leaders must adopt a **different leadership style** at each stage — directive early on, delegating later.
+ **(The awareness effect)** Simply recognizing which stage a team is in raises both members' and leaders' **tolerance for anxiety and conflict**.
 
 ---
 

@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: A decision-support analysis framework that systematically identifies and quantifies the **total cost** and **expected benefits** of an investment in an IT system, service, or project, and proves the investment's economic feasibility using financial metrics such as ROI, NPV, PP, and IRR.
 
 **Characteristics**:
- **(Quantifying benefits is central**) Converting productivity gains, cost savings, and revenue increases into monetary terms.
- **(Linked to preliminary feasibility studies**) For public informatization projects, calculating the cost-benefit ratio (B/C ratio) is mandatory as part of a preliminary feasibility study.
- **(Supplements intangible benefits**) Hard-to-quantify **intangible benefits** — brand image, employee satisfaction, stronger security — are assessed separately, qualitatively.
+ **(Quantifying benefits is central)** Converting productivity gains, cost savings, and revenue increases into monetary terms.
+ **(Linked to preliminary feasibility studies)** For public informatization projects, calculating the cost-benefit ratio (B/C ratio) is mandatory as part of a preliminary feasibility study.
+ **(Supplements intangible benefits)** Hard-to-quantify **intangible benefits** — brand image, employee satisfaction, stronger security — are assessed separately, qualitatively.
 
 ---
 
@@ -92,17 +92,17 @@ flowchart LR
 
 | Item | Amount |
 |---|---|
-| **Total investment (3 years**) | KRW 1.5B |
+| **Total investment (3 years)** | KRW 1.5B |
 | — Cloud build/migration | KRW 500M |
 | — Annual cloud operating cost (3 years) | KRW 1B |
-| **Total expected benefit (3 years**) | KRW 2.4B |
+| **Total expected benefit (3 years)** | KRW 2.4B |
 | — Savings on data-center/server maintenance | KRW 900M |
 | — Efficiency in infrastructure operations staff | KRW 600M |
 | — Benefit of improved service availability | KRW 600M |
 | — Value of scalability/agility | KRW 300M |
 | **ROI** | `(2.4B - 1.5B) / 1.5B × 100 = 60%` |
-| **Payback period (PP**) | `1.5B / (2.4B / 3 years) = 1.875 years ≈ 22 months` |
-| **NPV (10% discount rate**) | `~KRW 520M (positive → feasible)` |
+| **Payback period (PP)** | `1.5B / (2.4B / 3 years) = 1.875 years ≈ 22 months` |
+| **NPV (10% discount rate)** | `~KRW 520M (positive → feasible)` |
 | **B/C Ratio** | `2.4B / 1.5B = 1.6 (above 1.0 → feasible)` |
 
 **Economic Analysis Criteria for Public Informatization Projects**

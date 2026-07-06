@@ -15,9 +15,9 @@ flowchart LR
 **Definition**: A taxonomy in the form of a 6x6 matrix, composed of six perspectives (Rows) and six fundamental questions (Columns), for viewing and classifying an organization's complex information infrastructure from multiple angles.
 
 **Characteristics**:
-**(Classification scheme**) Not a methodology but a 6×6 classification schema that structures architecture deliverables exhaustively, without omission.
-**(Cell uniqueness**) Each cell has a unique, mutually exclusive set of properties, guaranteeing complete classification without overlap.
-**(Multi-perspective representation**) Cross-references six questions — What, How, Where, Who, When, Why — with six stakeholder perspectives to represent architecture three-dimensionally.
+**(Classification scheme)** Not a methodology but a 6×6 classification schema that structures architecture deliverables exhaustively, without omission.
+**(Cell uniqueness)** Each cell has a unique, mutually exclusive set of properties, guaranteeing complete classification without overlap.
+**(Multi-perspective representation)** Cross-references six questions — What, How, Where, Who, When, Why — with six stakeholder perspectives to represent architecture three-dimensionally.
 
 ---
 

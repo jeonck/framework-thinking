@@ -17,12 +17,12 @@ flowchart LR
     style C fill:#E8F5E9,stroke:#388E3C,color:#000
 ```
 
-**Definition**: A cloud-native architecture in which developers do not manage server infrastructure directly, and the cloud provider fully manages the execution environment. It combines **FaaS (Function as a Service**) and **BaaS (Backend as a Service**) to implement business logic as functions that react to events.
+**Definition**: A cloud-native architecture in which developers do not manage server infrastructure directly, and the cloud provider fully manages the execution environment. It combines **FaaS (Function as a Service)** and **BaaS (Backend as a Service)** to implement business logic as functions that react to events.
 
 **Characteristics**:
-**(Pay-per-use**) Billed by function execution time and invocation count — no cost for idle time.
-**(Auto-scaling**) Automatically scales from 0 to thousands of instances based on request volume.
-**(Cold start problem**) The first invocation incurs container-initialization delay, mitigated with sustained load or warm-up.
+**(Pay-per-use)** Billed by function execution time and invocation count — no cost for idle time.
+**(Auto-scaling)** Automatically scales from 0 to thousands of instances based on request volume.
+**(Cold start problem)** The first invocation incurs container-initialization delay, mitigated with sustained load or warm-up.
 
 ---
 

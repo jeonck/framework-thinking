@@ -13,8 +13,8 @@ flowchart LR
 **Definition**: A framework that aligns investment portfolios, project performance, and business objectives so that IT investment is realized as business value rather than mere cost expenditure.
 
 **Characteristics**:  
- **(Economic feasibility**) Verifies economic feasibility and conducts financial evaluation.  
- **(Governance and performance management**) Governance-based IT asset management and quantitative performance management.  
+ **(Economic feasibility)** Verifies economic feasibility and conducts financial evaluation.  
+ **(Governance and performance management)** Governance-based IT asset management and quantitative performance management.  
 
 ---
 

@@ -12,8 +12,8 @@ flowchart LR
 **Core**: A methodology for establishing an IT optimization strategy and roadmap to achieve an organization's mid- to long-term business objectives.
 
 **Characteristics**:  
- **(Strategic alignment**) Aligns business strategy with IT strategy to match investment efficiency with direction.  
- **(Integrated blueprint**) Provides an integrated blueprint for technology, process, and data.  
+ **(Strategic alignment)** Aligns business strategy with IT strategy to match investment efficiency with direction.  
+ **(Integrated blueprint)** Provides an integrated blueprint for technology, process, and data.  
 
 ---
 

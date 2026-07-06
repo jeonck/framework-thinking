@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: A software measurement framework developed by Victor Basili that uses a three-tier, top-down approach — **Goal → Question → Metric** — to derive meaningful quality metrics that are directly tied to the measurement purpose, then interprets the collected data backward to assess whether the goal has been achieved.
 
 **Characteristics**:
-**(Top-down design**) Rather than choosing metrics first, it **defines the measurement goal first** and derives the necessary metrics in reverse.
-**(Context-dependent**) The same metric can be interpreted differently depending on the measurement goal, viewpoint, and environment — context must always be made explicit.
-**(Linked to standards**) Connected with ISO/IEC 15939 (the software measurement standard), CMMI, and the Measure phase of Six Sigma DMAIC.
+**(Top-down design)** Rather than choosing metrics first, it **defines the measurement goal first** and derives the necessary metrics in reverse.
+**(Context-dependent)** The same metric can be interpreted differently depending on the measurement goal, viewpoint, and environment — context must always be made explicit.
+**(Linked to standards)** Connected with ISO/IEC 15939 (the software measurement standard), CMMI, and the Measure phase of Six Sigma DMAIC.
 
 ---
 

@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: A theory derived by British anthropologist Robin Dunbar from research correlating primate neocortex size with group size. It holds that humans can maintain **stable social relationships with roughly 150 people at most**, and defines relationship capacity by closeness through concentric layers of 5, 15, 50, 150, and 500 — a theory of social cognition.
 
 **Characteristics**:
- **(The 150-person threshold**) Beyond 150 people, it becomes difficult to hold a group together without formal rules, hierarchy, or bureaucracy.
- **(Real-world application**) Spotify's Squad/Tribe model, Amazon's "two-pizza rule," and Gore-Tex's policy of splitting factories at 150 employees are all practical applications of Dunbar's Number.
- **(Application to remote collaboration**) Beyond team size, the cost of maintaining relationships rises further in **remote work and asynchronous collaboration**, making smaller team design even more important.
+ **(The 150-person threshold)** Beyond 150 people, it becomes difficult to hold a group together without formal rules, hierarchy, or bureaucracy.
+ **(Real-world application)** Spotify's Squad/Tribe model, Amazon's "two-pizza rule," and Gore-Tex's policy of splitting factories at 150 employees are all practical applications of Dunbar's Number.
+ **(Application to remote collaboration)** Beyond team size, the cost of maintaining relationships rises further in **remote work and asynchronous collaboration**, making smaller team design even more important.
 
 ---
 

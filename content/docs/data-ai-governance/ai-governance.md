@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: An integrated management framework that systematizes **AI principles, governance organization, and operating processes** to ensure ethics, fairness, transparency, and safety across the full lifecycle of AI design, development, deployment, and operation, and that continuously manages and audits AI risk.
 
 **Characteristics**:
- **(Global regulatory response**) A system for meeting **legal and ethical obligations** in response to global AI regulations and standards such as the EU AI Act, OECD AI Principles, and ISO/IEC 42001.
- **(Responsible AI**) Realizes **Responsible AI** by integrating technical measures (XAI, bias detection) with organizational measures (AI ethics committee, impact assessments).
- **(Enterprise-wide integrated governance**) AI governance must be viewed from an **enterprise-wide integrated governance** perspective, linked with IT governance (COBIT) and data governance.
+ **(Global regulatory response)** A system for meeting **legal and ethical obligations** in response to global AI regulations and standards such as the EU AI Act, OECD AI Principles, and ISO/IEC 42001.
+ **(Responsible AI)** Realizes **Responsible AI** by integrating technical measures (XAI, bias detection) with organizational measures (AI ethics committee, impact assessments).
+ **(Enterprise-wide integrated governance)** AI governance must be viewed from an **enterprise-wide integrated governance** perspective, linked with IT governance (COBIT) and data governance.
 
 ---
 

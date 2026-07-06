@@ -19,9 +19,9 @@ flowchart LR
 **Definition**: A management framework that systematizes **data management principles, governance organization, and operating processes**, and clearly defines authority and accountability over data assets, in order to guarantee the availability, usability, integrity, and security of data within an organization.
 
 **Characteristics**:
- **(A business-asset perspective**) A shift in perspective that treats data not as an IT resource but as an **enterprise-wide business asset**.
- **(Separation of roles and responsibility**) Separates the roles and responsibilities (R&R) of the data owner, steward, and custodian.
- **(Data consistency**) Ensures organization-wide data consistency through metadata management and data standardization.
+ **(A business-asset perspective)** A shift in perspective that treats data not as an IT resource but as an **enterprise-wide business asset**.
+ **(Separation of roles and responsibility)** Separates the roles and responsibilities (R&R) of the data owner, steward, and custodian.
+ **(Data consistency)** Ensures organization-wide data consistency through metadata management and data standardization.
 
 ---
 

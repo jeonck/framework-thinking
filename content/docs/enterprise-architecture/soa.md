@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: An enterprise architecture paradigm that separates business functions into independently deployable **services** callable through standard interfaces, loosely coupling them via an Enterprise Service Bus (ESB) so IT assets can be shared and reused across the organization.
 
 **Characteristics**:
-**(Service contract**) Defines the communication contract between services through standard interfaces such as WSDL and OpenAPI.
-**(Loose coupling**) Consumers and providers can communicate without knowing each other's implementation details.
-**(Stepping stone to MSA**) The mainstream enterprise integration approach of the 2000s, and an **intermediate stage in the architectural evolution** toward MSA.
+**(Service contract)** Defines the communication contract between services through standard interfaces such as WSDL and OpenAPI.
+**(Loose coupling)** Consumers and providers can communicate without knowing each other's implementation details.
+**(Stepping stone to MSA)** The mainstream enterprise integration approach of the 2000s, and an **intermediate stage in the architectural evolution** toward MSA.
 
 ---
 

@@ -23,9 +23,9 @@ flowchart LR
 - Timing: the earlier it is performed in the design/development stage, the lower the correction cost (the 1:10:100 rule)
 
 **Characteristics**:
-**(Proactive**) Removes risk factors at the design/process stage before a failure occurs, minimizing correction cost.
-**(Quantitative prioritization**) Uses RPN = S × O × D to numerically objectify the importance of risk factors for prioritizing improvement.
-**(Multi-domain application**) Applicable across product design (Design FMEA), manufacturing processes (Process FMEA), and systems (System FMEA).
+**(Proactive)** Removes risk factors at the design/process stage before a failure occurs, minimizing correction cost.
+**(Quantitative prioritization)** Uses RPN = S × O × D to numerically objectify the importance of risk factors for prioritizing improvement.
+**(Multi-domain application)** Applicable across product design (Design FMEA), manufacturing processes (Process FMEA), and systems (System FMEA).
 
 ---
 

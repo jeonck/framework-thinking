@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: The most common architectural pattern, in which a software system is split horizontally into layers by **concern**, with each layer depending only on the layer directly below it. This confines the impact of change to within a layer and lets each layer be developed, tested, and replaced independently.
 
 **Characteristics**:
-**(One-way dependency**) Upper layers use lower layers, but lower layers know nothing about upper layers.
-**(Separation of Concerns, SoC**) Each layer focuses on a single responsibility, increasing cohesion and reducing coupling.
-**(Foundation of major frameworks**) The **default structural pattern** of major enterprise frameworks such as Java (Spring MVC), .NET, and Django.
+**(One-way dependency)** Upper layers use lower layers, but lower layers know nothing about upper layers.
+**(Separation of Concerns, SoC)** Each layer focuses on a single responsibility, increasing cohesion and reducing coupling.
+**(Foundation of major frameworks)** The **default structural pattern** of major enterprise frameworks such as Java (Spring MVC), .NET, and Django.
 
 ---
 

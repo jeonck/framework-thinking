@@ -15,9 +15,9 @@ flowchart LR
 **Definition**: A Korean certification scheme that integrates the Information Security Management System (ISMS) and the Personal Information Management System (PIMS), certifying whether an organization safely protects critical information assets and systematically manages the flow of personal information.
 
 **Characteristics**:
- **(Statutory obligation**) Certification is mandatory for businesses above a certain size under Korea's Network Act and Personal Information Protection Act.
- **(Integrated system**) Consolidates information security (ISMS) and personal information protection (PIMS) into a single audit, improving certification efficiency.
- **(102 control items**) Consists of 102 certification items spanning management-system establishment through security at each stage of personal-data processing.
+ **(Statutory obligation)** Certification is mandatory for businesses above a certain size under Korea's Network Act and Personal Information Protection Act.
+ **(Integrated system)** Consolidates information security (ISMS) and personal information protection (PIMS) into a single audit, improving certification efficiency.
+ **(102 control items)** Consists of 102 certification items spanning management-system establishment through security at each stage of personal-data processing.
 
 ---
 

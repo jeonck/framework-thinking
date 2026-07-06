@@ -4,7 +4,7 @@ weight: 5
 ---
 
 # Brooks' Law
-**"Adding manpower to a late software project makes it later.**"
+**"Adding manpower to a late software project makes it later."**
 
 ## 1. Overview: The Paradoxical Law That Adding Manpower to a Delayed Project Delays It Further
 
@@ -17,12 +17,12 @@ flowchart LR
     style C fill:#FFEBEE,stroke:#D32F2F,color:#000
 ```
 
-**Definition**: A law proposed by Fred Brooks in *The Mythical Man-Month* (1975) that explains the paradoxical phenomenon that **"adding manpower to a late software project makes it later**" — a core principle of software project management.
+**Definition**: A law proposed by Fred Brooks in *The Mythical Man-Month* (1975) that explains the paradoxical phenomenon that **"adding manpower to a late software project makes it later"** — a core principle of software project management.
 
 **Characteristics**:
- **(Communication overhead**) Software development is difficult to parallelize cleanly, and communication overhead between people grows roughly with the square of headcount.
- **(Onboarding cost**) Onboarding and training new hires consumes the existing team's time and energy.
- **(The limits of the man-month**) A man-month is not an interchangeable unit — "just as nine women cannot make a baby in one month, adding people to a late project cannot simply be reversed either."
+ **(Communication overhead)** Software development is difficult to parallelize cleanly, and communication overhead between people grows roughly with the square of headcount.
+ **(Onboarding cost)** Onboarding and training new hires consumes the existing team's time and energy.
+ **(The limits of the man-month)** A man-month is not an interchangeable unit — "just as nine women cannot make a baby in one month, adding people to a late project cannot simply be reversed either."
 
 ---
 
@@ -59,7 +59,7 @@ flowchart TD
     style R2 fill:none,stroke:none
 ```
 
-**Communication Channel Explosion (number of channels for an n-person team = n(n-1)/2**)
+**Communication Channel Explosion (number of channels for an n-person team = n(n-1)/2)**
 
 | Team Size | Number of Channels | Growth Factor |
 |---|---|---|
@@ -110,7 +110,7 @@ flowchart LR
 | Option | Short-Term Effect | Long-Term Effect | Recommended Situation |
 |---|---|---|---|
 | **Add people** | Temporary productivity drop | Can recover after onboarding | Early/mid-project, with plenty of parallelizable work |
-| **Reduce scope (MVP**) | Immediate schedule reduction | Requires renegotiation over dropped features | Late-stage delay, when core features can be prioritized |
+| **Reduce scope (MVP)** | Immediate schedule reduction | Requires renegotiation over dropped features | Late-stage delay, when core features can be prioritized |
 | **Overtime** | Short-term productivity boost | Risk of burnout and quality decline | Limited use for breaking through a short-term deadline |
 | **Renegotiate schedule** | Requires stakeholder persuasion | Preserves quality and team continuity | When requirement changes/risk went unrecognized early |
 | **Accept technical debt** | Faster release | Higher long-term maintenance cost | When market timing matters more than quality |

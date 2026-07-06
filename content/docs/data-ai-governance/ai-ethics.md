@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: A governance system that embeds ethical principles such as **Reliability, Transparency, and Fairness** from the design stage onward, throughout the full lifecycle of AI development and operation, in order to protect human dignity and fundamental rights and secure social trust.
 
 **Characteristics**:
- **(Global regulatory response**) Tightening global regulation — the EU AI Act, OECD AI Principles, domestic AI ethics standards — is accelerating the **legal mandate** for AI ethics.
- **(Technology and governance in parallel**) An integrated approach that combines technical measures (XAI, bias detection) with governance structures (ethics committees, impact assessments).
- **(Responsible AI**) Organizations must move beyond simple compliance toward a **Responsible AI** culture.
+ **(Global regulatory response)** Tightening global regulation — the EU AI Act, OECD AI Principles, domestic AI ethics standards — is accelerating the **legal mandate** for AI ethics.
+ **(Technology and governance in parallel)** An integrated approach that combines technical measures (XAI, bias detection) with governance structures (ethics committees, impact assessments).
+ **(Responsible AI)** Organizations must move beyond simple compliance toward a **Responsible AI** culture.
 
 ---
 

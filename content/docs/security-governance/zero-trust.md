@@ -4,7 +4,7 @@ weight: 4
 ---
 
 # Zero Trust
-**Zero Trust Architecture (ZTA**)
+**Zero Trust Architecture (ZTA)**
 
 ## 1. Overview: Never Trust, Always Verify — Zero Trust
 
@@ -15,9 +15,9 @@ flowchart LR
 **Definition**: A security model built on the principle of "Never Trust, Always Verify," which applies least privilege and continuous authentication to every access request, regardless of whether it originates inside or outside the network.
 
 **Characteristics**:
- **(Dissolving the perimeter**) Overcomes the limits of perimeter security through the Never Trust, Always Verify principle, which does not even trust the internal network.
- **(Least privilege**) The Principle of Least Privilege (PoLP) grants only the minimum access needed to a resource, limiting the blast radius of a breach.
- **(Contextual authentication**) Dynamically analyzes user, device, location, and behavioral context to re-verify trust on every request.
+ **(Dissolving the perimeter)** Overcomes the limits of perimeter security through the Never Trust, Always Verify principle, which does not even trust the internal network.
+ **(Least privilege)** The Principle of Least Privilege (PoLP) grants only the minimum access needed to a resource, limiting the blast radius of a breach.
+ **(Contextual authentication)** Dynamically analyzes user, device, location, and behavioral context to re-verify trust on every request.
 
 ---
 

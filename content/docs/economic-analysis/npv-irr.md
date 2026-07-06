@@ -13,13 +13,13 @@ flowchart LR
     A["Simple sum-of-returns analysis"] -- "Transition to reflecting<br/>the time value of money" --> B["NPV / IRR analysis"]
 ```
 **Definition**:
-- **NPV (Net Present Value**): The present value of the cash inflows an investment generates, minus the present value of its cash outflows.
-- **IRR (Internal Rate of Return**): The discount rate that makes an investment project's NPV equal to zero.
+- **NPV (Net Present Value)**: The present value of the cash inflows an investment generates, minus the present value of its cash outflows.
+- **IRR (Internal Rate of Return)**: The discount rate that makes an investment project's NPV equal to zero.
 
 **Characteristics**:
- **(Time value of money**) Discounts future cash flows to present value to calculate the true economic value of a long-term IT investment.
- **(Complementary use**) Uses NPV (an absolute value) together with IRR (a rate of return) to verify investment feasibility from multiple angles.
- **(Decision criterion**) When NPV > 0 and IRR > the cost of capital, investment feasibility is established, giving management an objective basis for approval.
+ **(Time value of money)** Discounts future cash flows to present value to calculate the true economic value of a long-term IT investment.
+ **(Complementary use)** Uses NPV (an absolute value) together with IRR (a rate of return) to verify investment feasibility from multiple angles.
+ **(Decision criterion)** When NPV > 0 and IRR > the cost of capital, investment feasibility is established, giving management an objective basis for approval.
 
 ---
 

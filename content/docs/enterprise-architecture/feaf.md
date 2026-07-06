@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: An EA framework established by the US federal government to prevent duplicate IT investment across agencies and align business goals with IT. It standardizes architecture across government through **five reference models — Performance, Business, Service Component, Data, and Technology**.
 
 **Characteristics**:
- **(Sharing and reuse**) Optimizes federal IT investment by identifying shared services and reusable components.
- **(CPIC linkage**) Linked to the OMB (Office of Management and Budget)-led federal IT investment review (CPIC), serving as the basis for budget allocation.
- **(Public-sector specialization**) Unlike TOGAF or DoDAF, it is specialized for government and the public sector — centered on citizen service delivery and inter-agency cooperation.
+ **(Sharing and reuse)** Optimizes federal IT investment by identifying shared services and reusable components.
+ **(CPIC linkage)** Linked to the OMB (Office of Management and Budget)-led federal IT investment review (CPIC), serving as the basis for budget allocation.
+ **(Public-sector specialization)** Unlike TOGAF or DoDAF, it is specialized for government and the public sector — centered on citizen service delivery and inter-agency cooperation.
 
 ---
 
@@ -55,11 +55,11 @@ flowchart TD
 
 | Reference model | Core purpose | Key content | Application |
 |---|---|---|---|
-| **Performance RM (PRM**) | Establishes a performance-measurement framework for federal IT investment | Performance metrics, KPIs, outcome-linkage structure | Basis for linking outcomes during IT budget review |
-| **Business RM (BRM**) | Standardizes classification of government functions and services | Service areas, business function classification | Identify and consolidate duplicate functions across agencies |
-| **Service Component RM (SRM**) | Catalog of reusable IT service components | Common services, support services, access channels | Use shared services instead of building individually |
-| **Data RM (DRM**) | Standardizes the common federal data structure | Data description, context, and sharing framework | Standard for data exchange between agencies |
-| **Technical RM (TRM**) | Defines the federal standard technology stack and platforms | Standard technologies, interfaces, security specifications | Ensures interoperability and prevents vendor lock-in |
+| **Performance RM (PRM)** | Establishes a performance-measurement framework for federal IT investment | Performance metrics, KPIs, outcome-linkage structure | Basis for linking outcomes during IT budget review |
+| **Business RM (BRM)** | Standardizes classification of government functions and services | Service areas, business function classification | Identify and consolidate duplicate functions across agencies |
+| **Service Component RM (SRM)** | Catalog of reusable IT service components | Common services, support services, access channels | Use shared services instead of building individually |
+| **Data RM (DRM)** | Standardizes the common federal data structure | Data description, context, and sharing framework | Standard for data exchange between agencies |
+| **Technical RM (TRM)** | Defines the federal standard technology stack and platforms | Standard technologies, interfaces, security specifications | Ensures interoperability and prevents vendor lock-in |
 
 ---
 

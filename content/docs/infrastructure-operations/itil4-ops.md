@@ -16,9 +16,9 @@ flowchart LR
 **Definition**: The core practice area of ITIL 4 responsible for the day-to-day operation and management of IT services in order to continuously deliver an agreed level of value to customers.
 
 **Characteristics**:
-**(Practice-centered**) Shifts from ITIL v3's process-centric model to flexible, broader-scoped Practices.
-**(Proactive operations**) Moves beyond reactive incident response toward proactive operations driven by monitoring and analysis.
-**(Value co-creation**) Emphasizes a co-creation model in which the service provider and consumer jointly create value.
+**(Practice-centered)** Shifts from ITIL v3's process-centric model to flexible, broader-scoped Practices.
+**(Proactive operations)** Moves beyond reactive incident response toward proactive operations driven by monitoring and analysis.
+**(Value co-creation)** Emphasizes a co-creation model in which the service provider and consumer jointly create value.
 
 ---
 

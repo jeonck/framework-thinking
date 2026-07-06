@@ -17,12 +17,12 @@ flowchart LR
     style C fill:#E8F5E9,stroke:#388E3C,color:#000
 ```
 
-**Definition**: HL7 (Health Level 7) is the international standards body for healthcare information exchange. Its most recent standard, **FHIR (Fast Healthcare Interoperability Resources**), is a RESTful-API-based, resource-level standard for exchanging health data — a framework that enables secure, consistent sharing of patient information and clinical data between hospital information systems.
+**Definition**: HL7 (Health Level 7) is the international standards body for healthcare information exchange. Its most recent standard, **FHIR (Fast Healthcare Interoperability Resources)**, is a RESTful-API-based, resource-level standard for exchanging health data — a framework that enables secure, consistent sharing of patient information and clinical data between hospital information systems.
 
 **Characteristics**:
- **(RESTful API-based**) Exchanges health data in JSON/XML over standard web methods — far easier to implement than legacy HL7 v2/v3.
- **(Resource-centric**) Defines around 80 standard resources such as Patient, Observation, and MedicationRequest.
- **(Regulatory mandate**) FHIR support is **legally mandated** under US ONC (Office of the National Coordinator for Health IT) and CMS rules — Korea's health ministry is pursuing similar requirements.
+ **(RESTful API-based)** Exchanges health data in JSON/XML over standard web methods — far easier to implement than legacy HL7 v2/v3.
+ **(Resource-centric)** Defines around 80 standard resources such as Patient, Observation, and MedicationRequest.
+ **(Regulatory mandate)** FHIR support is **legally mandated** under US ONC (Office of the National Coordinator for Health IT) and CMS rules — Korea's health ministry is pursuing similar requirements.
 
 **Evolution of HL7 standard versions**
 

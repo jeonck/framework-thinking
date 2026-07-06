@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: A software security assurance framework developed by OWASP that organizes security activities across an organization's entire software development process into **5 business functions and 15 security practices**, measures the maturity of each practice on a 0-3 scale, and provides a roadmap for diagnosing current capability and reaching a target level.
 
 **Characteristics**:
- **(Methodology-agnostic**) Independent of the development methodology (Waterfall, Agile, DevOps) — applicable to any development environment.
- **(Selective adoption**) Practices can be **selectively adopted** to fit organizational size and industry — prioritize among the 15 and adopt them incrementally.
- **(Open-source framework**) An **open-source** framework that can be used complementarily with BSIMM and ISO/IEC 27034.
+ **(Methodology-agnostic)** Independent of the development methodology (Waterfall, Agile, DevOps) — applicable to any development environment.
+ **(Selective adoption)** Practices can be **selectively adopted** to fit organizational size and industry — prioritize among the 15 and adopt them incrementally.
+ **(Open-source framework)** An **open-source** framework that can be used complementarily with BSIMM and ISO/IEC 27034.
 
 ---
 

@@ -14,9 +14,9 @@ flowchart LR
 **Definition**: An EGIT (Enterprise Governance of IT) framework that aligns business objectives with IT management to build an enterprise's governance system for information and technology (I&T).
 
 **Characteristics**:  
- **(Tailored design**) Introduces Design Factors to support governance tailoring suited to organizational characteristics.  
- **(Performance management**) Applies a CMMI-based performance management model to quantitatively measure process maturity.  
- **(Flexible scalability**) Selects and combines 40 governance objectives in a modular way, applicable regardless of organizational scale.  
+ **(Tailored design)** Introduces Design Factors to support governance tailoring suited to organizational characteristics.  
+ **(Performance management)** Applies a CMMI-based performance management model to quantitatively measure process maturity.  
+ **(Flexible scalability)** Selects and combines 40 governance objectives in a modular way, applicable regardless of organizational scale.  
 
 ---
 

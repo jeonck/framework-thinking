@@ -15,8 +15,8 @@ flowchart LR
 **Definition**: A management system that tracks and manages IT assets across their entire lifecycle — from procurement to disposal — in order to reduce costs and optimize availability.
 
 **Characteristics**:
-**(Asset identification and tracking**) Ensures transparency through asset identification, tracking, and status management.
-**(Licensing and security**) Ensures license compliance and prevents security risk.
+**(Asset identification and tracking)** Ensures transparency through asset identification, tracking, and status management.
+**(Licensing and security)** Ensures license compliance and prevents security risk.
 
 ---
 

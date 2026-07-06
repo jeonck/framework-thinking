@@ -15,9 +15,9 @@ flowchart LR
 **Definition**: A regulatory act enacted by the European Union (EU) to strengthen the accountability of online platforms and intermediary service providers, protect users' rights in the online environment, and prevent the spread of illegal content and services.
 
 **Characteristics**:
-**(Tiered regulation**) Applies obligations differentially by service type and scale to ensure proportionality of regulation.
-**(Strict VLOP rules**) Imposes strict obligations — algorithmic transparency, independent audits, and more — on Very Large Online Platforms (VLOPs) and search engines (VLOSEs).
-**(User protection**) Substantively protects user rights through obligations such as explaining recommendation algorithms and promptly handling illegal content.
+**(Tiered regulation)** Applies obligations differentially by service type and scale to ensure proportionality of regulation.
+**(Strict VLOP rules)** Imposes strict obligations — algorithmic transparency, independent audits, and more — on Very Large Online Platforms (VLOPs) and search engines (VLOSEs).
+**(User protection)** Substantively protects user rights through obligations such as explaining recommendation algorithms and promptly handling illegal content.
 
 ---
 

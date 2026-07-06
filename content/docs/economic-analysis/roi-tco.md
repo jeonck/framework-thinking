@@ -17,9 +17,9 @@ flowchart LR
 - **TCO**: The sum of all direct and indirect costs an asset incurs from acquisition through disposal.
 
 **Characteristics**:
- **(TCO covers total cost**) Comprehensively calculates the full cost of ownership, beyond the initial purchase price, including operations, maintenance, and disposal.
- **(ROI measures investment return**) Proves the economic justification of an IT project numerically via the benefit-to-investment ratio (ROI).
- **(Combined analysis**) Analyzing TCO (minimizing cost) and ROI (maximizing value) together supports balanced investment decisions.
+ **(TCO covers total cost)** Comprehensively calculates the full cost of ownership, beyond the initial purchase price, including operations, maintenance, and disposal.
+ **(ROI measures investment return)** Proves the economic justification of an IT project numerically via the benefit-to-investment ratio (ROI).
+ **(Combined analysis)** Analyzing TCO (minimizing cost) and ROI (maximizing value) together supports balanced investment decisions.
 
 ---
 

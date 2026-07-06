@@ -17,12 +17,12 @@ flowchart LR
     style C fill:#E8F5E9,stroke:#388E3C,color:#000
 ```
 
-**Definition**: A strategic analysis framework from the **Resource-Based View (RBV**) that evaluates whether a company's resources and capabilities can be a source of competitive advantage using four criteria: Value, Rarity, Imitability, and Organization.
+**Definition**: A strategic analysis framework from the **Resource-Based View (RBV)** that evaluates whether a company's resources and capabilities can be a source of competitive advantage using four criteria: Value, Rarity, Imitability, and Organization.
 
 **Characteristics**:  
- **(Internal resource approach**) An internally focused approach that complements external environmental analysis such as Porter's Five Forces.  
- **(Staged classification of advantage**) Classifies competitive position in stages — competitive disadvantage → competitive parity → temporary advantage → sustainable advantage — based on whether the four criteria are met.  
- **(Evaluating intangible resources**) Effectively applicable to evaluating the strategic value of intangible resources such as IT systems, data, and human capability.  
+ **(Internal resource approach)** An internally focused approach that complements external environmental analysis such as Porter's Five Forces.  
+ **(Staged classification of advantage)** Classifies competitive position in stages — competitive disadvantage → competitive parity → temporary advantage → sustainable advantage — based on whether the four criteria are met.  
+ **(Evaluating intangible resources)** Effectively applicable to evaluating the strategic value of intangible resources such as IT systems, data, and human capability.  
 
 ---
 
@@ -91,7 +91,7 @@ flowchart TD
 | Yes | No | - | - | Competitive parity | Average |
 | Yes | Yes | No | - | Temporary competitive advantage | Above average (short-lived) |
 | Yes | Yes | Yes | No | Unused potential | Above average (latent) |
-| Yes | Yes | Yes | Yes | **Sustainable competitive advantage** | **Above average (sustained**) |
+| Yes | Yes | Yes | Yes | **Sustainable competitive advantage** | **Above average (sustained)** |
 
 ---
 

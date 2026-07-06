@@ -14,8 +14,8 @@ flowchart LR
 **Core**: A framework that integrates the analysis of a company's activities by value-creation stage to identify and optimize the sources of competitive advantage.
 
 **Characteristics**:  
- **(Primary and support activities**) Analyzes the sources of value creation by dividing company activities into five primary activities and four support activities.  
- **(Cost and differentiation strategy**) Provides a foundation for establishing cost-leadership and differentiation strategies.  
+ **(Primary and support activities)** Analyzes the sources of value creation by dividing company activities into five primary activities and four support activities.  
+ **(Cost and differentiation strategy)** Provides a foundation for establishing cost-leadership and differentiation strategies.  
 
 ---
 

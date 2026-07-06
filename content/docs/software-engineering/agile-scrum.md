@@ -16,9 +16,9 @@ flowchart LR
 - **Scrum**: The leading Agile framework for tackling complex projects by developing in small units called Sprints.
 
 **Characteristics**:
-**(Fast feedback**) Short sprint cycles (2–4 weeks) quickly incorporate customer feedback to adjust direction.
-**(Continuous delivery**) Delivers working software every sprint, continuously generating business value.
-**(Built-in quality**) Sprint reviews and retrospectives repeatedly improve both process and quality.
+**(Fast feedback)** Short sprint cycles (2–4 weeks) quickly incorporate customer feedback to adjust direction.
+**(Continuous delivery)** Delivers working software every sprint, continuously generating business value.
+**(Built-in quality)** Sprint reviews and retrospectives repeatedly improve both process and quality.
 
 ---
 

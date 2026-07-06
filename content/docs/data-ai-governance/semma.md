@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: A standard data mining process proposed by SAS Institute that cycles through five stages — **Sample, Explore, Modify, Model, and Assess** — on large datasets to develop and validate predictive models.
 
 **Characteristics**:
- **(Focused on technical procedure**) Centers on the **technical procedure** of data processing — the business-understanding stage is treated as a separate, preceding step.
- **(Repeatable structure**) Each stage can be repeated independently, maximizing analytical efficiency in **large-scale data environments**.
- **(Tight SAS integration**) Closely integrated with the SAS Enterprise Miner tool, and widely applied in practical analytics environments.
+ **(Focused on technical procedure)** Centers on the **technical procedure** of data processing — the business-understanding stage is treated as a separate, preceding step.
+ **(Repeatable structure)** Each stage can be repeated independently, maximizing analytical efficiency in **large-scale data environments**.
+ **(Tight SAS integration)** Closely integrated with the SAS Enterprise Miner tool, and widely applied in practical analytics environments.
 
 ---
 

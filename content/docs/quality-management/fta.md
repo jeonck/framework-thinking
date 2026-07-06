@@ -15,9 +15,9 @@ flowchart LR
 **Definition**: A deductive methodology that calculates the probability of a specific failure (a Top Event) in a system or component by connecting all potential causes that could trigger that failure using logic gates (AND, OR).
 
 **Characteristics**:
-**(Deductive analysis**) A systematic, top-down approach that starts from the Top Event and traces causes downward.
-**(AND/OR logic**) Models combinations of causes using logic gates (AND/OR) to quantitatively calculate failure probability.
-**(Risk mitigation**) Used to proactively identify potential risk factors in complex systems and establish preemptive mitigation measures.
+**(Deductive analysis)** A systematic, top-down approach that starts from the Top Event and traces causes downward.
+**(AND/OR logic)** Models combinations of causes using logic gates (AND/OR) to quantitatively calculate failure probability.
+**(Risk mitigation)** Used to proactively identify potential risk factors in complex systems and establish preemptive mitigation measures.
 
 ---
 
@@ -42,7 +42,7 @@ flowchart TD
 *   **Top Event**: The undesirable event of the system being analyzed (e.g., control system failure, data breach).
 *   **Basic Event**: A basic failure cause that cannot be decomposed further (e.g., component failure, human error).
 *   **Intermediate Event**: A compound failure resulting from a combination of multiple basic events or intermediate events.
-*   **Gates (logic operators**):
+*   **Gates (logic operators)**:
     *   **AND Gate**: Produces an output only when all input conditions are satisfied (e.g., a system fails only if two components fail simultaneously).
     *   **OR Gate**: Produces an output if any one of the input conditions is satisfied (e.g., a system fails if any one of several causes occurs).
 *   **Fault Tree**: The tree structure that descends from the Top Event to the basic events.

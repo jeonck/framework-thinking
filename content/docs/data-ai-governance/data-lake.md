@@ -19,9 +19,9 @@ flowchart LR
 **Definition**: A scalable data platform architecture that centrally loads structured (DB/DW), semi-structured (JSON/XML/logs), and unstructured (image/video/text) data **in raw format** into large-scale distributed storage, then processes and analyzes it for specific purposes as needed.
 
 **Characteristics**:
- **(Schema-on-Read**) No schema is defined at ingestion time; structure is applied at read time (in contrast to a DW's Schema-on-Write).
- **(Horizontally scalable**) A horizontally scalable structure built on low-cost object storage such as S3, HDFS, and Azure ADLS.
- **(Risk of a "data swamp**") Without proper management, the absence of data quality and governance can turn it into a **data swamp**.
+ **(Schema-on-Read)** No schema is defined at ingestion time; structure is applied at read time (in contrast to a DW's Schema-on-Write).
+ **(Horizontally scalable)** A horizontally scalable structure built on low-cost object storage such as S3, HDFS, and Azure ADLS.
+ **(Risk of a "data swamp")** Without proper management, the absence of data quality and governance can turn it into a **data swamp**.
 
 ---
 
@@ -78,9 +78,9 @@ flowchart TD
 
 | Zone | Data State | Retention Policy |
 |---|---|---|
-| **Raw Zone (Landing**) | Raw data kept unmodified | Long-term retention, audit baseline |
-| **Curated Zone (Silver**) | Cleansed, standardized, partitioned | Loaded after quality validation |
-| **Analytics Zone (Gold**) | Business-logic aggregation and feature generation complete | Reserved for BI/ML consumption |
+| **Raw Zone (Landing)** | Raw data kept unmodified | Long-term retention, audit baseline |
+| **Curated Zone (Silver)** | Cleansed, standardized, partitioned | Loaded after quality validation |
+| **Analytics Zone (Gold)** | Business-logic aggregation and feature generation complete | Reserved for BI/ML consumption |
 
 ---
 

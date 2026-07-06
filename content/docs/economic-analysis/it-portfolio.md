@@ -15,9 +15,9 @@ flowchart LR
 **Definition**: A technique that analyzes IT investment from the perspective of an integrated set of assets (a portfolio) rather than individual projects, allocating resources to minimize risk and maximize business value.
 
 **Characteristics**:
- **(Portfolio theory**) Applies financial portfolio theory to IT, optimizing investment from a holistic view rather than a project-by-project one.
- **(Risk-return balance**) Uses the portfolio to balance high-risk innovation investments against stable operational investments.
- **(Strategic alignment**) Continuously verifies alignment between business strategy and IT investment, supporting decisions centered on strategic contribution.
+ **(Portfolio theory)** Applies financial portfolio theory to IT, optimizing investment from a holistic view rather than a project-by-project one.
+ **(Risk-return balance)** Uses the portfolio to balance high-risk innovation investments against stable operational investments.
+ **(Strategic alignment)** Continuously verifies alignment between business strategy and IT investment, supporting decisions centered on strategic contribution.
 
 ---
 

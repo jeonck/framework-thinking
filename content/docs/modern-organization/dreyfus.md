@@ -20,9 +20,9 @@ flowchart LR
 **Definition**: A theory of skill acquisition developed by brothers Stuart Dreyfus and Hubert Dreyfus, describing how an individual's cognitive approach shifts from rule-dependent thinking to intuitive expert judgment as they pass through five stages when acquiring a skill: **Novice → Advanced Beginner → Competent → Proficient → Expert**.
 
 **Characteristics**:
- **(Qualitative change**) Each stage is distinguished by a qualitative change in **how rules are used, how situations are perceived, and how decisions are made**.
- **(Intuitive, instant judgment**) Experts don't explicitly follow rules; they perceive a situation holistically and judge intuitively and instantly.
- **(Applied to talent development**) Used in software engineering, instructional design, talent development, and team composition to allocate roles and design tailored support.
+ **(Qualitative change)** Each stage is distinguished by a qualitative change in **how rules are used, how situations are perceived, and how decisions are made**.
+ **(Intuitive, instant judgment)** Experts don't explicitly follow rules; they perceive a situation holistically and judge intuitively and instantly.
+ **(Applied to talent development)** Used in software engineering, instructional design, talent development, and team composition to allocate roles and design tailored support.
 
 ---
 
