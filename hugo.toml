@@ -1,0 +1,71 @@
+baseURL = "https://jeonck.github.io/framework-thinking/"
+title = "Framework Thinking"
+theme = "hextra"
+defaultContentLanguage = "en"
+enableRobotsTXT = true
+enableGitInfo = false
+hasCJKLanguage = false
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[outputs]
+  home = ["html"]
+  page = ["html"]
+  section = ["html", "rss"]
+
+[params]
+  description = "Structured IT knowledge system for IT professionals — governance, architecture, engineering, security, and more."
+  displayUpdatedDate = false
+
+  [params.navbar]
+    displayTitle = true
+    displayLogo = false
+    width = "full"
+
+  [params.page]
+    width = "normal"
+
+  [params.theme]
+    default = "system"
+    displayToggle = true
+
+  [params.footer]
+    enable = true
+    displayCopyright = true
+    displayPoweredBy = false
+    width = "normal"
+
+  [params.search]
+    enable = true
+    type = "flexsearch"
+    [params.search.flexsearch]
+      index = "content"
+      tokenize = "forward"
+
+  [params.toc]
+    displayTags = true
+
+  [params.highlight.copy]
+    enable = true
+    display = "hover"
+
+[[menu.main]]
+  name = "Search"
+  weight = 0
+  [menu.main.params]
+    type = "search"
+
+[[menu.main]]
+  name = "Docs"
+  pageRef = "/docs"
+  weight = 1
+
+[[menu.main]]
+  name = "GitHub"
+  url = "https://github.com/jeonck/framework-thinking"
+  weight = 99
+  [menu.main.params]
+    icon = "github"
