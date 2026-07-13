@@ -1,4 +1,4 @@
-baseURL = "https://fw-thinking.metcog.co.kr/"
+baseURL = "https://fw-thinking.metacog.co.kr/"
 title = "Framework Thinking"
 theme = "hextra"
 defaultContentLanguage = "en"
