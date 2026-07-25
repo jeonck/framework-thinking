@@ -1,0 +1,10 @@
+/* Mermaid diagram edge-label background: default theme ships a gray box behind
+   the connector text; switch it to white to match the light page background. */
+:root:not(.dark) .mermaid .edgeLabel,
+:root:not(.dark) .mermaid .edgeLabel p,
+:root:not(.dark) .mermaid .edgeLabel rect,
+:root:not(.dark) .mermaid .labelBkg {
+  background-color: #ffffff !important;
+  fill: #ffffff !important;
+  opacity: 1 !important;
+}
