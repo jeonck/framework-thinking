@@ -8,3 +8,12 @@
   fill: #ffffff !important;
   opacity: 1 !important;
 }
+
+/* Desktop sidebar hide/show toggle. Scoped to md+ so it never fights with the
+   theme's own mobile hamburger menu, which controls the sidebar below that
+   breakpoint via a transform on the same element. */
+@media (min-width: 768px) {
+  html.hextra-sidebar-hidden .hextra-sidebar-container {
+    display: none !important;
+  }
+}
