@@ -3,8 +3,6 @@ title: "Modern Organization & Ways of Working: Overview"
 weight: 0
 ---
 
-# Modern Organization & Ways of Working
-
 Organizations in the digital era are transforming how they operate around **agility** and **collaboration**.
 
 ## Core Frameworks

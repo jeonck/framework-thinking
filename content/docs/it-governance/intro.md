@@ -3,8 +3,6 @@ title: IT Governance & Strategic Management Overview
 weight: 0
 ---
 
-# IT Governance & Strategic Management
-
 IT governance is the **decision-making system and accountability structure** an organization uses to achieve strategic objectives and manage risk through IT.
 
 ## Core Frameworks

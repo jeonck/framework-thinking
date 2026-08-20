@@ -3,8 +3,6 @@ title: Enterprise Architecture Overview
 weight: 0
 ---
 
-# Enterprise Architecture (EA) and Design
-
 EA is a design methodology that systematically manages the **alignment** between an organization's business goals and its IT systems.
 
 ## Core Frameworks

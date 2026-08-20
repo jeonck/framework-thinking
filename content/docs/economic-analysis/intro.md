@@ -3,8 +3,6 @@ title: Economic Analysis & Business Decision-Making Overview
 weight: 0
 ---
 
-# Economic Analysis & Business Decision-Making
-
 Justifying IT investment requires both **quantitative economic analysis** and **strategic value assessment**.
 
 ## Core Frameworks

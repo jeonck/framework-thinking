@@ -3,8 +3,6 @@ title: Data Management and AI Governance Overview
 weight: 0
 ---
 
-# Data Management and AI Governance
-
 Data is the **core asset** of modern digital transformation, and in the AI era, data quality and governance are the source of competitive advantage.
 
 ## Key Frameworks

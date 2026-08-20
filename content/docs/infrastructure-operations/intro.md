@@ -3,8 +3,6 @@ title: Infrastructure, Operations, and Emerging Technology Overview
 weight: 0
 ---
 
-# Infrastructure, Operations, and Emerging Technology
-
 As modern IT infrastructure shifts toward cloud-native architectures, **resilience** and **automation** have become core values.
 
 ## Key Frameworks

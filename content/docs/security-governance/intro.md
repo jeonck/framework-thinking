@@ -3,8 +3,6 @@ title: Information Security & Security Governance Overview
 weight: 0
 ---
 
-# Information Security & Security Governance
-
 Information security is managed systematically around the **CIA triad**: Confidentiality, Integrity, and Availability.
 
 ## Core Frameworks

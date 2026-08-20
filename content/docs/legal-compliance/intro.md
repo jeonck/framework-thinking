@@ -3,8 +3,6 @@ title: Legal & Compliance Overview
 weight: 0
 ---
 
-# Legal & Compliance
-
 In the digital environment, organizations must fulfill a wide range of legal obligations — **personal data protection, copyright, and electronic finance**, among others.
 
 ## Key legal frameworks

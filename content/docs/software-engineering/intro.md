@@ -3,8 +3,6 @@ title: Overview of Software Engineering and Development Methodologies
 weight: 0
 ---
 
-# Software Engineering and Development Methodologies
-
 Software engineering is an engineering approach to developing, operating, and maintaining software through **systematic and disciplined methods**.
 
 ## Core Frameworks

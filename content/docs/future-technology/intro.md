@@ -3,8 +3,6 @@ title: Future Technology Overview
 weight: 0
 ---
 
-# Future Technology & Domain Specialization
-
 IT professionals play the role of anticipating the **impact of emerging technologies** and building organizational capacity to respond to the future.
 
 ## Key Technology Areas

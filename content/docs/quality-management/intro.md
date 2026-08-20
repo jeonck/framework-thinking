@@ -3,8 +3,6 @@ title: Quality Management & Reliability Overview
 weight: 0
 ---
 
-# Quality Management & Reliability
-
 Software quality is measured through multi-dimensional attributes such as **functional suitability, performance efficiency, and security**.
 
 ## Core Frameworks
