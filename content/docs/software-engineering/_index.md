@@ -5,7 +5,7 @@ weight: 4
 
 Software engineering is an engineering approach to developing, operating, and maintaining software through **systematic and disciplined methods**.
 
-This section covers 14 topics.
+This section covers 15 topics.
 
 {{< cards >}}
   {{< card link="intro" title="Overview" subtitle="Introduction to this section and its core frameworks." icon="book-open" >}}
@@ -22,4 +22,5 @@ This section covers 14 topics.
   {{< card link="design-patterns" title="Design Patterns (GoF)" subtitle="A body of design knowledge consisting of 23 software design patterns cataloged by Erich Gamma and three co-authors (the 'Gang of Four'), classifying proven solutions..." icon="document-text" >}}
   {{< card link="clean-arch" title="Clean Architecture" subtitle="An architecture proposed by Robert C. Martin whose core principle is the Dependency Rule — 'source code dependencies must point only inward, toward policy' — a..." icon="document-text" >}}
   {{< card link="microservices" title="Microservices (MSA)" subtitle="A software architecture style that decomposes a single large application into small, independently deployable service units that interact with one another through APIs." icon="document-text" >}}
+  {{< card link="yagni" title="YAGNI" subtitle="An Extreme Programming (XP) principle, coined by Ron Jeffries, stating that a developer should not add functionality until an actual, concrete requirement demands it." icon="document-text" >}}
 {{< /cards >}}
