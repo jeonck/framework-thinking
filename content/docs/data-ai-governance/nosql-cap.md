@@ -3,7 +3,6 @@ title: NoSQL / CAP Theorem
 weight: 8
 ---
 
-# NoSQL (CAP Theorem)
 **Non-Relational Database & CAP Theorem**
 
 ## 1. Overview of NoSQL and the CAP Theorem — A Theory Defining the Trade-off Among Three Properties of Distributed Systems

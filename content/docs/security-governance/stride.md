@@ -3,7 +3,6 @@ title: STRIDE
 weight: 6
 ---
 
-# STRIDE
 **A Security Threat Modeling Framework**
 
 ## 1. Overview: A Threat Modeling Technique That Embeds Security by Identifying 6 Threat Categories at Design Time, STRIDE

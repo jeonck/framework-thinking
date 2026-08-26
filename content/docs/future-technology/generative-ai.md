@@ -3,7 +3,6 @@ title: Generative AI
 weight: 1
 ---
 
-# Generative AI
 **Generative Artificial Intelligence & LLM**
 
 ## 1. Overview of Generative AI, an Artificial Intelligence That Creates and Communicates

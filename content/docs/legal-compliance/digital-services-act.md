@@ -3,7 +3,6 @@ title: DSA (Digital Services Act)
 weight: 8
 ---
 
-# DSA (Digital Services Act)
 **Strengthening Accountability for Digital Services**
 
 ## 1. Overview: The DSA, strengthening accountability for online services and protecting users

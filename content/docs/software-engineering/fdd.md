@@ -3,7 +3,6 @@ title: FDD (Feature-Driven Development)
 weight: 4
 ---
 
-# FDD
 **Feature-Driven Development**
 
 ## 1. Overview of FDD, an Agile Methodology for Large-Scale Projects Built Around Iterative Development by Feature List

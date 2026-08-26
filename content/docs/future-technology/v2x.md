@@ -3,7 +3,6 @@ title: V2X
 weight: 8
 ---
 
-# V2X
 **Vehicle-to-Everything — the Communication Framework for Autonomous Driving**
 
 ## 1. Overview of V2X, a Communication Framework That Connects Vehicles, Infrastructure, and Pedestrians in Real Time

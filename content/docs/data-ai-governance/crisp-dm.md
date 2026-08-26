@@ -3,7 +3,6 @@ title: CRISP-DM
 weight: 10
 ---
 
-# CRISP-DM
 **Cross-Industry Standard Process for Data Mining**
 
 ## 1. Overview: An International Standard Process for Data Analysis to Solve Business Problems

@@ -3,7 +3,6 @@ title: Cloud Adoption Framework
 weight: 3
 ---
 
-# Cloud Adoption Framework
 **Cloud Adoption & Migration Strategies**
 
 ## 1. Overview of Cloud Adoption and Migration: A Foundation for Digital Transformation

@@ -3,7 +3,6 @@ title: 4+1 View Model
 weight: 7
 ---
 
-# 4+1 View Model
 **Philippe Kruchten's multi-perspective model for software architecture**
 
 ## 1. Overview: A model that separates architectural concerns per stakeholder across 5 views

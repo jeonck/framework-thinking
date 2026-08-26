@@ -3,7 +3,6 @@ title: Tuckman Stages
 weight: 1
 ---
 
-# Tuckman Stages
 **Team Development Stages — Forming · Storming · Norming · Performing · Adjourning**
 
 ## 1. Overview: A Model for Optimizing the Timing of Leadership Intervention Across 4+1 Stages of Team Development

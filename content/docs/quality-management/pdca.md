@@ -3,7 +3,6 @@ title: PDCA
 weight: 2
 ---
 
-# PDCA
 **Plan-Do-Check-Act — The Universal Cycle of Continuous Improvement**
 
 ## 1. Overview of PDCA: A Methodology That Achieves Continuous Improvement Through a 4-Stage Cycle

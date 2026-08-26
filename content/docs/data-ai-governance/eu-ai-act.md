@@ -3,7 +3,6 @@ title: EU AI Act
 weight: 18
 ---
 
-# EU AI Act
 **EU Artificial Intelligence Act**
 
 ## 1. Overview of the EU AI Act — the World's First Comprehensive AI Regulation

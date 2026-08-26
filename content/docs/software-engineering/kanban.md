@@ -3,7 +3,6 @@ title: Kanban
 weight: 2
 ---
 
-# Kanban
 **Visualizing Workflow and Flow-Based Work Management**
 
 ## 1. Overview of Kanban, a Methodology That Realizes Continuous Value Delivery Through Flow Visualization and WIP Limits

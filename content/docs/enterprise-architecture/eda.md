@@ -3,7 +3,6 @@ title: EDA (Event-Driven Architecture)
 weight: 12
 ---
 
-# EDA
 **Event-Driven Architecture**
 
 ## 1. Overview: EDA, an architecture that breaks synchronous dependencies between services and loosely couples them via events

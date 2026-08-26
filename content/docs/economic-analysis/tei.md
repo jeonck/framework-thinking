@@ -3,7 +3,6 @@ title: TEI (Total Economic Impact)
 weight: 6
 ---
 
-# TEI
 **Total Economic Impact**
 
 ## 1. Overview: A Methodology for Measuring IT Investment Value by Integrating Benefits, Flexibility, and Risk, TEI

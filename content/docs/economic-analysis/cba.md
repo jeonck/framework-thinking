@@ -3,7 +3,6 @@ title: Cost-Benefit Analysis (CBA)
 weight: 4
 ---
 
-# Cost-Benefit Analysis (CBA)
 **Feasibility assessment for public-sector IT projects**
 
 ## 1. Overview: An Analytical Framework That Validates Public IT Investment Feasibility via the Present Value of Costs and Benefits

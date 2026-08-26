@@ -3,7 +3,6 @@ title: Zero Trust
 weight: 4
 ---
 
-# Zero Trust
 **Zero Trust Architecture (ZTA)**
 
 ## 1. Overview: Never Trust, Always Verify — Zero Trust

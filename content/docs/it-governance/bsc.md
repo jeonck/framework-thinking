@@ -3,7 +3,6 @@ title: BSC (Balanced Scorecard)
 weight: 6
 ---
 
-# BSC (Balanced Scorecard)
 **Balanced Scorecard / IT-BSC**
 
 ## 1. Overview of BSC, a Multi-Dimensional Performance Management Framework

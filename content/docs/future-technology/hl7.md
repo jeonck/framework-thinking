@@ -3,7 +3,6 @@ title: HL7 / FHIR
 weight: 9
 ---
 
-# HL7 / FHIR
 **Health Level 7 & Fast Healthcare Interoperability Resources**
 
 ## 1. Overview of HL7/FHIR, the Healthcare Interoperability Standard for Securely Exchanging Clinical Data Between Medical Systems

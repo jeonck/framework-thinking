@@ -3,7 +3,6 @@ title: "SAFe (Scaled Agile Framework)"
 weight: 7
 ---
 
-# SAFe (Scaled Agile Framework)
 
 ## 1. Overview: The Agile Standard for Large Organizations
 

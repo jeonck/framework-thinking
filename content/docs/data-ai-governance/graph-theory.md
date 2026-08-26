@@ -3,7 +3,6 @@ title: Graph Theory Framework
 weight: 12
 ---
 
-# Graph Theory Framework
 **Graph Theory — A Relationship-Centered Data Analysis Framework**
 
 ## 1. Overview of Graph Theory — A Mathematical Framework for Analyzing Structural Relationship Patterns Through Node/Edge Modeling

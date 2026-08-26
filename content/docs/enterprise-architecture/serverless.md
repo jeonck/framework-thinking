@@ -3,7 +3,6 @@ title: Serverless Architecture
 weight: 13
 ---
 
-# Serverless Architecture
 **A cloud-native pattern that lets developers focus purely on code, without managing infrastructure**
 
 ## 1. Overview: Serverless, an architecture that runs business logic as events and functions with no servers to manage

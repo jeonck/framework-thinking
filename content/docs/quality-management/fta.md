@@ -3,7 +3,6 @@ title: FTA (Fault Tree Analysis)
 weight: 9
 ---
 
-# FTA (Fault Tree Analysis)
 **Fault Tree Analysis**
 
 ## 1. Overview of FTA: Finding the Root Cause of a System Failure

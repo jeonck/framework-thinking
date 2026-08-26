@@ -3,7 +3,6 @@ title: VRIO Analysis
 weight: 5
 ---
 
-# VRIO Analysis
 **VRIO Framework**
 
 ## 1. Overview of VRIO Analysis, a Competitive Advantage Diagnostic Tool for Determining the Strategic Value of Internal Resources

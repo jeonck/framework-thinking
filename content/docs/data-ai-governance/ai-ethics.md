@@ -3,7 +3,6 @@ title: AI Ethics
 weight: 17
 ---
 
-# AI Ethics
 **Trustworthy AI Framework**
 
 ## 1. Overview: An Ethical Principle System for Human-Centered, Trustworthy AI

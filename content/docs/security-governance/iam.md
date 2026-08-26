@@ -3,7 +3,6 @@ title: IAM (Identity & Access Management)
 weight: 5
 ---
 
-# IAM
 **Identity and Access Management**
 
 ## 1. Overview: An Identity Management System That Controls Access by Consistently Managing Users, Resources, and Permissions

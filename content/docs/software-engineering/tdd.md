@@ -3,7 +3,6 @@ title: TDD / BDD
 weight: 5
 ---
 
-# TDD / BDD
 **Test-Driven Development & Behavior-Driven Development**
 
 ## 1. Overview of TDD/BDD, Development Methodologies That Drive Design by Writing Tests First and Build In Quality

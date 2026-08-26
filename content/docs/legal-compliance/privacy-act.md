@@ -3,7 +3,6 @@ title: Personal Information Protection Act
 weight: 1
 ---
 
-# Personal Information Protection Act
 **Personal Information Protection Act (PIPA)**
 
 ## 1. Overview: The Personal Information Protection Act, South Korea's general law on personal data protection

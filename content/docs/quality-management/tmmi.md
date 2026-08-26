@@ -3,7 +3,6 @@ title: TMMi
 weight: 12
 ---
 
-# TMMi
 **Test Maturity Model Integration**
 
 ## 1. Overview of TMMi: A Quality Framework That Diagnoses and Improves Test Process Maturity Across 5 Levels

@@ -3,7 +3,6 @@ title: Design Patterns (GoF)
 weight: 11
 ---
 
-# Design Patterns (GoF)
 **Gang of Four Software Design Patterns**
 
 ## 1. Overview of GoF Design Patterns: A System of Proven, Reusable Solutions to Recurring Design Problems

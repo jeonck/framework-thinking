@@ -3,7 +3,6 @@ title: Infrastructure as Code (IaC)
 weight: 4
 ---
 
-# Infrastructure as Code (IaC)
 **Managing Infrastructure Through Code**
 
 ## 1. Overview of IaC: A System That Achieves Automation, Consistency, and Version Control by Defining Infrastructure Configuration as Code

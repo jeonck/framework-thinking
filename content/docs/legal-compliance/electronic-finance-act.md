@@ -3,7 +3,6 @@ title: Electronic Financial Transactions Act
 weight: 2
 ---
 
-# Electronic Financial Transactions Act
 **Electronic Financial Transactions Act**
 
 ## 1. Overview: The Electronic Financial Transactions Act, securing safety and trust in digital finance

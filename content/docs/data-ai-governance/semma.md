@@ -3,7 +3,6 @@ title: SEMMA
 weight: 11
 ---
 
-# SEMMA
 **Sample · Explore · Modify · Model · Assess**
 
 ## 1. Overview of SEMMA — SAS's Standard Data Mining Process, From Sampling Large Datasets to Model Assessment

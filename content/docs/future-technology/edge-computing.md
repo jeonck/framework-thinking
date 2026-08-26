@@ -3,7 +3,6 @@ title: Edge Computing
 weight: 3
 ---
 
-# Edge Computing
 **Edge Computing & MEC**
 
 ## 1. Overview of Edge Computing, Moving Data Processing to the Front Line

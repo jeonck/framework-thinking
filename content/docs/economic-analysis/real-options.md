@@ -3,7 +3,6 @@ title: Real Options Analysis
 weight: 8
 ---
 
-# Real Options Analysis
 **An investment evaluation method that reflects the value of managerial flexibility under uncertainty**
 
 ## 1. Overview: An Uncertainty-Aware Investment Evaluation Method That Quantifies Managerial Flexibility as a Financial Option, Real Options Analysis

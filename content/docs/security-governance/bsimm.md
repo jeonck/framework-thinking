@@ -3,7 +3,6 @@ title: BSIMM
 weight: 11
 ---
 
-# BSIMM
 **Building Security In Maturity Model — a software security maturity measurement model**
 
 ## 1. Overview: A Data-Driven Security Maturity Model That Measures and Benchmarks Real Corporate Security Activities

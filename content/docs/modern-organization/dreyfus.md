@@ -3,7 +3,6 @@ title: Dreyfus Model
 weight: 4
 ---
 
-# Dreyfus Model
 **The Dreyfus Model of Skill Acquisition — Cognitive Change from Novice to Expert**
 
 ## 1. Overview: A Growth Model Defining a 5-Stage Path of Skill Acquisition from Novice to Expert

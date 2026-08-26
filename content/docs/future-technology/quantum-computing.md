@@ -3,7 +3,6 @@ title: Quantum Computing
 weight: 4
 ---
 
-# Quantum Computing
 **Quantum Computing & Information**
 
 ## 1. Overview of Quantum Computing, a Fundamental Innovation in the Computing Paradigm

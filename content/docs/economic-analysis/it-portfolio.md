@@ -3,7 +3,6 @@ title: IT Portfolio Management
 weight: 7
 ---
 
-# IT Portfolio Management
 **Strategic IT Portfolio Management**
 
 ## 1. Overview: Optimally Allocating IT Assets, IT Portfolio Management

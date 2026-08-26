@@ -3,7 +3,6 @@ title: PCI-DSS
 weight: 5
 ---
 
-# PCI-DSS
 **Payment Card Industry Data Security Standard**
 
 ## 1. Overview: PCI-DSS, the international security standard every company handling card payment data must comply with

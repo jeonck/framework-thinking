@@ -3,7 +3,6 @@ title: ITIL 4 Operations
 weight: 1
 ---
 
-# ITIL 4 Operations
 **ITIL 4 Service Operations and Practices**
 
 ## 1. Overview of ITIL 4 Operational Practices: The Core of Reliable Service Delivery

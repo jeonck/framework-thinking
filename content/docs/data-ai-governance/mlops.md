@@ -3,7 +3,6 @@ title: MLOps
 weight: 15
 ---
 
-# MLOps
 **Machine Learning Operations**
 
 ## 1. Overview of MLOps — Optimizing Lifecycle Management for AI Models

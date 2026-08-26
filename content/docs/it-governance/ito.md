@@ -3,7 +3,6 @@ title: IT Outsourcing (ITO)
 weight: 20
 ---
 
-# IT Outsourcing (ITO)
 **IT Outsourcing**
 
 ## 1. Overview of IT Outsourcing (ITO), a Strategy for Focusing on Core Competencies by Delegating IT Work Externally

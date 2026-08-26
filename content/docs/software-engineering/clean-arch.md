@@ -3,7 +3,6 @@ title: Clean Architecture
 weight: 12
 ---
 
-# Clean Architecture
 **Robert C. Martin's (Uncle Bob) Clean Architecture**
 
 ## 1. Overview of Clean Architecture: A Dependency-Management Architecture That Protects Business Rules from External Technology Change

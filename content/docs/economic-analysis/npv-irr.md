@@ -3,7 +3,6 @@ title: NPV / IRR
 weight: 3
 ---
 
-# NPV / IRR
 **Net Present Value & Internal Rate of Return**
 
 ## 1. Overview: Investment Analysis That Accounts for the Time Value of Money, NPV and IRR

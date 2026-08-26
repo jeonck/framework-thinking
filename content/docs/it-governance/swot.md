@@ -3,7 +3,6 @@ title: SWOT Analysis
 weight: 2
 ---
 
-# SWOT Analysis
 
 ## 1. Overview of SWOT Analysis, a Diagnostic Tool that Derives Optimal Strategic Alternatives by Cross-Analyzing Four Internal and External Factors
 

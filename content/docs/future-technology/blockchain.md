@@ -3,7 +3,6 @@ title: Blockchain
 weight: 5
 ---
 
-# Blockchain
 **Distributed Ledger Technology (DLT)**
 
 ## 1. Overview of Blockchain, the Technology of Trust

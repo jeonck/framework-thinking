@@ -3,7 +3,6 @@ title: ITA (Information Technology Architecture)
 weight: 4
 ---
 
-# ITA
 **Information Technology Architecture**
 
 ## 1. Overview: ITA, Korea's public-sector EA framework that structures informatization into four architecture domains

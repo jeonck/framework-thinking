@@ -3,7 +3,6 @@ title: MVC Pattern
 weight: 9
 ---
 
-# MVC Pattern
 **Model-View-Controller — separating UI concerns from business logic**
 
 ## 1. Overview: MVC, a pattern that splits UI, logic, and data into three roles for independent development

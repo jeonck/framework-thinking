@@ -3,7 +3,6 @@ title: 7S Model
 weight: 12
 ---
 
-# 7S Model (McKinsey)
 
 ## 1. 7S Model: Creating Synergy through Organizational Diagnosis and Alignment
 

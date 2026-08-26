@@ -3,7 +3,6 @@ title: "OKR (Objectives and Key Results)"
 weight: 6
 ---
 
-# OKR (Objectives and Key Results)
 
 ## 1. Overview: Driving Performance Through Ambitious Goal-Setting
 

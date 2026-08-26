@@ -3,7 +3,6 @@ title: SOA (Service-Oriented Architecture)
 weight: 11
 ---
 
-# SOA
 **Service-Oriented Architecture**
 
 ## 1. Overview: SOA, an enterprise architecture that separates business functions into reusable, standardized services

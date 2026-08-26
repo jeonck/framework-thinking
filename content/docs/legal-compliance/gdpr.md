@@ -3,7 +3,6 @@ title: GDPR
 weight: 3
 ---
 
-# GDPR
 **General Data Protection Regulation**
 
 ## 1. Overview: GDPR, the European Union's strong personal-data-protection standard

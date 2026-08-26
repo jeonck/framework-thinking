@@ -3,7 +3,6 @@ title: OWASP Top 10
 weight: 9
 ---
 
-# OWASP Top 10
 **Open Web Application Security Project — the top 10 web application security risks**
 
 ## 1. Overview: The Global Standard Defining the Top 10 Web Application Security Vulnerabilities, OWASP Top 10

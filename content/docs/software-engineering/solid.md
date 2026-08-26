@@ -3,7 +3,6 @@ title: SOLID Principle
 weight: 10
 ---
 
-# SOLID Principle
 **The Five Principles of Object-Oriented Design**
 
 ## 1. Overview of SOLID, the Five Core Principles of Object-Oriented Design for Software Resilient to Change

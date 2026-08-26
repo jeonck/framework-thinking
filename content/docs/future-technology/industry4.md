@@ -3,7 +3,6 @@ title: Industry 4.0
 weight: 2
 ---
 
-# Industry 4.0
 **The Fourth Industrial Revolution — a Smart Manufacturing Paradigm Built on Cyber-Physical Systems**
 
 ## 1. Overview of Industry 4.0, the Fourth Industrial Revolution That Realizes Autonomous, Intelligent Manufacturing Through the Fusion of the Digital and Physical Worlds

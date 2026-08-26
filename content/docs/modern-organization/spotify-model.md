@@ -3,7 +3,6 @@ title: Spotify Model
 weight: 8
 ---
 
-# Spotify Model
 **Spotify's Engineering Culture & Organization**
 
 ## 1. Overview: Balancing Autonomy and Alignment

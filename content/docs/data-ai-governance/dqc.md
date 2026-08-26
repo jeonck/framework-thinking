@@ -3,7 +3,6 @@ title: Data Quality Management (DQC)
 weight: 9
 ---
 
-# Data Quality Management (DQC)
 **Data Quality Management**
 
 ## 1. Overview of DQC — A Quality Diagnosis and Improvement System for Continuously Securing Trustworthy Data

@@ -3,7 +3,6 @@ title: ITIL 4
 weight: 9
 ---
 
-# ITIL 4
 **Information Technology Infrastructure Library 4**
 
 ## 1. Overview of ITIL 4, IT Service Management for the Digital Transformation Era

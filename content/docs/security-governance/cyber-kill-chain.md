@@ -4,7 +4,6 @@ weight: 7
 tags : ['advanced']
 ---
 
-# Cyber Kill Chain
 **Lockheed Martin Cyber Kill Chain — a stage-by-stage attack detection and blocking framework**
 
 ## 1. Overview: A Cyber Defense Strategy That Structures Attacks Into 7 Stages for Stage-by-Stage Detection and Blocking

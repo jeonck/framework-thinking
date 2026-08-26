@@ -3,7 +3,6 @@ title: Agile & Scrum
 weight: 1
 ---
 
-# Agile & Scrum
 **Agile Software Development & Scrum Framework**
 
 ## 1. Overview of Agile and Scrum: A Software Development Paradigm Flexible to Change

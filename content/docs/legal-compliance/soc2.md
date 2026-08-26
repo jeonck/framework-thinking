@@ -3,7 +3,6 @@ title: SOC 2
 weight: 6
 ---
 
-# SOC 2
 **Service Organization Control 2 — a security and reliability audit framework for service organizations**
 
 ## 1. Overview: SOC 2, a security assurance framework that verifies 5 trust criteria via independent audit

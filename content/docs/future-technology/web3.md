@@ -3,7 +3,6 @@ title: Web 3.0
 weight: 6
 ---
 
-# Web 3.0
 **The Decentralized Internet Paradigm**
 
 ## 1. Overview of Web 3.0, the Next-Generation Internet Where Users Directly Own and Control Their Data and Assets Through Decentralization

@@ -3,7 +3,6 @@ title: Microservices (MSA)
 weight: 13
 ---
 
-# Microservices (MSA)
 **Microservices Architecture**
 
 ## 1. Overview of Microservices Architecture (MSA), the Core of Agile Digital Transformation

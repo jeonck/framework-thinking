@@ -3,7 +3,6 @@ title: "Brooks' Law"
 weight: 5
 ---
 
-# Brooks' Law
 **"Adding manpower to a late software project makes it later."**
 
 ## 1. Overview: The Paradoxical Law That Adding Manpower to a Delayed Project Delays It Further

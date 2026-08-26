@@ -3,7 +3,6 @@ title: MECE (Structured Thinking Principle)
 weight: 1
 ---
 
-# MECE
 **Mutually Exclusive, Collectively Exhaustive**
 
 ## 1. Overview of MECE, a Principle for Structuring Thought by Decomposing a Problem or Set of Items without Overlap or Omission

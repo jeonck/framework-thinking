@@ -3,7 +3,6 @@ title: FEAF
 weight: 3
 ---
 
-# FEAF
 **Federal Enterprise Architecture Framework**
 
 ## 1. Overview: FEAF, an EA that strategically aligns US federal IT investment and enables reuse across agencies

@@ -3,7 +3,6 @@ title: MITRE ATT&CK
 weight: 8
 ---
 
-# MITRE ATT&CK
 **Adversarial Tactics, Techniques & Common Knowledge**
 
 ## 1. Overview: A Knowledge Base That Systematically Classifies Attacker TTPs to Measure and Improve Defensive Capability

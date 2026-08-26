@@ -3,7 +3,6 @@ title: ArchiMate
 weight: 6
 ---
 
-# ArchiMate
 **Enterprise Architecture Modeling Language**
 
 ## 1. Overview: ArchiMate, the international standard for architecture visualization

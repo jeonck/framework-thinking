@@ -3,7 +3,6 @@ title: Porter's Value Chain
 weight: 4
 ---
 
-# Porter's Value Chain
 
 ## 1. Porter's Value Chain: From Individual Activity Analysis to Integrated Value-Creation Analysis
 

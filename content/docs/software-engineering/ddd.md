@@ -3,7 +3,6 @@ title: DDD (Domain-Driven Design)
 weight: 9
 ---
 
-# DDD (Domain-Driven Design)
 **Domain-Driven Design**
 
 ## 1. Overview of DDD: A Methodology for Designing Complex Software Around the Business Domain

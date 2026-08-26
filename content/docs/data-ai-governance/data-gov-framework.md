@@ -3,7 +3,6 @@ title: Data Governance
 weight: 1
 ---
 
-# Data Governance
 
 ## 1. Overview: An Authority-and-Accountability Framework for Managing Data as a Strategic Asset
 

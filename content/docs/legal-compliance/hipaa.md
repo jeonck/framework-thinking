@@ -3,7 +3,6 @@ title: HIPAA (Health Insurance Portability and Accountability Act)
 weight: 4
 ---
 
-# HIPAA (Health Insurance Portability and Accountability Act)
 **The core US law for healthcare information security and privacy protection**
 
 ## 1. Overview: HIPAA, the foundation of patient information protection

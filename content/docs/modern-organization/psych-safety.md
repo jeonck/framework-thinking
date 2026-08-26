@@ -3,7 +3,6 @@ title: Psychological Safety
 weight: 3
 ---
 
-# Psychological Safety
 **The Key Condition for Building High-Performing Teams**
 
 ## 1. Overview: A Shared Belief That the Team Can Speak Up and Experiment Freely Without Interpersonal Risk

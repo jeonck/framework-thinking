@@ -3,7 +3,6 @@ title: Hexagonal Architecture
 weight: 10
 ---
 
-# Hexagonal Architecture
 **Ports and Adapters Pattern**
 
 ## 1. Overview: Hexagonal Architecture, which fully isolates business logic from external technology via ports and adapters

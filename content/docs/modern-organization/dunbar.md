@@ -3,7 +3,6 @@ title: "Dunbar's Number"
 weight: 2
 ---
 
-# Dunbar's Number
 **Cognitive Limits on Social Relationships and Principles for Sizing an Organization**
 
 ## 1. Overview: A Principle for Sizing an Organization Around the Cognitive Limits of Social Relationships

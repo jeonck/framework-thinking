@@ -3,7 +3,6 @@ title: TOGAF
 weight: 2
 ---
 
-# TOGAF
 **The Open Group Architecture Framework**
 
 ## 1. Overview: TOGAF, the most widely used EA standard in the world

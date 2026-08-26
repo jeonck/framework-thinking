@@ -3,7 +3,6 @@ title: COBIT 2019
 weight: 8
 ---
 
-# COBIT 2019
 **Control Objectives for Information and Related Technologies 2019**
 
 ## 1. Overview of COBIT 2019, a Framework for Tailored IT Governance Design

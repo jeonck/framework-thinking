@@ -3,7 +3,6 @@ title: SRE (Site Reliability Engineering)
 weight: 2
 ---
 
-# SRE (Site Reliability Engineering)
 **Site Reliability Engineering**
 
 ## 1. Overview of SRE: Treating Operations as a Software Problem

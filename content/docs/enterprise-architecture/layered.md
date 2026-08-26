@@ -3,7 +3,6 @@ title: Layered Architecture
 weight: 8
 ---
 
-# Layered Architecture
 **Separation of concerns through horizontal layers with well-defined responsibilities**
 
 ## 1. Overview: Layered Architecture, which confines change impact within a layer by separating concerns horizontally

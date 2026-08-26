@@ -3,7 +3,6 @@ title: Opportunity Cost
 weight: 1
 ---
 
-# Opportunity Cost
 **The value the best forgone alternative could have provided**
 
 ## 1. Overview: An Economic Concept That Reveals the True Cost of a Decision as the Cost of the Path Not Taken, Opportunity Cost

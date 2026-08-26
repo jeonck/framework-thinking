@@ -3,7 +3,6 @@ title: DoDAF
 weight: 5
 ---
 
-# DoDAF
 **Department of Defense Architecture Framework**
 
 ## 1. Overview: DoDAF, the US DoD's EA framework for representing complex defense systems through multiple views

@@ -3,7 +3,6 @@ title: GQM
 weight: 11
 ---
 
-# GQM
 **Goal-Question-Metric — A Goal-Driven Software Measurement Framework**
 
 ## 1. Overview of GQM: A Software Quality Measurement Framework That Derives Questions and Metrics Backward from a Goal

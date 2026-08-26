@@ -3,7 +3,6 @@ title: Six Sigma
 weight: 4
 ---
 
-# Six Sigma
 **Six Sigma & DMAIC Methodology**
 
 ## 1. Overview of Six Sigma: A Quality Innovation Aimed at Zero Defects

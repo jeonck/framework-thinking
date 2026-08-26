@@ -3,7 +3,6 @@ title: Cost of Quality (CoQ)
 weight: 6
 ---
 
-# Cost of Quality (CoQ)
 **Cost of Quality**
 
 ## 1. Overview of CoQ: Finding the Optimal Balance Between Quality Investment and Failure Cost

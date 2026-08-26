@@ -3,7 +3,6 @@ title: OWASP SAMM
 weight: 10
 ---
 
-# OWASP SAMM
 **Software Assurance Maturity Model**
 
 ## 1. Overview: A Framework for Measuring and Improving Security Capability Across the Entire Software Development Lifecycle, OWASP SAMM

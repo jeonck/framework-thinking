@@ -3,7 +3,6 @@ title: MDM (Master Data Management)
 weight: 4
 ---
 
-# MDM
 **Master Data Management**
 
 ## 1. Overview of MDM — A System for Consolidating and Distributing Distributed Core Data as a Single Golden Record

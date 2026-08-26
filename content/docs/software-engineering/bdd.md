@@ -3,7 +3,6 @@ title: BDD
 weight: 6
 ---
 
-# BDD
 **Behavior-Driven Development**
 
 ## 1. Overview of BDD: A Behavior-Driven Development Methodology That Embeds Collaboration and Quality Through Scenario Specifications

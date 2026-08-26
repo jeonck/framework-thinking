@@ -3,7 +3,6 @@ title: Ontology Framework
 weight: 13
 ---
 
-# Ontology Framework
 **Ontology — Knowledge Representation and Conceptual Structuring**
 
 ## 1. Overview of Ontology — A Domain Knowledge System That Formalizes Concepts and Relationships So Machines Can Share and Reason Over Them

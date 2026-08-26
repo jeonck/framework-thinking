@@ -3,7 +3,6 @@ title: TQM
 weight: 1
 ---
 
-# TQM
 **Total Quality Management**
 
 ## 1. Overview of TQM: A Management Philosophy That Continuously Improves Process and Product Quality Through Total Participation

@@ -3,7 +3,6 @@ title: Big Data 5V
 weight: 5
 ---
 
-# Big Data 5V
 **Volume · Velocity · Variety · Veracity · Value**
 
 ## 1. Overview: An Analysis Framework for Creating Value from the Five Attributes of Big Data (5V)

@@ -3,7 +3,6 @@ title: BSC 2.0
 weight: 7
 ---
 
-# BSC 2.0 (Balanced Scorecard 2.0)
 
 ## 1. BSC 2.0: Reinventing Performance Management through Integration and Alignment of Strategic and Digital Performance
 

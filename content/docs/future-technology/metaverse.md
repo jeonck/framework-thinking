@@ -3,7 +3,6 @@ title: Metaverse
 weight: 7
 ---
 
-# Metaverse
 **A Persistent Virtual Space Fusing the Physical and Digital Worlds**
 
 ## 1. Overview of the Metaverse, a Next-Generation Internet Space Where Reality and Virtuality Merge into Immersive Interaction

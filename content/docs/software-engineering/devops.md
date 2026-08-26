@@ -3,7 +3,6 @@ title: DevOps
 weight: 7
 ---
 
-# DevOps
 **Development and Operations**
 
 ## 1. Overview of DevOps: A Culture and Set of Practices That Break Down the Wall Between Development and Operations

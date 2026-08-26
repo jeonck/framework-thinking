@@ -3,7 +3,6 @@ title: Porter's Five Forces
 weight: 3
 ---
 
-# Porter's Five Forces
 
 ## 1. Porter's Five Forces: From Traditional Analysis to Industry Structure Analysis
 

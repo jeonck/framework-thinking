@@ -3,7 +3,6 @@ title: Data Mesh
 weight: 7
 ---
 
-# Data Mesh
 **Decentralized Data Architecture**
 
 ## 1. Overview: A Domain-Distributed Data Architecture That Overcomes the Bottleneck of Centralized Data Management

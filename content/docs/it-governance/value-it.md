@@ -3,7 +3,6 @@ title: Value IT
 weight: 11
 ---
 
-# Value IT (Framework for Realizing IT Value)
 
 ## 1. Overview of Value IT, a Framework for Aligning Investment Portfolios to Turn IT Investment into Business Value
 ```mermaid

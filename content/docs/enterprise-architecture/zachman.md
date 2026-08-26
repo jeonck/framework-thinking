@@ -3,7 +3,6 @@ title: Zachman Framework
 weight: 1
 ---
 
-# Zachman Framework
 **The Zachman Framework for Enterprise Architecture**
 
 ## 1. Overview: The Zachman Framework, the progenitor of Enterprise Architecture (EA)

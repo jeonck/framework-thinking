@@ -3,7 +3,6 @@ title: AI Governance
 weight: 16
 ---
 
-# AI Governance
 **AI Governance Framework**
 
 ## 1. Overview: An Integrated Management System of Principles, Organization, and Process for Responsible AI

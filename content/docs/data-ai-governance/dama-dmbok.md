@@ -3,7 +3,6 @@ title: DAMA-DMBOK
 weight: 2
 ---
 
-# DAMA-DMBOK
 **Data Management Body of Knowledge**
 
 ## 1. Overview: An International Standard Body of Knowledge for Systematic Management of Data Assets

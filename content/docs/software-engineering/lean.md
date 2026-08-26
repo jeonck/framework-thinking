@@ -3,7 +3,6 @@ title: Lean Software Development
 weight: 3
 ---
 
-# Lean Software Development
 **Eliminating Waste and Optimizing Value Stream Flow**
 
 ## 1. Overview of Lean Software Development, a Value-Stream Methodology Applying Toyota TPS's Waste-Elimination Philosophy to Software

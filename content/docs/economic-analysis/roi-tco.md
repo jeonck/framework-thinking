@@ -3,7 +3,6 @@ title: ROI / TCO
 weight: 2
 ---
 
-# ROI / TCO
 **Return on Investment & Total Cost of Ownership**
 
 ## 1. Overview: The Core of IT Investment Efficiency Analysis, ROI and TCO

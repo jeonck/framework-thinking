@@ -3,7 +3,6 @@ title: IT Asset Management (ITAM)
 weight: 5
 ---
 
-# IT Asset Management (ITAM: IT Asset Management)
 
 ## 1. Overview of ITAM: A System That Optimizes Cost and Risk by Tracking and Managing the IT Asset Lifecycle
 

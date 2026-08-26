@@ -3,7 +3,6 @@ title: Data Lake Architecture
 weight: 6
 ---
 
-# Data Lake Architecture
 
 ## 1. Overview: An Integrated Data Platform That Centrally Stores Raw Data for Multi-Purpose Use
 

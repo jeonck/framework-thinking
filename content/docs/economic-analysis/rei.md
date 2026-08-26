@@ -3,7 +3,6 @@ title: Return on IT Investment (REI)
 weight: 5
 ---
 
-# Return on IT Investment (REI)
 **Return on IT Investment & Economic Justification Analysis**
 
 ## 1. Overview: An Analysis That Proves Economic Feasibility by Systematically Calculating IT Investment Costs and Benefits, Return on IT Investment Analysis

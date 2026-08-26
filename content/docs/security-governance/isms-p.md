@@ -3,7 +3,6 @@ title: ISMS-P
 weight: 2
 ---
 
-# ISMS-P
 **Information Security & Personal Information Management System**
 
 ## 1. Overview: Korea's Integrated Information Security and Personal Information Protection Certification, ISMS-P

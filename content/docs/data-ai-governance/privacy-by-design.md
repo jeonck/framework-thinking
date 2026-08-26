@@ -3,7 +3,6 @@ title: Privacy by Design
 weight: 14
 ---
 
-# Privacy by Design
 **A Privacy Framework Embedded from the Design Stage**
 
 ## 1. Overview of Privacy by Design — A Proactive Privacy Principle That Embeds Data Protection from the Design Stage Onward

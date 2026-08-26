@@ -3,7 +3,6 @@ title: Fishbone Diagram
 weight: 7
 ---
 
-# Fishbone Diagram
 **Ishikawa Diagram / Cause-and-Effect Diagram**
 
 ## 1. Overview of the Fishbone Diagram: A Causal Analysis Tool That Traces Root Causes Back from an Effect

@@ -3,7 +3,6 @@ title: CMMI
 weight: 8
 ---
 
-# CMMI
 **Capability Maturity Model Integration**
 
 ## 1. Overview of CMMI, the Standard for Strengthening Organizational Process Capability

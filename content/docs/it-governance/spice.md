@@ -3,7 +3,6 @@ title: SPICE (ISO/IEC 15504)
 weight: 13
 ---
 
-# SPICE (ISO/IEC 15504)
 
 ## 1. SPICE: Software Process Capability Assessment and Systematic Improvement
 

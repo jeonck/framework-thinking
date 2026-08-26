@@ -3,7 +3,6 @@ title: Pareto Principle
 weight: 8
 ---
 
-# Pareto Principle
 **The 80-20 Rule — A Few Causes Dominate Most Effects**
 
 ## 1. Overview of the Pareto Principle: A Prioritization Principle Based on the 80:20 Imbalance

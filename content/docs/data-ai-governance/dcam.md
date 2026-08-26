@@ -3,7 +3,6 @@ title: "DCAM (Data Management Capability Maturity Model)"
 weight: 3
 ---
 
-# DCAM
 **Data Management Capability Assessment Model**
 
 ## 1. Overview: A Maturity-Assessment Standard That Measures Data Management Capability Across 8 Domains
