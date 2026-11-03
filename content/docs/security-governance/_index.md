@@ -5,7 +5,7 @@ weight: 8
 
 Information security is managed systematically around the **CIA triad**: Confidentiality, Integrity, and Availability.
 
-This section covers 12 topics.
+This section covers 13 topics.
 
 {{< cards >}}
   {{< card link="intro" title="Overview" subtitle="Introduction to this section and its core frameworks." icon="book-open" >}}
@@ -20,4 +20,5 @@ This section covers 12 topics.
   {{< card link="owasp" title="OWASP Top 10" subtitle="A list of the top 10 web application security risks, published every 3-4 years by OWASP (the Open Web Application Security Project) based on analysis of vulnerability..." icon="document-text" >}}
   {{< card link="samm" title="OWASP SAMM" subtitle="A software security assurance framework developed by OWASP that organizes security activities across an organization's entire software development process into 5..." icon="document-text" >}}
   {{< card link="bsimm" title="BSIMM" subtitle="A data-driven maturity model built by Synopsys (formerly Cigital) by observing and measuring the actual software security activities of hundreds of organizations..." icon="document-text" >}}
+  {{< card link="iec-62443" title="IEC 62443" subtitle="A series of international standards, developed by ISA99 and IEC TC65, that defines security requirements and processes across the lifecycle of Industrial Automation and Control Systems (IACS)." icon="document-text" >}}
 {{< /cards >}}
